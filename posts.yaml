@@ -1079,7 +1079,7 @@ posts:
     images:
       - images/2026-12-25-letter/card-1.png
       - images/2026-12-25-letter/card-2.png
-    summary: "✉️ دوس وافتح الظرف"
+    summary: "*✉️ دوس هنا وافتح الظرف.. جواه رسالة ليك ✉️*"  # long enough to sit across the whole line
     greeting: "إلى اللي قال «أكيد مش هتقبل»،"
     text: |
       الظرف ده فيه رسايل من ناس قالت نفس الجملة بالظبط… وبعدين وصلت.
@@ -1114,6 +1114,3 @@ posts:
       - text: اكتب رسالتك
         url: https://athar.ac/impact/
         style: danger   # red, like the wax seal
-      - text: ابدأ رحلتك
-        url: https://athar.ac/
-        style: primary  # blue, like the background
