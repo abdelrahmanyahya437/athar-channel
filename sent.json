@@ -1,0 +1,67 @@
+{
+  "kfu-international-olympiads": {
+    "message_id": 1035,
+    "due": "2026-12-18 19:00",
+    "sent_at": "2026-12-18 19:02"
+  },
+  "rsuh-economic-vector": {
+    "message_id": 1044,
+    "due": "2026-12-19 19:00",
+    "sent_at": "2026-12-19 19:00"
+  },
+  "itmo-mega-olympiad": {
+    "message_id": 1048,
+    "due": "2026-12-20 19:00",
+    "sent_at": "2026-12-20 19:00"
+  },
+  "amur-russian-olympiad": {
+    "message_id": 1058,
+    "due": "2026-12-21 19:00",
+    "sent_at": "2026-12-21 19:02"
+  },
+  "univ-guide-update-2026-12-22": {
+    "message_id": 1073,
+    "due": "2026-12-22 16:00",
+    "sent_at": "2026-12-22 16:01"
+  },
+  "od-email-2025-winners-2026-12-22": {
+    "message_id": 1074,
+    "due": "2026-12-22 18:00",
+    "sent_at": "2026-12-22 18:02"
+  },
+  "rudn-olympiad": {
+    "message_id": 1075,
+    "due": "2026-12-22 19:00",
+    "sent_at": "2026-12-22 19:00"
+  },
+  "impact-stories-2026-12-23": {
+    "message_id": 1076,
+    "due": "2026-12-23 03:25",
+    "sent_at": "2026-12-23 03:29"
+  },
+  "impact-stories-2026-12-23-v2": {
+    "message_id": 1077,
+    "due": "2026-12-23 03:51",
+    "sent_at": "2026-12-23 03:52"
+  },
+  "impact-stories-2026-12-23-v3": {
+    "message_id": 1078,
+    "due": "2026-12-23 03:53",
+    "sent_at": "2026-12-23 03:54"
+  },
+  "future-of-siberia": {
+    "message_id": 1079,
+    "due": "2026-12-23 19:00",
+    "sent_at": "2026-12-23 19:00"
+  },
+  "gazprom-school-olympiad": {
+    "message_id": 1086,
+    "due": "2026-12-24 19:00",
+    "sent_at": "2026-12-24 20:55"
+  },
+  "mgik-creative-code": {
+    "message_id": 1089,
+    "due": "2026-12-25 19:00",
+    "sent_at": "2026-12-25 19:00"
+  }
+}

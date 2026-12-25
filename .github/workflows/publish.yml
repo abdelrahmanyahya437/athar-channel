@@ -1,0 +1,145 @@
+name: Daily post
+
+on:
+  schedule:
+    # Moscow is UTC+3. Daily post 19:00: runs at 18:40, 18:50, 19:10, 19:30.
+    # Reminder post 15:00: runs at 14:40, 14:50, 15:10, 15:30.
+    # An early run renders the cards and waits; later runs catch a delayed schedule.
+    - cron: "40,50 11,15 * * *"
+    - cron: "10,30 12,16 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = bot check, preview = render cards, dm = send only to the channel owner privately, publish = publish to the channel now"
+        type: choice
+        options: [check, preview, dm, publish]
+        default: preview
+      post_id:
+        description: "Post id (preview or publish)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+# Runs that can post (schedule, publish) wait for each other, so a
+# post can't go out twice. A preview, a private preview or a check sends nothing
+# to the channel, so it runs at once, even while a publish run waits for 19:00.
+concurrency:
+  group: ${{ (github.event_name == 'schedule' || inputs.mode == 'publish') && 'publish' || format('look-{0}', github.run_id) }}
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet pyyaml==6.0.2
+
+      - name: Bot check
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'check'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          python - <<'EOF'
+          import json, os, sys, urllib.request, yaml
+          cfg = yaml.safe_load(open("posts.yaml", encoding="utf-8"))
+          token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+          if not token:
+              sys.exit("TELEGRAM_BOT_TOKEN secret is empty")
+          def get(method, **q):
+              url = f"https://api.telegram.org/bot{token}/{method}"
+              if q:
+                  url += "?" + "&".join(f"{k}={v}" for k, v in q.items())
+              try:
+                  with urllib.request.urlopen(url, timeout=30) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  return json.load(e)
+          me = get("getMe")
+          if not me.get("ok"):
+              sys.exit("getMe failed: " + me.get("description", ""))
+          print("Bot:", "@" + me["result"]["username"])
+          if me["result"]["username"] != cfg["bot_username"]:
+              sys.exit("Wrong bot")
+          member = get("getChatMember", chat_id=cfg["chat_id"], user_id=me["result"]["id"])
+          if not member.get("ok"):
+              sys.exit("getChatMember failed: " + member.get("description", ""))
+          m = member["result"]
+          print("Status in channel:", m.get("status"), "| can_post_messages:", m.get("can_post_messages"))
+          if m.get("status") != "administrator" or not m.get("can_post_messages"):
+              sys.exit("The bot can't post in the channel")
+          EOF
+
+      - name: Pick the post
+        id: pick
+        if: github.event_name == 'schedule' || (inputs.mode != 'check')
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "id=${{ inputs.post_id }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "id=$(python publish.py due)" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Fonts and logo
+        if: steps.pick.outputs.id != ''
+        run: |
+          sudo apt-get install -y -qq fonts-noto-color-emoji > /dev/null
+          curl -fsSL -o logo.svg https://athar.ac/assets/brand/athar-mark-on-navy.svg || echo "Logo not downloaded"
+
+      - name: Render cards
+        if: steps.pick.outputs.id != ''
+        run: |
+          python publish.py render "${{ steps.pick.outputs.id }}" out
+
+      - uses: actions/upload-artifact@v4
+        if: steps.pick.outputs.id != ''
+        with:
+          name: cards-${{ steps.pick.outputs.id }}
+          path: out/
+          retention-days: 14
+
+      - name: Save preview to the previews branch
+        if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'preview' || inputs.mode == 'dm') && steps.pick.outputs.id != ''
+        run: |
+          mkdir -p /tmp/preview && cp out/*.png out/blocks.json /tmp/preview/
+          git config user.name "athar-telegram-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan previews
+          git rm -rfq .
+          cp /tmp/preview/* .
+          git add card-*.png blocks.json
+          git commit -qm "Preview ${{ steps.pick.outputs.id }}"
+          git push -qf origin previews
+          git checkout -q -f main
+
+      - name: Private preview
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'dm' && steps.pick.outputs.id != ''
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python publish.py dm "${{ steps.pick.outputs.id }}" out
+
+      - name: Publish
+        if: steps.pick.outputs.id != '' && (github.event_name == 'schedule' || inputs.mode == 'publish')
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python publish.py publish "${{ steps.pick.outputs.id }}" out
+
+      - name: Record sent posts
+        if: always() && steps.pick.outputs.id != ''
+        run: |
+          if git diff --quiet -- sent.json; then exit 0; fi
+          git config user.name "athar-telegram-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sent.json
+          git commit -m "Record sent post ${{ steps.pick.outputs.id }}"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

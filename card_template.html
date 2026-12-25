@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="{{lang}}" dir="{{dir}}"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+ * { box-sizing:border-box; margin:0; padding:0; }
+ html, body { width:1080px; height:1350px; }
+ body { background: radial-gradient(120% 85% at 88% 0%, #143350 0%, #0A1D31 48%, #071426 100%);
+   font-family:{{font}},'Noto Color Emoji',sans-serif; color:#FAF7F0; position:relative; overflow:hidden; }
+ .grid { position:absolute; inset:0;
+   background-image: linear-gradient(rgba(200,169,107,.06) 1px, transparent 1px),
+                     linear-gradient(90deg, rgba(200,169,107,.06) 1px, transparent 1px);
+   background-size: 90px 90px; }
+ .frame { position:absolute; inset:76px; border:1.5px solid rgba(200,169,107,.30); border-radius:28px; }
+ .inner { position:absolute; inset:0; padding:150px 132px 132px; display:flex; flex-direction:column; }
+ .top { height:104px; display:flex; align-items:center; gap:22px; }
+ .top svg { height:104px; width:auto; display:block; }
+ .wordmark { font-size:46px; font-weight:700; }
+ .counter { margin-inline-start:auto; height:68px; padding:0 30px; border-radius:34px; display:flex; align-items:center;
+   border:1.6px solid #C8A96B; background:rgba(200,169,107,.14); color:#E5CD98; font-size:32px; font-weight:700; }
+ .kicker { height:64px; margin-top:56px; align-self:flex-start; border:1.6px solid #C8A96B; color:#E5CD98;
+   border-radius:999px; padding:0 30px; display:flex; align-items:center; font-size:26px; font-weight:600; }
+ .h1 { height:196px; margin-top:26px; display:flex; align-items:center; }
+ .h1in { display:block; width:100%; font-size:76px; line-height:1.18; font-weight:700; letter-spacing:-.5px; }
+ .h1 .gold { color:#C8A96B; }
+ .sub { height:96px; margin-top:10px; display:flex; align-items:center; }
+ .subin { display:block; width:100%; font-size:30px; line-height:1.5; color:#D5DCE6; }
+ .pill { height:78px; margin-top:34px; align-self:flex-start; background:#C8A96B; color:#071426;
+   border-radius:16px; padding:0 38px; display:flex; align-items:center; font-size:36px; font-weight:700; }
+ .elig { margin-top:44px; border-right:5px solid #C8A96B; padding-right:26px; }
+ html[dir="ltr"] .elig { border-right:0; border-left:5px solid #C8A96B; padding-right:0; padding-left:26px; }
+ .elig .lbl { font-size:24px; font-weight:600; color:#C8A96B; }
+ .elig .txt { font-size:33px; line-height:1.4; font-weight:500; margin-top:8px; }
+ .facts { margin-top:auto; display:flex; gap:14px; }
+ .fact { border:1.4px solid rgba(200,169,107,.42); background:rgba(250,247,240,.05); white-space:nowrap;
+   border-radius:14px; padding:14px 22px; font-size:25px; font-weight:500; color:#EFE6D6; }
+ .bottom { height:78px; margin-top:26px; display:flex; align-items:center; justify-content:space-between;
+   border-top:1.4px solid rgba(200,169,107,.28); }
+ .bottom .lbl { font-size:26px; color:#B9C3D0; }
+ .bottom .accent { font-family:'Inter',sans-serif; font-size:32px; font-weight:800; direction:ltr; }
+</style></head><body>
+<div class="grid"></div><div class="frame"></div>
+<div class="inner">
+  <div class="top">{{logo}}<span class="wordmark">{{wordmark}}</span>{{counter}}</div>
+  <div class="kicker">{{kicker}}</div>
+  <div class="h1"><span class="h1in">{{title}}</span></div>
+  <div class="sub"><span class="subin">{{sub}}</span></div>
+  <div class="pill">{{pill}}</div>
+  <div class="elig"><div class="lbl">{{elig_label}}</div><div class="txt">{{elig}}</div></div>
+  <div class="facts">{{facts}}</div>
+  <div class="bottom"><div class="lbl">{{footer_label}}</div><div class="accent">athar.ac</div></div>
+</div></body></html>
