@@ -381,10 +381,12 @@ def letters_message(post, file_ids, photo_style="block", details_key="summary"):
     return {"is_rtl": True, "blocks": blocks}
 
 
-def envelope_message(post, file_ids, photo_style="block", details_key="summary", photo_inside=True):
-    """Closed envelope, then one folding block «دوس وافتح ظرفك» that holds the opened
-    envelope picture and the whole letter, then the buttons. details_key None sends the
-    closest version without a folding block."""
+def envelope_message(post, file_ids, photo_style="block", details_key="summary", photo_inside=True,
+                     quotes="pullquote"):
+    """Envelope post. With split: true the two pictures are the top and bottom halves of one
+    envelope, and the folding block «دوس وافتح الظرف» sits between them and holds the letter.
+    Otherwise the second picture (the opened envelope) goes inside the folding block.
+    details_key None sends the closest version without a folding block."""
     def photo(fid):
         block = {"type": "photo", "photo": {"type": "photo", "media": fid}}
         return block if photo_style == "block" else {"type": "slideshow", "blocks": [block]}
@@ -396,26 +398,38 @@ def envelope_message(post, file_ids, photo_style="block", details_key="summary",
         letter += [{"type": "paragraph", "text": rich_text(t)} for t in post["text"].strip().split("\n\n")]
     for item in post["letters"]:
         letter.append(bold_paragraph(item["title"]))
-        letter.append({"type": "paragraph", "text": rich_text(item["quote"])})
-        letter.append({"type": "paragraph", "text": [{"type": "bold", "text": "— " + item["by"]}]})
+        if quotes == "pullquote":
+            letter.append({"type": "pullquote", "text": rich_text(item["quote"]), "credit": rich_text(item["by"])})
+        else:
+            letter.append({"type": "paragraph", "text": rich_text(item["quote"])})
+            letter.append({"type": "paragraph", "text": [{"type": "bold", "text": "— " + item["by"]}]})
     if post.get("outro"):
         letter += text_to_blocks(post["outro"])
     blocks = [photo(file_ids[0])]
-    opened = [photo(file_ids[1])] if len(file_ids) > 1 else []
+    second = [photo(file_ids[1])] if len(file_ids) > 1 else []
     if details_key is None:
-        blocks += opened + letter
-    elif photo_inside:
-        blocks.append({"type": "details", details_key: rich_text(post["summary"]), "blocks": opened + letter})
+        blocks += second + letter if not post.get("split") else letter + second
+    elif photo_inside and not post.get("split"):
+        blocks.append({"type": "details", details_key: rich_text(post["summary"]), "blocks": second + letter})
     else:
         blocks.append({"type": "details", details_key: rich_text(post["summary"]), "blocks": letter})
-        blocks += opened
-    blocks.append({"type": "buttons", "align": "center", "buttons": [
-        {"text": b["text"], "url": b["url"]} for b in post["buttons"]]})
+        blocks += second
+    buttons = []
+    for b in post["buttons"]:
+        button = {"text": b["text"], "url": b["url"]}
+        if b.get("style") and quotes != "plain-nostyle":
+            button["style"] = b["style"]
+        buttons.append(button)
+    blocks.append({"type": "buttons", "align": "center", "buttons": buttons})
     return {"is_rtl": True, "blocks": blocks}
 
 
-ENVELOPE_VARIANTS = [(s, k, inside) for inside in (True, False) for s in ("block", "slideshow")
-                     for k in ("summary", "title", "header")] + [("block", None, True), ("slideshow", None, True)]
+def envelope_variants(post):
+    """Forms to try in turn; a refused form sends nothing."""
+    inside = [False] if post.get("split") else [True, False]
+    forms = [(s, k, i, q) for q in ("pullquote", "plain", "plain-nostyle") for i in inside
+             for s in ("block", "slideshow") for k in ("summary",)]
+    return forms + [("block", None, True, "plain-nostyle")]
 
 
 LETTER_VARIANTS = [("block", "summary"), ("block", "title"), ("block", "header"),
@@ -639,14 +653,14 @@ def publish(post_id, outdir, private_preview=False):
         n = days_left(config, post)
         if post.get("layout") == "envelope":
             result = None
-            for photo_style, details_key, inside in ENVELOPE_VARIANTS:
+            for photo_style, details_key, inside, quotes in envelope_variants(post):
                 try:
                     result = api(token, "sendRichMessage", {"chat_id": chat_id, "rich_message":
-                                 envelope_message(post, file_ids, photo_style, details_key, inside)})
-                    print(f"Envelope sent with photo_style={photo_style}, folding as {details_key}, picture inside={inside}")
+                                 envelope_message(post, file_ids, photo_style, details_key, inside, quotes)})
+                    print(f"Envelope sent with photo_style={photo_style}, folding={details_key}, quotes={quotes}")
                     break
                 except TelegramError as err:
-                    print(f"Refused (photo_style={photo_style}, folding as {details_key}, inside={inside}): {err}")
+                    print(f"Refused (photo_style={photo_style}, folding={details_key}, quotes={quotes}): {err}")
             if result is None:
                 raise TelegramError("no form of the envelope message was accepted")
             created.append((chat_id, result["message_id"]))
