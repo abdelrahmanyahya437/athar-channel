@@ -1109,10 +1109,10 @@ posts:
         style: danger   # red, like the wax seal
 
   - id: quota-ruid-guide-2026-12-26
-    time: "2026-12-26 12:00"  # placeholder until he picks a time
+    time: "2026-12-26 02:15"
     kind: announcement  # الدليل الأولي لـ ruID والكوتة على صفحة منحة الحكومة الروسية
     dua: false
-    approved: false
+    approved: true  # his «انشر ف القناة» 26 Dec 02:13
     text: |
       📘 دليل ruID والكوتة الروسية ٢٠٢٧/٢٨ · نسخة أولية
       > 🆕 *٤٣ صفحة تشرح لك إنشاء حساب ruID خطوة بخطوة* بلقطات حقيقية، استعدادًا لتقديم الكوتة عبر جوسوسلوجي
