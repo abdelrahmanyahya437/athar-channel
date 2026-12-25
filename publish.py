@@ -757,6 +757,42 @@ def due():
             print(f"Missed: {pid} was due {when:%Y-%m-%d %H:%M}", file=sys.stderr)
 
 
+
+def edit(post_id, outdir):
+    """Edit an envelope post already in the channel in place (no new message, no
+    notification): the pictures are uploaded again to the owner's private chat for
+    their file ids, then the message is rebuilt from posts.yaml."""
+    config = load_config()
+    post = find_post(config, post_id)
+    check_post(post)
+    sent = load_sent()
+    if post_id not in sent:
+        sys.exit(f"{post_id} was never sent, nothing to edit")
+    if post.get("layout") != "envelope":
+        sys.exit("edit supports the envelope layout only")
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    if not token:
+        sys.exit("TELEGRAM_BOT_TOKEN secret is empty")
+    out = Path(outdir).resolve()
+    owner = channel_owner_id(token, config["chat_id"])
+    file_ids = []
+    for i in range(1, len(post["images"]) + 1):
+        msg = api(token, "sendPhoto", {"chat_id": owner, "disable_notification": "true"},
+                  files={"photo": out / f"card-{i}.png"}, retry_send=True)
+        biggest = max(msg["photo"], key=lambda p: p.get("width", 0) * p.get("height", 0))
+        file_ids.append(biggest["file_id"])
+        api(token, "deleteMessage", {"chat_id": owner, "message_id": msg["message_id"]})
+    message_id = sent[post_id]["message_id"]
+    for photo_style, details_key, inside, quotes in envelope_variants(post):
+        try:
+            api(token, "editMessageText", {"chat_id": config["chat_id"], "message_id": message_id,
+                "rich_message": envelope_message(post, file_ids, photo_style, details_key, inside, quotes)})
+            print(f"Edited {post_id} (message {message_id}) with quotes={quotes}")
+            return
+        except TelegramError as err:
+            print(f"Edit refused (quotes={quotes}): {err}")
+    sys.exit("no form of the edit was accepted")
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "due":
@@ -767,5 +803,7 @@ if __name__ == "__main__":
         publish(sys.argv[2], sys.argv[3])
     elif cmd == "dm" and len(sys.argv) == 4:
         publish(sys.argv[2], sys.argv[3], private_preview=True)
+    elif cmd == "edit" and len(sys.argv) == 4:
+        edit(sys.argv[2], sys.argv[3])
     else:
         sys.exit(__doc__)

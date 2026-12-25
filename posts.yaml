@@ -1079,7 +1079,7 @@ posts:
     images:
       - images/2026-12-25-letter/card-1.png
       - images/2026-12-25-letter/card-2.png
-    summary: "*دوس هنـــا وافتـــح الظـــرف.. جـــواه رســـالة ليـــك*"  # stretched with ـ so it spans the line
+    summary: "*دوس هنـــا وافتـــــح الظـــــرف*"  # shortened 25 Dec 21:40 at his ask, one line
     greeting: "إلى اللي قال «أكيد مش هتقبل»،"
     text: |
       دي رسايل ناس قالوها قبلك… ووصلوا 👇

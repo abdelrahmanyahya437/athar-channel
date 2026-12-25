@@ -10,9 +10,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "check = bot check, preview = render cards, dm = send only to the channel owner privately, publish = publish to the channel now"
+        description: "check = bot check, preview = render cards, dm = send only to the channel owner privately, publish = publish to the channel now, edit = edit an envelope post already in the channel"
         type: choice
-        options: [check, preview, dm, publish]
+        options: [check, preview, dm, publish, edit]
         default: preview
       post_id:
         description: "Post id (preview or publish)"
@@ -126,6 +126,12 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python publish.py dm "${{ steps.pick.outputs.id }}" out
+
+      - name: Edit the post in the channel
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'edit' && steps.pick.outputs.id != ''
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python publish.py edit "${{ steps.pick.outputs.id }}" out
 
       - name: Publish
         if: steps.pick.outputs.id != '' && (github.event_name == 'schedule' || inputs.mode == 'publish')
