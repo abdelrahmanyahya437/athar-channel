@@ -1108,60 +1108,68 @@ posts:
         url: https://athar.ac/impact/
         style: danger   # red, like the wax seal
 
-  - id: quota-gosuslugi-2026-12-26
+  - id: quota-ruid-guide-2026-12-26
     time: "2026-12-26 12:00"  # placeholder until he picks a time
-    kind: announcement  # إعلان عن تحديث صفحة منحة الحكومة الروسية على أثر
+    kind: announcement  # الدليل الأولي لـ ruID والكوتة على صفحة منحة الحكومة الروسية
     dua: false
     approved: false
     text: |
-      🇷🇺 منحة الحكومة الروسية ٢٠٢٧/٢٨ · طريقة التقديم تغيّرت
-      > 🆕 *التقديم على الكوتة أصبح عبر بوابة جوسوسلوجي،* بعد إيقاف البوابة القديمة
+      📘 دليل ruID والكوتة الروسية ٢٠٢٧/٢٨ · نسخة أولية
+      > 🆕 *٤٣ صفحة تشرح لك إنشاء حساب ruID خطوة بخطوة* بلقطات حقيقية، استعدادًا لتقديم الكوتة عبر جوسوسلوجي
 
       ━━━━━━━━━━
-      📌 ما الذي تغيّر؟
+      📌 ماذا ستجد في الدليل؟
 
-      • *مكان التقديم:* بوابة جوسوسلوجي الحكومية بدل موقع education-in-russia.com، الذي أعلنت روسوترودنيتشيستفو إيقافه في ١٠ ديسمبر ٢٠٢٦
-      • *من خارج روسيا:* تدخل بحساب في تطبيق ruID الرسمي، ومن داخل روسيا بحساب جوسوسلوجي مؤكَّد
-      • *حتى ٦ جهات تعليمية* بترتيب أولويتك، ومستوى دراسي واحد في الطلب
-      • *مساران للمقعد:* كوتة البلد، أو الفوز في أولمبياد معتمد للكوتة
+      • *إنشاء الحساب خطوة بخطوة* بلقطات حقيقية من التطبيق
+      • *أين يُتوقع أن يظهر زر التقديم* على جوسوسلوجي
+      • *الكلمات الروسية* التي ستقابلها، بنطقها ومعناها
+      • *المستندات* المطلوبة للتقديم
+      • *الأولمبيادات المعتمدة للكوتة* بروابط صفحاتها على أثر
 
       ━━━━━━━━━━
-      ⏳ *الموعد لم يُعلَن بعد،* ويختلف من بلد لآخر؛ تابع إعلان البيت الروسي أو السفارة في بلدك.
+      ⚠️ قبل أن تبدأ
 
-      🛠️ *جهّز حسابك من الآن:* إنشاء حساب ruID متاح، وفي الصفحة دليل مصوّر من ٤٣ صفحة يشرحه خطوة بخطوة. وإنشاء الحساب لا يعني أنك قدّمت.
+      • التقديم *لم يُفتح بعد*، ولم يُعلَن موعده، ويختلف من بلد لآخر
+      • *إنشاء حساب ruID لا يعني أنك قدّمت*؛ هو خطوة استعداد فقط
+      • أعلنت روسوترودنيتشيستفو في ١٠ ديسمبر ٢٠٢٦ إيقاف البوابة القديمة education-in-russia.com، وأصبح التقديم عبر جوسوسلوجي
+      • الدليل نسخة أولية غير رسمية، والنسخة الكاملة بشاشات الطلب تُنشر بعد فتح التقديم
 
-      📖 كل التفاصيل والمستندات في صفحة المنحة على أثر.
+      📖 حمّل الدليل بلغتك من الأزرار أدناه.
       #منحة_الحكومة_الروسية
     buttons:
-      - text: افتح صفحة المنحة
-        url: https://athar.ac/opportunities/russian-government-scholarship/
-      - text: الدليل المصوّر
+      - text: الدليل بالعربية
         url: https://athar.ac/assets/guides/russian-government-quota/athar-quota-ruid-guide-2027-28-ar-v1.0.pdf
+      - text: English
+        url: https://athar.ac/assets/guides/russian-government-quota/athar-quota-ruid-guide-2027-28-en-v1.0.pdf
+      - text: Русский
+        url: https://athar.ac/assets/guides/russian-government-quota/athar-quota-ruid-guide-2027-28-ru-v1.0.pdf
+      - text: صفحة المنحة
+        url: https://athar.ac/opportunities/russian-government-scholarship/
     cards:
       ar:
-        counter: تحديث جديد
-        kicker: منحة الحكومة الروسية (الكوتة)
-        title: التقديم أصبح عبر {جوسوسلوجي}
-        sub: موسم ٢٠٢٧/٢٨ · من خارج روسيا بحساب تطبيق ruID
-        pill: الموعد لم يُعلَن بعد · يختلف من بلد لآخر
-        elig_label: للأجانب وعديمي الجنسية
-        elig: كل المراحل، من الكلية المهنية إلى الدكتوراه والإقامة الطبية
-        facts: [حتى ٦ جهات, مساران للمقعد, دون رسوم دراسية]
+        counter: نسخة أولية
+        kicker: منحة الحكومة الروسية ٢٠٢٧/٢٨
+        title: دليل {ruID} والكوتة الروسية
+        sub: ٤٣ صفحة بلقطات حقيقية لإنشاء الحساب خطوة بخطوة
+        pill: التقديم لم يُفتح بعد
+        elig_label: داخل الدليل
+        elig: الكلمات الروسية بنطقها، والمستندات، والأولمبيادات المعتمدة للكوتة
+        facts: [٤٣ صفحة, ٣ لغات, لقطات حقيقية]
       en:
-        counter: Update
-        kicker: Russian Government Scholarship (Quota)
-        title: "Applications now go through {Gosuslugi}"
-        sub: 2027/28 season · From abroad with a ruID app account
-        pill: Dates not announced yet
-        elig_label: For foreign citizens and stateless persons
-        elig: All levels, from college to PhD and medical residency
-        facts: [Up to 6 institutions, 2 routes, No tuition fees]
+        counter: Preliminary
+        kicker: Russian Government Scholarship 2027/28
+        title: "The {ruID} and Quota guide"
+        sub: 43 pages of real screenshots to set up your account step by step
+        pill: Applications not open yet
+        elig_label: Inside the guide
+        elig: Russian words with pronunciation, documents, and quota olympiads
+        facts: [43 pages, 3 languages, Real screenshots]
       ru:
-        counter: Обновление
-        kicker: Квота Правительства РФ
-        title: "Подача теперь через {Госуслуги}"
-        sub: Сезон 2027/28 · Из-за рубежа через приложение ruID
-        pill: Сроки ещё не объявлены
-        elig_label: Для иностранцев и лиц без гражданства
-        elig: Все уровни, от СПО до аспирантуры и ординатуры
-        facts: [До 6 вузов, 2 пути, Без оплаты обучения]
+        counter: Предварительная версия
+        kicker: Квота Правительства РФ 2027/28
+        title: "Гид по {ruID} и квоте"
+        sub: 43 страницы реальных скриншотов: регистрация шаг за шагом
+        pill: Приём ещё не открыт
+        elig_label: Внутри гида
+        elig: Русские слова с произношением, документы и олимпиады для квоты
+        facts: [43 страницы, 3 языка, Реальные скриншоты]
