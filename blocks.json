@@ -1,0 +1,201 @@
+{
+  "is_rtl": true,
+  "blocks": [
+    {
+      "type": "slideshow",
+      "blocks": [
+        {
+          "type": "photo",
+          "photo": {
+            "type": "photo",
+            "media": "<card-ar>"
+          }
+        },
+        {
+          "type": "photo",
+          "photo": {
+            "type": "photo",
+            "media": "<card-en>"
+          }
+        },
+        {
+          "type": "photo",
+          "photo": {
+            "type": "photo",
+            "media": "<card-ru>"
+          }
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "bold",
+          "text": "🎓 الأولمبياد الدولية للرياضيات من جامعة آمور · ⏳ تبقّى ١٨ يومًا"
+        }
+      ]
+    },
+    {
+      "type": "pullquote",
+      "text": [
+        "🏅 ",
+        {
+          "type": "bold",
+          "text": "ماجستير في جامعة آمور ضمن كوتة الأجانب"
+        },
+        " للفائزين والحاصلين على مراكز، حسب المنظّم"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "━━━━━━━━━━"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "bold",
+          "text": "📌 الفرصة في سطور"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": [
+                {
+                  "type": "bold",
+                  "text": "الجهة:"
+                },
+                " جامعة آمور الحكومية (АмГУ)"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": [
+                {
+                  "type": "bold",
+                  "text": "لمن:"
+                },
+                " طلاب البكالوريوس والتخصص في العلوم الطبيعية والهندسة، من أي دولة"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": [
+                {
+                  "type": "bold",
+                  "text": "الاختبار:"
+                },
+                " ١٠ مسائل في التحليل الرياضي والجبر والهندسة والتحليل المركب والمعادلات التفاضلية والاحتمالات"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": [
+                {
+                  "type": "bold",
+                  "text": "الصيغة:"
+                },
+                " عبر الإنترنت بالكامل، باختبار واحد عن بُعد بمراقبة، تحتاج فيه كاميرا وهاتفًا لتصوير الحلول"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": [
+                {
+                  "type": "bold",
+                  "text": "آخر موعد للتسجيل:"
+                },
+                " ",
+                {
+                  "type": "bold",
+                  "text": "١٣ يناير ٢٠٢٧"
+                },
+                " على منصة «Содружество»"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": [
+                {
+                  "type": "bold",
+                  "text": "موعد الاختبار:"
+                },
+                " ١٦ يناير ٢٠٢٧"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "━━━━━━━━━━"
+    },
+    {
+      "type": "paragraph",
+      "text": "📖 التفاصيل الكاملة وخطوات التسجيل على صفحة أثر عبر الأزرار أدناه."
+    },
+    {
+      "type": "paragraph",
+      "text": "💬 أي فرع في الرياضيات أقوى عندك؟ شاركنا تحت المنشور."
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "bold",
+          "text": "ربنا يكتب لكم الخير والتوفيق والسداد ♥️🤝"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "#منحة_اليوم"
+    },
+    {
+      "type": "buttons",
+      "align": "center",
+      "buttons": [
+        {
+          "text": "العربية",
+          "url": "https://athar.ac/opportunities/amur-mathematics"
+        },
+        {
+          "text": "English",
+          "url": "https://athar.ac/en/opportunities/amur-mathematics"
+        },
+        {
+          "text": "Русский",
+          "url": "https://athar.ac/ru/opportunities/amur-mathematics"
+        }
+      ]
+    }
+  ]
+}
