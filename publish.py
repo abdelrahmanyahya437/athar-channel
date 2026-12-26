@@ -143,7 +143,7 @@ def check_post(post):
         if problems:
             sys.exit(f"Post {post.get('id')} is not ready: " + "; ".join(problems))
         return
-    if not post.get("buttons") and not post.get("images"):
+    if not post.get("buttons") and not post.get("images") and not post.get("text_only"):
         problems.append("missing buttons")
     for path in post.get("images") or []:
         if not (ROOT / path).is_file():
@@ -187,7 +187,7 @@ def check_post(post):
 
 # ---------- text -> rich blocks ----------
 
-BOLD = re.compile(r"\*([^*\n]+)\*")
+BOLD = re.compile(r"\*([^*\n]+)\*|`([^`\n]+)`")  # *bold* or `code` (a tap copies code)
 
 
 def rich_text(line):
@@ -196,7 +196,10 @@ def rich_text(line):
     for m in BOLD.finditer(line):
         if m.start() > pos:
             parts.append(line[pos:m.start()])
-        parts.append({"type": "bold", "text": m.group(1)})
+        if m.group(1) is not None:
+            parts.append({"type": "bold", "text": m.group(1)})
+        else:
+            parts.append({"type": "code", "text": m.group(2)})
         pos = m.end()
     if not parts:
         return line
