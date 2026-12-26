@@ -246,6 +246,12 @@ def text_to_blocks(text, pullquote=True):
             blocks.append(bold_paragraph(line))
             title_done, previous = True, line
             continue
+        if line.startswith(">> "):
+            # a quote box (blockquote), e.g. for text to copy
+            flush()
+            blocks.append({"type": "blockquote", "blocks": [
+                {"type": "paragraph", "text": rich_text(line[3:].strip())}]})
+            continue
         if line.startswith("> "):
             flush()
             quote = line[2:].strip()
@@ -278,7 +284,8 @@ def build_message(post, file_ids, n=None, pullquote=True):
     blocks += text_to_blocks(fill_days(post["text"], "ar", n), pullquote)
     if post.get("buttons"):
         blocks.append({"type": "buttons", "align": "center", "buttons": [
-            {"text": b["text"], "url": b["url"]} for b in post["buttons"]]})
+            {"text": b["text"], "copy_text": {"text": b["copy"]}} if b.get("copy")
+            else {"text": b["text"], "url": b["url"]} for b in post["buttons"]]})
     return {"is_rtl": True, "blocks": blocks}
 
 
@@ -771,8 +778,17 @@ def edit(post_id, outdir):
     sent = load_sent()
     if post_id not in sent:
         sys.exit(f"{post_id} was never sent, nothing to edit")
+    if post.get("text_only"):
+        message_id = sent[post_id]["message_id"]
+        token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+        if not token:
+            sys.exit("TELEGRAM_BOT_TOKEN secret is empty")
+        api(token, "editMessageText", {"chat_id": config["chat_id"], "message_id": message_id,
+            "rich_message": build_message(post, [])})
+        print(f"Edited {post_id} (message {message_id})")
+        return
     if post.get("layout") != "envelope":
-        sys.exit("edit supports the envelope layout only")
+        sys.exit("edit supports envelope and text-only posts only")
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if not token:
         sys.exit("TELEGRAM_BOT_TOKEN secret is empty")
