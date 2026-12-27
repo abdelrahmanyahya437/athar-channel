@@ -1,0 +1,36 @@
+name: Instagram photo sheet
+
+# Started when ig_photos.yaml changes: lists freely licensed Commons photos and
+# saves a numbered contact sheet with authors and licenses to the ig-photos branch.
+on:
+  push:
+    branches: [main]
+    paths: ["ig_photos.yaml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sheet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pyyaml==6.0.2 pillow==11.0.0
+      - run: python ig_photos.py sheet /tmp/sheet 2>&1 | tee /tmp/sheet-log.txt
+      - name: Save to the ig-photos branch
+        if: always()
+        run: |
+          cp /tmp/sheet-log.txt /tmp/sheet/log.txt 2>/dev/null || mkdir -p /tmp/sheet
+          git config user.name "athar-telegram-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan ig-photos
+          git rm -rfq .
+          cp /tmp/sheet/* . 2>/dev/null || true
+          git add -A
+          git commit -qm "Photo sheet"
+          git push -qf origin ig-photos

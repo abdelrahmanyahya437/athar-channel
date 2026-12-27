@@ -1,0 +1,58 @@
+name: Instagram preview
+
+# Started when .ig-preview changes (its first line is a post id). Renders the
+# post's Instagram carousel and caption, and saves them to the ig-preview branch.
+# Publishes nothing.
+on:
+  push:
+    branches: [main]
+    paths: [".ig-preview"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pyyaml==6.0.2 pillow==11.0.0 cairosvg==2.7.1
+      - name: Fonts and logo
+        run: |
+          curl -fsSL -o logo.svg https://athar.ac/assets/brand/athar-mark-on-navy.svg || echo "Logo not downloaded"
+          python ig_carousel.py fonts
+      - name: Render
+        run: |
+          id=$(head -n1 .ig-preview | awk '{print $1}')
+          python ig_photos.py fetch "$id" /tmp/p
+          python ig_carousel.py render "$id" /tmp/p /tmp/o
+          python instagram.py caption "$id" /tmp/p/credits.json > /tmp/o/caption.txt
+          cp /tmp/p/credits.json /tmp/o/
+          python - <<'EOF'
+          from PIL import Image
+          import glob
+          files = sorted(glob.glob('/tmp/o/ig-*.png'), key=lambda f: int(f.split('-')[-1].split('.')[0]))
+          ims = [Image.open(f).resize((360, 450)) for f in files]
+          cols = 4
+          rows = (len(ims) + cols - 1) // cols
+          s = Image.new('RGB', (360 * cols, 450 * rows), (7, 20, 38))
+          for k, im in enumerate(ims):
+              s.paste(im, ((k % cols) * 360, (k // cols) * 450))
+          s.save('/tmp/o/overview.jpg', quality=88)
+          EOF
+      - name: Save to the ig-preview branch
+        run: |
+          git config user.name "athar-telegram-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan ig-preview
+          git rm -rfq .
+          git clean -fdxq
+          cp /tmp/o/* .
+          git add -A
+          git commit -qm "Instagram preview"
+          git push -qf origin ig-preview

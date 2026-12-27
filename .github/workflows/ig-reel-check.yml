@@ -1,0 +1,44 @@
+name: Instagram reel check
+
+# Started when .ig-reel-check changes (its first word is a post id). Uploads that
+# post's Reel video to a test container and waits until Instagram has processed it.
+# Publishes nothing; the report goes to the ig-reel-check branch.
+on:
+  push:
+    branches: [main]
+    paths: [".ig-reel-check"]
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pyyaml==6.0.2 pillow==11.0.0
+      - name: Check
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: |
+          set +e
+          id=$(head -n1 .ig-reel-check | awk '{print $1}')
+          { echo "Run: $(TZ=Europe/Moscow date '+%Y-%m-%d %H:%M') Moscow"; python instagram.py reel-check "$id" 2>&1; echo "exit $?"; } > /tmp/report.txt
+          cat /tmp/report.txt
+      - name: Save report
+        if: always()
+        run: |
+          git config user.name "athar-telegram-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp /tmp/report.txt /tmp/r.txt 2>/dev/null || echo "No report" > /tmp/r.txt
+          git checkout -q --orphan ig-reel-check
+          git rm -rfq .
+          git clean -fdxq
+          cp /tmp/r.txt report.txt
+          git add report.txt
+          git commit -qm "Instagram reel check"
+          git push -qf origin ig-reel-check

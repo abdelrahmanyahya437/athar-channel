@@ -17,6 +17,11 @@ bot_username: myathar_bot
 default_time: "19:00"
 default_reminder_time: "15:00"   # لبوستات kind: reminder
 
+# انستجرام (@_athar.ac_): البوست بينزل هناك بس لو عليه instagram: approved.
+instagram_login: facebook            # توكن صفحة فيسبوك «Athar - أثـر» المربوطة بالحساب
+instagram_media_repo: abdelrahmanyahya437/athar-channel
+instagram_media_branch: ig-media     # صور الانستا بتترفع هنا قبل النشر بلحظات
+
 posts:
   # نموذج قازان من المواصفات، للمعاينة بس. approved: false وتاريخه فات، فعمره ما هينزل.
   - id: example-kazan

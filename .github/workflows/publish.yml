@@ -149,3 +149,28 @@ jobs:
           git commit -m "Record sent post ${{ steps.pick.outputs.id }}"
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
           exit 1
+
+      # Instagram runs after the Telegram post is out and recorded, so a problem
+      # there can't stop or repeat the Telegram post. It publishes only a post (or an
+      # Instagram-only copy of it) marked `instagram: approved` in posts.yaml.
+      - name: Instagram
+        if: steps.pick.outputs.id != '' && (github.event_name == 'schedule' || inputs.mode == 'publish')
+        continue-on-error: true
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          pip install --quiet cairosvg==2.7.1
+          python instagram.py publish "${{ steps.pick.outputs.id }}" out
+          python instagram.py publish-copies "${{ steps.pick.outputs.id }}" out-copies
+
+      - name: Record Instagram posts
+        if: always() && steps.pick.outputs.id != ''
+        run: |
+          if git diff --quiet -- ig_sent.json; then exit 0; fi
+          git config user.name "athar-telegram-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ig_sent.json
+          git commit -m "Record Instagram post ${{ steps.pick.outputs.id }}"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

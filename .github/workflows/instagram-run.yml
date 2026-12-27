@@ -1,0 +1,77 @@
+name: Instagram run
+
+# Started by a push that changes .ig-run, on a schedule, or by hand. It checks the account and
+# publishes any post marked `instagram: approved` whose time has passed and that
+# isn't on Instagram yet. The report (no secrets) goes to the ig-report branch.
+on:
+  push:
+    branches: [main]
+    paths: [".ig-run"]
+  schedule:
+    # Moscow is UTC+3: 15:10, 19:10 and 19:40 Moscow, so an approved Instagram post
+    # whose time has come goes out without anyone pushing .ig-run.
+    - cron: "10 12,16 * * *"
+    - cron: "40 16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pyyaml==6.0.2 pillow==11.0.0 cairosvg==2.7.1
+      - name: Fonts and logo
+        run: |
+          sudo apt-get install -y -qq fonts-noto-color-emoji > /dev/null
+          curl -fsSL -o logo.svg https://athar.ac/assets/brand/athar-mark-on-navy.svg || echo "Logo not downloaded"
+      - name: Check and publish
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          IG_HELPER_TOKEN: ${{ secrets.IG_HELPER_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set +e
+          {
+            echo "Run: $(TZ=Europe/Moscow date '+%Y-%m-%d %H:%M') Moscow"
+            echo "Secrets: INSTAGRAM_ACCESS_TOKEN=$([ -n "$INSTAGRAM_ACCESS_TOKEN" ] && echo set || echo missing) IG_HELPER_TOKEN=$([ -n "$IG_HELPER_TOKEN" ] && echo set || echo "not set, using this repo's own token")"
+            echo "## check"
+            python instagram.py check 2>&1
+            echo "exit $?"
+            for id in $(python instagram.py pending); do
+              echo "## publish $id"
+              rm -rf "out-$id"
+              python publish.py render "$id" "out-$id" 2>&1 && python instagram.py publish "$id" "out-$id" 2>&1
+              echo "exit $?"
+            done
+          } > /tmp/ig-report.txt
+          cat /tmp/ig-report.txt
+      - name: Save report and record posts
+        if: always()
+        run: |
+          git config user.name "athar-telegram-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet -- ig_sent.json; then
+            git add ig_sent.json
+            git commit -qm "Record Instagram posts"
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          fi
+          cp /tmp/ig-report.txt /tmp/report.txt 2>/dev/null || echo "No report" > /tmp/report.txt
+          git checkout -q --orphan ig-report
+          git rm -rfq .
+          cp /tmp/report.txt report.txt
+          git add report.txt
+          git commit -qm "Instagram run report"
+          git push -qf origin ig-report

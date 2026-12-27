@@ -1,0 +1,65 @@
+name: Site snapshot
+
+# Started when .site-snap changes. Saves the text of a few athar.ac pages to the
+# site-snap branch, so posts can be checked against the site. Publishes nothing.
+on:
+  push:
+    branches: [main]
+    paths: [".site-snap"]
+
+permissions:
+  contents: write
+
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install --quiet beautifulsoup4==4.12.3
+          sudo apt-get install -y -qq poppler-utils > /dev/null
+      - name: Fetch pages
+        run: |
+          mkdir -p /tmp/s
+          n=0
+          while read -r path; do
+            [ -z "$path" ] && continue
+            case "$path" in
+              http*.pdf)
+                n=$((n+1))
+                curl -fsSL -A "Mozilla/5.0" "$path" -o "/tmp/s/pdf$n.pdf" && pdftotext -layout "/tmp/s/pdf$n.pdf" "/tmp/s/pdf$n.txt" || echo "failed $path" >> /tmp/s/errors.txt
+                echo "pdf$n = $path" >> /tmp/s/index.txt ;;
+              http*)
+                # Official pages may be built by scripts, so read them as Chrome shows them.
+                n=$((n+1))
+                google-chrome --headless=new --no-sandbox --disable-gpu --virtual-time-budget=15000 --dump-dom "$path" > "/tmp/s/web$n.html" 2>/dev/null || echo "failed $path" >> /tmp/s/errors.txt
+                echo "web$n = $path" >> /tmp/s/index.txt ;;
+              *)
+                name=$(echo "$path" | tr '/' '_' | sed 's/^_*//; s/_*$//'); [ -z "$name" ] && name=home
+                curl -fsSL -A "Mozilla/5.0" "https://athar.ac$path" -o "/tmp/s/$name.html" || echo "failed $path" >> /tmp/s/errors.txt ;;
+            esac
+          done < .site-snap
+          python - <<'EOF'
+          import glob, re
+          from bs4 import BeautifulSoup
+          for f in glob.glob('/tmp/s/*.html'):
+              s = BeautifulSoup(open(f, encoding='utf-8', errors='ignore'), 'html.parser')
+              for t in s(['script', 'style', 'noscript']):
+                  t.decompose()
+              text = re.sub(r'\n\s*\n+', '\n', s.get_text('\n'))
+              links = sorted({a.get('href') for a in s.find_all('a') if a.get('href')})
+              open(f[:-5] + '.txt', 'w').write(text + '\n\n--- links ---\n' + '\n'.join(links))
+          EOF
+      - name: Save
+        run: |
+          git config user.name "athar-telegram-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan site-snap
+          git rm -rfq .
+          git clean -fdxq
+          cp /tmp/s/*.txt . 2>/dev/null || true
+          rm -f pdf*.pdf
+          git add -A
+          git commit -qm "Site snapshot" --allow-empty
+          git push -qf origin site-snap
