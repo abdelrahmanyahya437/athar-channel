@@ -1400,3 +1400,62 @@ posts:
         pill: Application closes 13 Jan
         elig: "Bachelor's and master's applicants"
         facts: [10 subjects, Worked explanations, Mock interview]
+
+  # إعلان حماية حساب ruID وجوسوسلوجي: طلبه ٢٧ ديسمبر («ظبط افضل نسخة وجهز وانشر»). معاينة الأول.
+  - id: account-safety-2026-12-27
+    time: "2026-12-27 20:20"
+    kind: announcement
+    card_langs: [ar, en]
+    approved: true  # his «ظبط افضل نسخة وجهز وانشر» 27 Dec 20:03; DM preview first, publish on his yes
+    text: |
+      🔐 حسابك على ruID وجوسوسلوجي ليك إنت بس
+      > من موسم ٢٠٢٧/٢٨ التقديم على منحة الحكومة الروسية بقى من خلالهم
+
+      ━━━━━━━━━━
+      ❓ *يعني إيه؟*
+
+      • *جوسوسلوجي (Госуслуги):* بوابة الخدمات الحكومية الروسية، ومنها بتقدّم على المنحة وبتجيلك النتيجة
+      • *ruID:* تطبيق الهوية الرسمي اللي بتعمل منه حسابك، وبيه بتدخل جوسوسلوجي
+
+      🪪 *اعتبره زي الباسبور*
+
+      الحساب ده باسمك وببياناتك، وبيفضل معاك من أول التقديم وطول إجراءاتك في روسيا. علشان كده اللي معاه دخوله ممكن يطّلع على بياناتك، أو يعدّل في طلبك، أو يقفلك برّه، والضرر ممكن يظهر بعدين.
+
+      ━━━━━━━━━━
+      ✅ *احمي نفسك*
+
+      • اعمل الحساب *بنفسك*، برقمك وإيميلك إنت
+      • ما تبعتش لحد الباسورد ولا الكود اللي بيوصلك
+      • ما تسيبش حسابك مع حد، حتى لو هيساعدك
+      • لو حد عمله لك قبل كده، غيّر الباسورد واتأكد إن الرقم والإيميل بتوعك
+
+      🤝 *مش عارف تقدّم؟*
+
+      • لما التقديم على منحة الحكومة يفتح، روح *البيت الروسي* وهيساعدوك فيه
+      • مفيش داعي تستعجل أو تدي حسابك لحد، استنى الفتح وروح
+
+      الموضوع أسهل ما تتخيل، واحنا معاك خطوة بخطوة في دليل أثر 👇
+
+      ربنا يكتب لكم الخير والتوفيق والسداد ♥️🤝
+    buttons:
+      - text: دليل عمل حساب ruID
+        url: https://athar.ac/assets/guides/ruid-registration-ar.pdf
+      - text: ruID account guide
+        url: https://athar.ac/assets/guides/ruid-registration-en.pdf
+    cards:
+      ar:
+        kicker: منحة الحكومة الروسية ٢٠٢٧/٢٨
+        title: حسابك {ليك إنت بس}
+        sub: ruID وجوسوسلوجي زي الباسبور بتاعك
+        pill: اعمله بنفسك وما تديهوش لحد
+        elig_label: لو محتاج مساعدة
+        elig: البيت الروسي بيساعدك لما التقديم يفتح
+        facts: [رقمك وإيميلك, ما تبعتش الكود, غيّر الباسورد]
+      en:
+        kicker: Russian Government Scholarship 2027/28
+        title: "Your account is {yours alone}"
+        sub: Treat ruID and Gosuslugi like your passport
+        pill: Create it yourself, share it with no one
+        elig_label: Need help?
+        elig: Russian House helps once applications open
+        facts: [Your number and email, Never share codes, Change your password]
