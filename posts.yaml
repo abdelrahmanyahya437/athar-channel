@@ -1342,3 +1342,61 @@ posts:
         url: https://athar.ac/en/opportunities/rsuh-economic-vector
       - text: Русский
         url: https://athar.ac/ru/opportunities/rsuh-economic-vector
+
+  # إعلان تدريب رودن: طلب نشره ٢٧ ديسمبر («كله مجاني / انشر دلوقت»، «وخلي اللينك زراير»، «عربي وانجليزي»، «وصور اكيد»).
+  - id: rudn-practice-2026-12-27
+    time: "2026-12-27 18:05"
+    kind: announcement
+    closes: "2027-01-13"
+    card_langs: [ar, en]  # «عربي وانجليزي»
+    approved: true  # his «انشر دلوقت» 27 Dec 17:40 + «وصور اكيد»; preview to his DM first
+    text: |
+      🎯 مقدّم على أولمبياد رودن؟ ابدأ تدرّب من النهارده
+      > عملنا لك على أثر *بنك أسئلة* وتجهيز كامل للمقابلة *ببلاش*، للبكالوريوس والماجستير
+
+      ━━━━━━━━━━
+      🧠 *بنك الأسئلة*
+
+      • ١٠ مواد، منها الأحياء والكيمياء والرياضيات والفيزياء واللغة الروسية
+      • اختبارات قصيرة من ١٠ أسئلة، وتصحيح فوري
+      • شرح بالعربي لطريقة الحل، وليه باقي الاختيارات غلط
+
+      🎙 *التجهيز للمقابلة*
+
+      • اللجنة بتقيّم إيه، والمقابلة ماشية إزاي
+      • أسئلة كل مادة بإجابات نموذجية
+      • *مقابلة تجريبية بالصوت* تتدرّب عليها لوحدك
+      • خطة أسبوع قبل المقابلة
+
+      ━━━━━━━━━━
+      ⏳ *آخر موعد للاستمارة ١٣ يناير* (والماجستير ١٤)، والاختبارات من ١٧ يناير
+
+      ⚠ التدريب من إعداد أثر، مش مصدر رسمي من الجامعة
+
+      💬 إيه مادتك؟ اكتبها تحت المنشور
+
+      ربنا يكتب لكم الخير والتوفيق والسداد ♥️🤝
+    buttons:
+      - text: ابدأ التدريب
+        url: https://athar.ac/tutors/practice/rudn/
+      - text: جهّز للمقابلة
+        url: https://athar.ac/tutors/practice/rudn/interview/
+      - text: Start practising
+        url: https://athar.ac/en/tutors/practice/rudn/
+      - text: Interview prep
+        url: https://athar.ac/en/tutors/practice/rudn/interview/
+    cards:
+      ar:
+        kicker: تدريب مجاني من أثر
+        title: جهّز لأولمبياد {رودن}
+        sub: بنك أسئلة وتجهيز كامل للمقابلة
+        pill: آخر موعد للاستمارة ١٣ يناير
+        elig: للبكالوريوس والماجستير
+        facts: [١٠ مواد, شرح بالعربي, مقابلة تجريبية]
+      en:
+        kicker: Free practice by Athar
+        title: "Get ready for the {RUDN} Olympiad"
+        sub: Question bank and full interview prep
+        pill: Application closes 13 Jan
+        elig: "Bachelor's and master's applicants"
+        facts: [10 subjects, Worked explanations, Mock interview]

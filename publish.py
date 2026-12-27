@@ -39,6 +39,12 @@ TZ = ZoneInfo("Europe/Moscow")
 EARLY = timedelta(minutes=25)   # a run this early renders the cards, then waits
 LATE = timedelta(hours=2)       # past this, the post is not sent automatically
 LANGS = ("ar", "en", "ru")
+
+
+def card_langs(post):
+    """Card languages of a post: the three by default, or only those it has."""
+    cards = post.get("cards") or {}
+    return tuple(l for l in LANGS if l in cards) if post.get("card_langs") else (LANGS if cards else ())
 SENDS = {"sendPhoto", "sendMessage", "sendRichMessage"}
 HASHTAG = "#منحة_اليوم"
 DUA = "ربنا يكتب لكم الخير والتوفيق والسداد ♥️🤝"
@@ -168,7 +174,7 @@ def check_post(post):
             problems.append("missing envelope.to")
     if not post.get("cards") and not post.get("images") and post.get("kind") != "reminder" and not text_only:
         problems.append("missing cards")
-    for lang in (LANGS if post.get("cards") else ()):
+    for lang in card_langs(post):
         card = (post.get("cards") or {}).get(lang) or {}
         for key in ("kicker", "title", "sub", "pill", "elig", "facts"):
             if not card.get(key):
@@ -454,7 +460,7 @@ def render(post_id, outdir):
     n = days_left(config, post)
     out = Path(outdir).resolve()
     out.mkdir(parents=True, exist_ok=True)
-    langs = LANGS if post.get("cards") else ()
+    langs = card_langs(post)
     if post.get("images"):
         # Ready-made images (for example a carousel) are sent as they are, in order.
         langs = ()
@@ -649,7 +655,7 @@ def publish(post_id, outdir, private_preview=False):
         elif post.get("images"):
             card_files = [out / f"card-{i}.png" for i in range(1, len(post["images"]) + 1)]
         else:
-            card_files = [out / f"card-{lang}.png" for lang in (LANGS if post.get("cards") else ())]
+            card_files = [out / f"card-{lang}.png" for lang in card_langs(post)]
         for card_file in card_files:
             msg = api(token, "sendPhoto", {"chat_id": upload_chat, "disable_notification": "true"},
                       files={"photo": card_file}, retry_send=True)
