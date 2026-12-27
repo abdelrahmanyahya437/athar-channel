@@ -225,12 +225,12 @@ entries:
 include:
   /opportunities/legal-heights-olympiad/: bachelor
   /opportunities/mgimo-school-olympiad/: bachelor
-  /opportunities/amur-mathematics/: auto
+  /opportunities/amur-mathematics/: master
   /opportunities/north-eastern-school-olympiad/: bachelor
   /opportunities/uust-global-challenge/: bachelor
-  /opportunities/siberian-nut-olympiad/: auto
-  /opportunities/saratov-ecology/: auto
-  /opportunities/art-of-graphics/: auto
-  /opportunities/rafu-olympiad/: auto
-  /opportunities/ipolytech-engineers/: auto
+  /opportunities/siberian-nut-olympiad/: master
+  /opportunities/saratov-ecology/: master
+  /opportunities/art-of-graphics/: bachelor
+  /opportunities/rafu-olympiad/: master
+  /opportunities/ipolytech-engineers/: master
   /opportunities/rgiis-ip-school-olympiad/: bachelor
