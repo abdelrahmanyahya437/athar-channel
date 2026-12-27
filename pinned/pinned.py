@@ -433,7 +433,7 @@ def build(out, day=None):
     write_entries(data)
 
     results = {}
-    for style in STYLES:
+    for style in [cfg.get("style", "names")]:   # only the style the post uses
         text, counts, steps = fit(cfg, entries, day, style)
         length = tg_len(plain(text))
         if length > LIMIT:
