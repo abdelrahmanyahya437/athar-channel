@@ -1,0 +1,9 @@
+# إعدادات تحديث البوست المثبت.
+chat_id: -1002551955185        # قناة @abdelrahman_yahya_11
+message_id: 888                # البوست المثبت اللي بيتعدّل
+bot_username: myathar_bot
+owner_id: 0                    # مش مكتوب هنا لأن المستودع عام: بيتاخد من السر OWNER_ID لو موجود، وإلا من صاحب القناة
+update_time: "11:00"              # the schedule runs at 07:55 UTC = 10:55 Moscow; the edit lands about 11:00
+listing_url: "https://athar.ac/opportunities/"
+style: names                    # names = اسم الفرصة نفسه لينك | buttons = زرار لكل فرصة
+quota_note: "منحة الحكومة الروسية 2027/28: لسه ما وثّقناش فتح التقديم ونموذج الطلب. تابع إعلان البيت الروسي أو السفارة الروسية في بلدك."

@@ -1,0 +1,99 @@
+name: Pinned post
+
+on:
+  # Daily 11:00 Moscow update of pinned post 888 (approved by the owner on 18 Dec 2026).
+  # 07:55 UTC builds and edits (about 11:00 Moscow); 08:20 and 08:45 only run if that one didn't.
+  schedule:
+    - cron: "55 7 * * *"
+    - cron: "20,45 8 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = can the bot edit post 888, build = build and report only, dm = build and send the owner a private copy, edit = update post 888 now"
+        type: choice
+        options: [check, build, dm, edit]
+        default: dm
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pinned
+  cancel-in-progress: false
+
+jobs:
+  pinned:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Stop if today's update is already done
+        id: done
+        if: github.event_name == 'schedule'
+        run: |
+          today=$(TZ=Europe/Moscow date +%F)
+          if [ -f pinned/state.json ] && grep -q "\"last_edit_day\": \"$today\"" pinned/state.json; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"; echo "Already updated today"
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet pyyaml==6.0.2
+
+      - name: Bot check
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'check'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          OWNER_ID: ${{ secrets.OWNER_ID }}
+        run: python pinned/pinned.py check
+
+      - name: Build the post and check every link
+        if: steps.done.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.mode != 'check')
+        run: python pinned/pinned.py build pout
+
+      - name: Save the build report to the pinned-preview branch
+        if: always() && steps.done.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.mode != 'check')
+        run: |
+          [ -f pout/report.json ] || exit 0
+          mkdir -p /tmp/pp && cp pout/report.json pout/post-*.html pinned/entries.yaml /tmp/pp/
+          git config user.name "athar-telegram-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan pinned-preview
+          git rm -rfq .
+          cp /tmp/pp/* .
+          git add report.json post-*.html entries.yaml
+          git commit -qm "Pinned post build $(date -u +%F)"
+          git push -qf origin pinned-preview
+          git checkout -q -f main
+          cp /tmp/pp/entries.yaml pinned/entries.yaml
+
+      - name: Private preview
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'dm'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          OWNER_ID: ${{ secrets.OWNER_ID }}
+        run: python pinned/pinned.py dm pout
+
+      - name: Edit post 888
+        if: steps.done.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.mode == 'edit')
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          OWNER_ID: ${{ secrets.OWNER_ID }}
+        run: python pinned/pinned.py edit pout
+
+      - name: Record the update
+        if: always() && steps.done.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.mode == 'edit')
+        run: |
+          git add -N pinned/state.json 2>/dev/null || true
+          if git diff --quiet -- pinned/state.json pinned/entries.yaml; then exit 0; fi
+          git config user.name "athar-telegram-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pinned/state.json pinned/entries.yaml
+          git commit -m "Pinned post updated"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
