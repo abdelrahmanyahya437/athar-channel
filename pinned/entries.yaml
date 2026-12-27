@@ -221,3 +221,16 @@ entries:
   button: SPbU دكتوراه
   name: أولمبياد جامعة سانت بطرسبرغ (SPbU)
   url: https://athar.ac/opportunities/spbu-int-phd/
+# الفرص اللي صاحب القناة طلب إضافتها حتى لو موقعها الرسمي ما فتحش من برة روسيا (27 ديسمبر 2026)
+include:
+  /opportunities/legal-heights-olympiad/: bachelor
+  /opportunities/mgimo-school-olympiad/: bachelor
+  /opportunities/amur-mathematics/: auto
+  /opportunities/north-eastern-school-olympiad/: bachelor
+  /opportunities/uust-global-challenge/: bachelor
+  /opportunities/siberian-nut-olympiad/: auto
+  /opportunities/saratov-ecology/: auto
+  /opportunities/art-of-graphics/: auto
+  /opportunities/rafu-olympiad/: auto
+  /opportunities/ipolytech-engineers/: auto
+  /opportunities/rgiis-ip-school-olympiad/: bachelor

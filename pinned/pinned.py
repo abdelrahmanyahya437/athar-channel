@@ -238,7 +238,16 @@ def read_detail(url):
     # official sites are often slow or closed to servers abroad: one quick try
     off_status = link_status(official, tries=1, timeout=12)[0] if official else 0
     confirmed = "موعد مؤكَّد من المصدر الرسمي" in after[:1500]
-    return {"title": title, "closes": closes, "closed": closed, "level": level, "confirmed": confirmed,
+    i = text.find("لمن هذه الفرصة")
+    who = text[i + 15:i + 315] if i >= 0 else ""
+    if not level and who:
+        if "دكتوراه" in who or "أسبيرانتورا" in who:
+            level = "phd"
+        elif "ماجستير" in who or "طلاب البكالوريوس" in who or "طلبة البكالوريوس" in who:
+            level = "master"
+        elif any(w in who for w in ("الصفوف", "الصف ", "المدارس", "المدرسة", "مدرسي")):
+            level = "bachelor"
+    return {"title": title, "who": who, "closes": closes, "closed": closed, "level": level, "confirmed": confirmed,
             "official": official, "official_status": off_status}
 
 
@@ -380,6 +389,7 @@ def build(out, day=None):
 
     tracked = {re.sub(r"^https://athar\.ac", "", e["url"]) for e in data["entries"]}
     skip = set(data.get("skip") or [])
+    include = data.get("include") or {}   # paths the owner asked to add even without an official-page check
     candidates = []
     for path, cs in by_path.items():
         if path in tracked or path in skip:
@@ -394,12 +404,12 @@ def build(out, day=None):
         except Exception as ex:
             candidates.append({"path": path, "why": f"page not readable ({type(ex).__name__})"})
             continue
-        level = d["level"] or next((v for k, v in LEVEL_WORDS.items() if k in c["section"]), None) \
+        level = (include.get(path) if include.get(path) not in (None, "auto") else None) or d["level"] or next((v for k, v in LEVEL_WORDS.items() if k in c["section"]), None) \
             or next((v for k, v in LEVEL_WORDS.items() if k in d["title"]), None)
         why = None
         if d["closed"] or not d["closes"] or d["closes"] < day:
             why = "its own page shows no open closing date"
-        elif d["official_status"] != 200 and not d["confirmed"]:
+        elif d["official_status"] != 200 and not d["confirmed"] and path not in include:
             why = (f"official page {d['official'] or 'not linked'} answered {d['official_status']}, "
                    "and athar.ac doesn't mark the date as confirmed from the official source")
         elif not level or not d["title"]:
@@ -407,7 +417,7 @@ def build(out, day=None):
         elif link_status(url)[0] != 200:
             why = "its athar.ac page did not answer 200"
         if why:
-            candidates.append({"path": path, "why": why, "title": d["title"], "level": level,
+            candidates.append({"path": path, "why": why, "title": d["title"], "level": level, "who": d["who"][:200],
                                "section": c["section"], "official_status": d["official_status"],
                                "confirmed": d["confirmed"]})
             continue
