@@ -27,6 +27,18 @@ entries:
   name: أولمبياد РГГУ للمدارس
   url: https://athar.ac/opportunities/rsuh-olympiad/
 - level: bachelor
+  closes: '2027-01-11'
+  button: 'أولمبياد «القمم القانونية!» '
+  name: أولمبياد «القمم القانونية!» المدرسي
+  url: https://athar.ac/opportunities/legal-heights-olympiad/
+  added: '2026-12-27'
+- level: bachelor
+  closes: '2027-01-12'
+  button: أولمبياد МГИМО المدرسي
+  name: أولمبياد МГИМО المدرسي
+  url: https://athar.ac/opportunities/mgimo-school-olympiad/
+  added: '2026-12-27'
+- level: bachelor
   closes: 2027-01-15
   button: غازبروم
   name: أولمبياد «غازبروم» القطاعية
@@ -59,6 +71,12 @@ entries:
   url: https://athar.ac/opportunities/plekhanov-school-olympiad/
   added: '2026-12-19'
 - level: bachelor
+  closes: '2027-01-20'
+  button: أولمبياد الشمال الشرقي المدر
+  name: أولمبياد الشمال الشرقي المدرسي (СВОШ)
+  url: https://athar.ac/opportunities/north-eastern-school-olympiad/
+  added: '2026-12-27'
+- level: bachelor
   closes: 2027-01-21
   button: عمارة سيبيريا
   name: أولمبياد سيبيريا «الإبداع المعماري والتصميمي»
@@ -70,6 +88,12 @@ entries:
   name: المسابقة الإقليمية لطلاب المدارس في الدائرة التعليمية الجامعية بتشيليابينسك
   url: https://athar.ac/opportunities/chelsu-regional-contest/
   added: '2026-12-19'
+- level: bachelor
+  closes: '2027-01-25'
+  button: تحدي أوفا العالمي للأعمال وا
+  name: تحدي أوفا العالمي للأعمال والشرق والدبلوماسية
+  url: https://athar.ac/opportunities/uust-global-challenge/
+  added: '2026-12-27'
 - level: bachelor
   closes: 2027-01-30
   button: الثقافة والفنون
@@ -104,6 +128,12 @@ entries:
   note: صفوف 7–11
   url: https://athar.ac/opportunities/umov-olympiad/
 - level: bachelor
+  closes: '2027-02-27'
+  button: أولمبياد فن الجرافيك
+  name: أولمبياد فن الجرافيك
+  url: https://athar.ac/opportunities/art-of-graphics/
+  added: '2026-12-27'
+- level: bachelor
   closes: 2027-03-01
   button: المالية للشباب
   name: أولمبياد الجامعة المالية الدولية للشباب
@@ -114,6 +144,12 @@ entries:
   button: أدرس في أوليانوفسك
   name: أولمبياد «أدرس في أوليانوفسك»
   url: https://athar.ac/opportunities/study-in-ulyanovsk-school/
+- level: bachelor
+  closes: '2027-04-01'
+  button: أولمبياد الملكية الفكرية الد
+  name: أولمبياد الملكية الفكرية الدولي لطلاب المدارس
+  url: https://athar.ac/opportunities/rgiis-ip-school-olympiad/
+  added: '2026-12-27'
 - level: master
   closes: 2027-01-10
   button: المتجه الاقتصادي
@@ -130,6 +166,12 @@ entries:
   button: ميجا ITMO
   name: ميجا-أولمبياد ITMO
   url: https://athar.ac/opportunities/itmo-mega-olympiad/
+- level: master
+  closes: '2027-01-13'
+  button: أولمبياد آمور الدولي للرياضي
+  name: أولمبياد آمور الدولي للرياضيات
+  url: https://athar.ac/opportunities/amur-mathematics/
+  added: '2026-12-27'
 - level: master
   closes: 2027-01-18
   button: Creative Code
@@ -162,6 +204,12 @@ entries:
   name: أولمبياد الجامعة الفيدرالية الجنوبية (SFedU)
   note: النهائي 3–8 فبراير
   url: https://athar.ac/opportunities/sfedu-master-olympiad/
+- level: master
+  closes: '2027-01-31'
+  button: أولمبياد «الجوزة السيبيرية»
+  name: أولمبياد «الجوزة السيبيرية»
+  url: https://athar.ac/opportunities/siberian-nut-olympiad/
+  added: '2026-12-27'
 - level: master
   closes: 2027-02-01
   button: الروسية والإنجليزية
@@ -200,6 +248,12 @@ entries:
   name: أولمبياد Udmurt «INGENIUM»
   url: https://athar.ac/opportunities/udsu-ingenium/
 - level: master
+  closes: '2027-02-26'
+  button: أولمبياد البيئة للطلاب
+  name: أولمبياد البيئة للطلاب
+  url: https://athar.ac/opportunities/saratov-ecology/
+  added: '2026-12-27'
+- level: master
   closes: 2027-02-28
   button: ستارت-أب PNU
   name: مسابقة «أول ستارت-أب مع PNU»
@@ -211,6 +265,18 @@ entries:
   note: لخريجي البكالوريوس
   url: https://athar.ac/opportunities/finuniv-olympiad/
 - level: master
+  closes: '2027-03-01'
+  button: أولمبياد الجامعة الشبكية الر
+  name: أولمبياد الجامعة الشبكية الروسية الأفريقية
+  url: https://athar.ac/opportunities/rafu-olympiad/
+  added: '2026-12-27'
+- level: master
+  closes: '2027-03-10'
+  button: Engineers iPolytech ٢٠٢٧
+  name: Engineers iPolytech ٢٠٢٧
+  url: https://athar.ac/opportunities/ipolytech-engineers/
+  added: '2026-12-27'
+- level: master
   closes: '2027-03-20'
   button: 'أولمبياد «كن ماجستيرًا!» من '
   name: أولمبياد «كن ماجستيرًا!» من جامعة СибУПК
@@ -221,7 +287,6 @@ entries:
   button: SPbU دكتوراه
   name: أولمبياد جامعة سانت بطرسبرغ (SPbU)
   url: https://athar.ac/opportunities/spbu-int-phd/
-# الفرص اللي صاحب القناة طلب إضافتها حتى لو موقعها الرسمي ما فتحش من برة روسيا (27 ديسمبر 2026)
 include:
   /opportunities/legal-heights-olympiad/: bachelor
   /opportunities/mgimo-school-olympiad/: bachelor
