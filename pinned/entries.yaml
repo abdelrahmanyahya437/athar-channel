@@ -20,7 +20,7 @@ entries:
   closes: 2027-01-11
   button: كوتافين قانون
   name: أولمبياد كوتافين في القانون
-  url: https://athar.ac/opportunities/i/kutafin-school-olympiad-in-law-71/
+  url: https://athar.ac/opportunities/kutafin-law-olympiad/
 - level: bachelor
   closes: 2027-01-11
   button: РГГУ مدارس
@@ -56,19 +56,19 @@ entries:
   closes: '2027-01-20'
   button: أولمبياد بليخانوف المدرسي
   name: أولمبياد بليخانوف المدرسي
-  url: https://athar.ac/opportunities/i/plekhanov-school-olympiad-68/
+  url: https://athar.ac/opportunities/plekhanov-school-olympiad/
   added: '2026-12-19'
 - level: bachelor
   closes: 2027-01-21
   button: عمارة سيبيريا
   name: أولمبياد سيبيريا «الإبداع المعماري والتصميمي»
   note: صفوف 9–11، الجولة الأولى عن بُعد
-  url: https://athar.ac/opportunities/i/siberian-interregional-olympiad-architectural-and-design-cre-85/
+  url: https://athar.ac/opportunities/nsuada-architecture-design/
 - level: bachelor
   closes: '2027-01-25'
   button: المسابقة الإقليمية لطلاب الم
   name: المسابقة الإقليمية لطلاب المدارس في الدائرة التعليمية الجامعية بتشيليابينسك
-  url: https://athar.ac/opportunities/i/regional-school-students-contest-of-the-chelyabinsk-universi-176/
+  url: https://athar.ac/opportunities/chelsu-regional-contest/
   added: '2026-12-19'
 - level: bachelor
   closes: 2027-01-30
@@ -144,7 +144,7 @@ entries:
   closes: '2027-01-20'
   button: أولمبياد الشهادات «مسار المس
   name: أولمبياد الشهادات «مسار المستقبل»
-  url: https://athar.ac/opportunities/i/trajectory-of-the-future-certification-olympiad-145/
+  url: https://athar.ac/opportunities/trajectory-of-the-future/
   added: '2026-12-19'
 - level: master
   closes: 2027-01-21
@@ -203,7 +203,7 @@ entries:
   closes: 2027-02-28
   button: ستارت-أب PNU
   name: مسابقة «أول ستارت-أب مع PNU»
-  url: https://athar.ac/opportunities/i/1st-startup-with-pnu-172/
+  url: https://athar.ac/opportunities/pnu-first-startup/
 - level: master
   closes: 2027-03-01
   button: المالية للشباب
