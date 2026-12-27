@@ -1403,10 +1403,10 @@ posts:
 
   # إعلان حماية حساب ruID وجوسوسلوجي: طلبه ٢٧ ديسمبر («ظبط افضل نسخة وجهز وانشر»). معاينة الأول.
   - id: account-safety-2026-12-27
-    time: "2026-12-27 20:20"
+    time: "2026-12-27 20:06"
     kind: announcement
     card_langs: [ar, en]
-    approved: true  # his «ظبط افضل نسخة وجهز وانشر» 27 Dec 20:03; DM preview first, publish on his yes
+    approved: true  # his «ظبط افضل نسخة وجهز وانشر» 27 Dec 20:03, then «انشر» 20:04 as the DM preview went out
     text: |
       🔐 حسابك على ruID وجوسوسلوجي ليك إنت بس
       > من موسم ٢٠٢٧/٢٨ التقديم على منحة الحكومة الروسية بقى من خلالهم
