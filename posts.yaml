@@ -1464,3 +1464,58 @@ posts:
         elig_label: Need help?
         elig: Russian House helps once applications open
         facts: [Your own email, Keep codes private, New password]
+
+  # منحة ٢٨ ديسمبر: وافق في الشات ٢٨ ديسمبر («جدوله ايوة»)، تنزل ١٩:٠٠.
+  - id: north-eastern-school-olympiad
+    date: "2026-12-28"
+    closes: "2027-01-20"
+    approved: true  # his «جدوله ايوة» 28 Dec 17:10
+    text: |
+      🎓 الأولمبياد الشمالية الشرقية لطلاب المدارس (СВОШ) · ⏳ [[days]]
+      > 🏅 *التقديم على البكالوريوس ضمن كوتة الحكومة الروسية* للفائزين والحاصلين على مراكز، مع قبول دون اختبارات أو ١٠٠ درجة في المادة، حسب المنظّم
+
+      ━━━━━━━━━━
+      📌 الفرصة في سطور
+
+      • *الجهة:* جامعة الشمال الشرقي الفيدرالية (СВФУ) في ياكوتسك
+      • *لمن:* طلاب الصفوف ٨–١١، ومنهم المواطنون الأجانب
+      • *المواد:* الروسية لغير الناطقين بها، والرياضيات والفيزياء والكيمياء والأحياء، والطب، والإنجليزية وغيرها
+      • *الصيغة:* تأهيلي عبر الإنترنت ومجاني، ونهائي عن بُعد بمراقبة بالفيديو لمن هم خارج روسيا
+      • *آخر موعد للتأهيلي:* *٢٠ يناير ٢٠٢٧*
+
+      ━━━━━━━━━━
+      📖 التفاصيل الكاملة وخطوات التسجيل على صفحة أثر عبر الأزرار أدناه.
+
+      💬 أيّ مادة ستختار؟ اكتبها تحت المنشور.
+
+      ربنا يكتب لكم الخير والتوفيق والسداد ♥️🤝
+      #منحة_اليوم
+    buttons:
+      - text: العربية
+        url: https://athar.ac/opportunities/north-eastern-school-olympiad/
+      - text: English
+        url: https://athar.ac/en/opportunities/north-eastern-school-olympiad/
+      - text: Русский
+        url: https://athar.ac/ru/opportunities/north-eastern-school-olympiad/
+    cards:
+      ar:
+        kicker: منحة اليوم
+        title: أولمبياد {СВОШ} لطلاب المدارس
+        sub: بكالوريوس ضمن الكوتة
+        pill: آخر موعد ٢٠ يناير ٢٠٢٧
+        elig: للصفوف ٨–١١ ومنهم الأجانب
+        facts: [تأهيلي أونلاين مجاني, نهائي عن بُعد]
+      en:
+        kicker: Daily Scholarship
+        title: "North-Eastern {School Olympiad}"
+        sub: "Bachelor's under the quota"
+        pill: Closes 20 Jan 2027
+        elig: Grades 8–11, foreigners included
+        facts: [Free online qualifier, Remote final]
+      ru:
+        kicker: Грант дня
+        title: "{Северо-Восточная} олимпиада школьников"
+        sub: Бакалавриат по квоте
+        pill: До 20 января 2027
+        elig: 8–11 классы, иностранцы
+        facts: [Отбор онлайн бесплатно, Финал дистанционно]
