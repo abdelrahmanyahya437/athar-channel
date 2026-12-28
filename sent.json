@@ -98,5 +98,10 @@
     "message_id": 1104,
     "due": "2026-12-27 20:06",
     "sent_at": "2026-12-27 20:07"
+  },
+  "north-eastern-school-olympiad": {
+    "message_id": 1106,
+    "due": "2026-12-28 19:00",
+    "sent_at": "2026-12-28 19:00"
   }
 }
