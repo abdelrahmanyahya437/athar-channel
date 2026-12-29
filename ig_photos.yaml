@@ -1,12 +1,11 @@
 # What the photo sheet looks at (Wikimedia Commons). Only free licenses are kept.
-# Dec 23: more city photos for the Siberia (Novosibirsk) and Gazprom (St Petersburg) carousels.
+# Dec 29: Plekhanov University (Moscow) for the Plekhanov school olympiad carousel.
 per_category: 12
-per_search: 10
-max: 84
+per_search: 12
+max: 60
 searches:
-  - "Novosibirsk Opera and Ballet Theatre"
-  - "Novosibirsk Ob river bridge"
-  - "Novosibirsk winter city"
-  - "Saint Petersburg Neva embankment"
-  - "Saint Petersburg Palace Square"
-  - "LETI Saint Petersburg university"
+  - "Plekhanov Russian University of Economics"
+  - "Плехановский университет здание"
+  - "Stremyanny lane Moscow"
+  - "Moscow Zamoskvorechye street"
+  - "Moscow river Kremlin embankment winter"
