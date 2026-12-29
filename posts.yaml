@@ -1538,3 +1538,59 @@ posts:
     buttons:
       - text: جرّب Claude Duet
         url: https://claude.ai/referral/8n5a4jkSFg?s=duet&e=android_channels
+
+  # منحة ٢٩ ديسمبر: وافق في الشات ٢٩ ديسمبر («جدول»)، تنزل ١٩:٠٠.
+  - id: plekhanov-school-olympiad
+    date: "2026-12-29"
+    closes: "2027-01-20"
+    approved: true  # his «جدول» 29 Dec 16:30 on the preview
+    text: |
+      🎓 أولمبياد بليخانوف لطلاب المدارس · ⏳ [[days]]
+      > 🏅 *التقديم على البكالوريوس ضمن كوتة الحكومة الروسية* للفائزين والحاصلين على مراكز، حسب المنظّم
+
+      ━━━━━━━━━━
+      📌 الفرصة في سطور
+
+      • *الجهة:* جامعة بليخانوف الروسية للاقتصاد (РЭУ) في موسكو
+      • *لمن:* طلاب الصفوف من الثامن إلى الحادي عشر وطلاب الكليات المتوسطة، ومنهم المواطنون الأجانب والدارسون خارج روسيا
+      • *المواد:* الاقتصاد، والثقافة المالية، واللغة الروسية، والإنجليزية، وغيرها
+      • *الصيغة:* تسجيل مجاني، ثم اختبار تأهيلي عبر الإنترنت بمحاولة واحدة لكل مادة
+      • *آخر موعد للتسجيل:* *٢٠ يناير ٢٠٢٧*، والتأهيلي حتى ٢٤ يناير
+      • *المرحلة النهائية:* فبراير ومارس ٢٠٢٧
+
+      ━━━━━━━━━━
+      📖 التفاصيل الكاملة وخطوات التسجيل على صفحة أثر عبر الأزرار أدناه.
+
+      💬 أيّ مادة ستختار؟ اكتبها تحت المنشور.
+
+      ربنا يكتب لكم الخير والتوفيق والسداد ♥️🤝
+      #منحة_اليوم
+    buttons:
+      - text: العربية
+        url: https://athar.ac/opportunities/plekhanov-school-olympiad/
+      - text: English
+        url: https://athar.ac/en/opportunities/plekhanov-school-olympiad/
+      - text: Русский
+        url: https://athar.ac/ru/opportunities/plekhanov-school-olympiad/
+    cards:
+      ar:
+        kicker: منحة اليوم
+        title: أولمبياد {بليخانوف} للمدارس
+        sub: بكالوريوس ضمن الكوتة
+        pill: آخر موعد ٢٠ يناير ٢٠٢٧
+        elig: للصفوف ٨–١١ من أي جنسية
+        facts: [تأهيلي أونلاين مجاني, اقتصاد وروسي وإنجليزي]
+      en:
+        kicker: Daily Scholarship
+        title: "{Plekhanov} School Olympiad"
+        sub: "Bachelor's under the quota"
+        pill: Closes 20 Jan 2027
+        elig: Grades 8–11, any nationality
+        facts: [Free online qualifier, Economics, Russian, English]
+      ru:
+        kicker: Грант дня
+        title: "{Плехановская} олимпиада школьников"
+        sub: Бакалавриат по квоте
+        pill: До 20 января 2027
+        elig: 8–11 классы, любое гражданство
+        facts: [Отбор онлайн бесплатно, Экономика, русский, английский]
