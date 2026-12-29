@@ -113,5 +113,10 @@
     "message_id": 1110,
     "due": "2026-12-29 17:12",
     "sent_at": "2026-12-29 17:13"
+  },
+  "plekhanov-school-olympiad": {
+    "message_id": 1111,
+    "due": "2026-12-29 19:00",
+    "sent_at": "2026-12-29 19:00"
   }
 }
