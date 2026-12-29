@@ -1519,3 +1519,22 @@ posts:
         pill: До 20 января 2027
         elig: 8–11 классы, иностранцы
         facts: [Отбор онлайн бесплатно, Финал дистанционно]
+
+  # هدية Claude Duet: طلبه ٢٩ ديسمبر («اعمل صورة ابعتها ف القناة»، «انشر دلوقتي»، «حط اللينك كزرار»).
+  - id: duet-gift-2026-12-29
+    time: "2026-12-29 08:20"
+    kind: announcement
+    dua: false
+    approved: true  # his «انشر دلوقتي» 29 Dec 08:19 on the image and caption, then «حط اللينك كزرار»
+    images:
+      - images/2026-12-29-duet-gift/card-1.png
+    text: |
+      🎁 *هدية ليك: جرّب Claude Duet*
+      مساعد ذكي يشتغل معاك ويتابع شغلك.
+
+      👇 من الزرار تحت
+
+      ده لينك دعوة خاص بيا، والهدية للمؤهلين حسب شروط العرض.
+    buttons:
+      - text: جرّب Claude Duet
+        url: https://claude.ai/referral/8n5a4jkSFg?s=duet&e=android_channels
