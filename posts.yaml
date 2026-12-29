@@ -1594,3 +1594,39 @@ posts:
         pill: До 20 января 2027
         elig: 8–11 классы, любое гражданство
         facts: ["Отбор онлайн бесплатно", "Экономика и языки"]
+
+  # تحديث تطبيق أثر ٢.٣: كابشن قصير بطلبه ٢٩ ديسمبر. نزل بموافقته «انشر».
+  - id: app-update-2-3-2026-12-29
+    time: "2026-12-29 17:12"
+    kind: announcement
+    approved: true  # his «انشر» 29 Dec 17:11 on the short captions
+    instagram: approved  # same «انشر»
+    images:
+      - images/2026-12-29-app-update/card-1.png
+      - images/2026-12-29-app-update/card-2.png
+      - images/2026-12-29-app-update/card-3.png
+      - images/2026-12-29-app-update/card-4.png
+      - images/2026-12-29-app-update/card-5.png
+      - images/2026-12-29-app-update/card-6.png
+      - images/2026-12-29-app-update/card-7.png
+      - images/2026-12-29-app-update/card-8.png
+    text: |
+      تطبيق أثر اتحدّث 📲
+      اسحب وشوف الجديد 👈
+
+      ربنا يكتب لكم الخير والتوفيق والسداد ♥️🤝
+    buttons:
+      - text: 📲 أندرويد · Google Play
+        url: https://play.google.com/store/apps/details?id=ac.athar.app
+      - text: 🍏 آيفون · athar.ac/m
+        url: https://athar.ac/m/
+    instagram_caption: |
+      تطبيق أثر اتحدّث 📲
+      اسحب وشوف الجديد 👈
+
+      📥 أندرويد: Google Play
+      🍏 آيفون: athar.ac/m ثم «إضافة إلى الشاشة الرئيسية»
+
+      ربنا يكتب لكم الخير والتوفيق والسداد ♥️🤝
+      📷 صورة الغلاف: A.Savin (CC BY-SA 3.0)، Wikimedia Commons
+      #الدراسة_في_روسيا #منح_روسيا #أثر
