@@ -1586,11 +1586,11 @@ posts:
         sub: "Bachelor's under the quota"
         pill: Closes 20 Jan 2027
         elig: Grades 8–11, any nationality
-        facts: [Free online qualifier, Economics, Russian, English]
+        facts: ["Free online qualifier", "Economics, Russian, English"]
       ru:
         kicker: Грант дня
         title: "{Плехановская} олимпиада школьников"
         sub: Бакалавриат по квоте
         pill: До 20 января 2027
         elig: 8–11 классы, любое гражданство
-        facts: [Отбор онлайн бесплатно, Экономика, русский, английский]
+        facts: ["Отбор онлайн бесплатно", "Экономика и языки"]
