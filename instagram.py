@@ -350,7 +350,7 @@ def publish(post_id, outdir):
         ig_photos.fetch(post_id, out / "ig-photos")
         credits = json.loads((out / "ig-photos" / "credits.json").read_text(encoding="utf-8"))
         ig_carousel.fonts()
-        paths = ig_carousel.Deck(post_id, out / "ig-photos", out).render()
+        paths = __import__("ig_site").deck_for(post_id, out / "ig-photos", out).render()
         names = [p.stem for p in paths]
     elif post.get("images"):
         names = [f"card-{i}" for i in range(1, len(post["images"]) + 1)]

@@ -365,6 +365,11 @@ FONT_FILES = {
     "Tajawal-Regular.ttf": "ofl/tajawal/Tajawal-Regular.ttf",
     "Tajawal-Medium.ttf": "ofl/tajawal/Tajawal-Medium.ttf",
     "Tajawal-Bold.ttf": "ofl/tajawal/Tajawal-Bold.ttf",
+    # athar.ac's own family, for posts with instagram_slides.style: site (ig_site.py)
+    "IBMPlexSansArabic-Regular.ttf": "ofl/ibmplexsansarabic/IBMPlexSansArabic-Regular.ttf",
+    "IBMPlexSansArabic-Medium.ttf": "ofl/ibmplexsansarabic/IBMPlexSansArabic-Medium.ttf",
+    "IBMPlexSansArabic-SemiBold.ttf": "ofl/ibmplexsansarabic/IBMPlexSansArabic-SemiBold.ttf",
+    "IBMPlexSansArabic-Bold.ttf": "ofl/ibmplexsansarabic/IBMPlexSansArabic-Bold.ttf",
 }
 
 
@@ -385,6 +390,7 @@ if __name__ == "__main__":
     if len(sys.argv) == 2 and sys.argv[1] == "fonts":
         fonts()
     elif len(sys.argv) == 5 and sys.argv[1] == "render":
-        Deck(sys.argv[2], sys.argv[3], sys.argv[4]).render()
+        import ig_site
+        ig_site.deck_for(sys.argv[2], sys.argv[3], sys.argv[4]).render()
     else:
         sys.exit(__doc__)
