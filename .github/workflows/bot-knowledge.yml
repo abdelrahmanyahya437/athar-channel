@@ -1,0 +1,34 @@
+name: Support bot knowledge snapshot
+
+# Runs only on a push to this branch. Saves the public text of athar.ac (every page in its sitemap,
+# Arabic, English and Russian, plus the guide PDFs it links) as markdown in archive/, which the
+# support bot's knowledge is built from. Publishes nothing and touches no other branch.
+on:
+  push:
+    branches: [bot-knowledge]
+    paths: [".github/workflows/bot-knowledge.yml", "tools/site_to_archive.py", ".run"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bot-knowledge
+  cancel-in-progress: false
+
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install --quiet beautifulsoup4==4.12.3 html2text==2024.2.26
+          sudo apt-get install -y -qq poppler-utils > /dev/null
+      - run: python tools/site_to_archive.py archive
+      - name: Save
+        run: |
+          git config user.name "athar-telegram-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A archive
+          git commit -qm "athar.ac snapshot $(date -u +%F)" || echo "nothing changed"
+          git push -q origin HEAD:bot-knowledge
