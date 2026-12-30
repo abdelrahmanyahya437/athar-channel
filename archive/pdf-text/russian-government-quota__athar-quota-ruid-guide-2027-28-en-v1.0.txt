@@ -1,0 +1,2215 @@
+Athar practical guide · 2027/2028
+
+
+
+The ruID account and applying for
+the Russian Government
+Scholarship (quota)
+This guide takes you from downloading ruID, through creating the account field by
+field, to preparing your university list, documents and application data, with a word
+list that explains each Russian term: its meaning, how to say it, and what to enter.
+
+
+
+  Download           Create the account       Review    Link to the quota      Prepare the application
+
+
+  After you submit        Russian word list
+
+
+The scholarship on Athar:       athar.ac/en/opportunities/russian-government-scholarship
+
+
+
+
+   Preliminary, unofficial edition
+   Athar prepared this guide to help you get ready. It is not issued by Gosuslugi or any Russian
+   authority; if anything differs, the official site prevails. We will publish the full edition, with the
+   application screens, after applications open. Follow us to get it.
+
+      Follow Athar on Telegram
+
+
+
+Quota applications are not open yet and no date has been announced. Set up your account now.
+
+
+
+
+Bachelor’s, master’s, PhD and medical residency                                    Preliminary, 26 December 2026
+Before you start                                             ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Contents
+Before you start
+What changed this season?                                                                                                        p. 4
+From the account to the visa                                                                                                     p. 5
+
+Part 1 — Creating your ruID account
+Download ruID from an official store                                                                                             p. 6
+The app before you sign in                                                                                                       p. 7
+Create the account                                                                                                               p. 8
+Split your name across the fields                                                                                                p. 9
+Enter your details and passport                                                                                                 p. 10
+Review, confirm, then type the code                                                                                             p. 11
+Check your account before you forget it                                                                                         p. 12
+
+Part 2 — From the account to the quota
+The main page after signing in                                                                                                  p. 13
+The services list, word by word                                                                                                 p. 14
+Your profile and documents                                                                                                      p. 15
+How your account connects to the quota                                                                                          p. 16
+Where will the apply button appear?                                                                                             p. 17
+If sign-up goes wrong                                                                                                           p. 18
+
+Part 3 — The Gosuslugi quota page, explained
+What is the quota, and the two routes                                                                                           p. 19
+The two selection stages                                                                                                        p. 20
+When to apply and how to prepare                                                                                                p. 21
+What the application will ask                                                                                                   p. 22
+After applying: steps 3 to 5                                                                                                    p. 23
+What you get, and how many universities                                                                                         p. 24
+Levels of education (1 of 2)                                                                                                    p. 25
+Levels of education (2 of 2)                                                                                                    p. 26
+Documents for both stages                                                                                                       p. 27
+Appeals, language and entering Russia                                                                                           p. 28
+
+Part 4 — Preparing the application
+Choose your level and do the maths                                                                                              p. 29
+Your university list                                                                                                            p. 30
+Quota olympiads: school leavers and all levels                                                                                  p. 31
+Master’s olympiads: language, culture, economics, law                                                                           p. 32
+Master’s olympiads: engineering, science, mixed fields                                                                          p. 33
+Documents: what to upload, and when                                                                                             p. 34
+Application data sheet                                                                                                          p. 35
+What the fields look like filled in                                                                                             p. 36
+
+Part 5 — After you submit
+Who reviews it, and what the result means                                                                                       p. 37
+
+Part 6 — Russian word list
+Name and passport fields                                                                                                        p. 38
+Quota application fields                                                                                                        p. 39
+Buttons and statuses                                                                                                            p. 40
+Documents and levels                                                                                                            p. 41
+
+Wrap-up
+What to do, and when                                                                                                            p. 42
+Signs of a scam, and the next step                                                                                              p. 43
+
+
+
+
+                                                         2
+Before you start                                                          ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Start from where you are
+ I have no account                                           Download the app and sign up
+
+ How do I enter my name?                                     Splitting your name, then special cases
+
+ My account is ready                                         Check it, then its link to the quota
+
+ Sign-up isn't working                                       Fixes
+
+ What should I choose?                                       The right level, then university rules
+
+ Preparing my application                                    Application data sheet, then documents
+
+ A Russian word confuses me                                  Passport, application, buttons, documents
+
+ I want a plan to follow                                     The action plan
+
+ Where is the apply button?                                  Where it will appear and how to recognise it
+
+ I want the olympiad route                                   The list of olympiads, with links
+
+
+How to read this guide
+Each step has a screenshot with numbered gold boxes and an explanation of each number below it.
+Personal data is erased from the images themselves. The screens were captured in November 2026 and
+may change with updates.
+
+  We saw it    we opened it in the app.    Official source   from official Russian bodies.     Athar tip    our practical advice.
+  Not open yet     details may differ once it opens.
+
+
+What will the full edition add?
+   The opening date and the deadline for each country.
+   The quota application screens, field by field, and the actual place of the apply button.
+   The format and date of the selection in your country.
+   The number of places per country, if announced.
+   The ruID sign-up screens that come after the picture code.
+
+
+     Follow us to get it
+
+   We post every update on the Athar Telegram channel and on the scholarship page.
+
+      Athar on Telegram               athar.ac
+
+
+
+
+                                                                      3
+Before you start                                                     ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+What changed this season?                                                                                                   Official source
+
+
+
+
+     The official quota page on Gosuslugi
+
+
+
+   Previous seasons used education-in-russia.com; from 2027/2028 you apply through a government service on
+   Gosuslugi and in the ruID app, set up by a new Russian government decree. The Russian House has
+   announced that the old site will no longer operate.
+
+
+
+
+     Applications are not open and no date has been announced. The new decree sets no date either. Set up your account now.
+
+
+
+
+                                                                 4
+Before you start                                                ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+From the account to the visa                                                                                           Official source
+
+
+ 1     ruID account                                                                                     Available now
+       Inside Russia: a confirmed Gosuslugi account.
+
+ 2     Prepare choices and documents                                                                    Start now
+       Level, field, universities, scans.
+
+ 3     Stage 1 application                                                                            When it opens
+       In ruID or on Gosuslugi.
+
+ 4     Selection in your country                                                                      Announced per country
+       Winners of a recognised olympiad skip this.
+
+ 5     Stage 2                                                                                        If you qualify
+       Notarised translations, then university review.
+
+ 6     Placement, then the visa                                                                       If admitted
+       You receive visa details and apply at the Russian embassy or consulate.
+
+
+     The most common mistake
+
+   Thinking that creating the account means you have applied. The account is one step; the application is another.
+
+
+
+
+                                                            5
+Part 1 — Creating your ruID account                             ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+  1      Download ruID from an official store                                                                                We saw it
+
+
+Reading on your phone? Tap the code. On another screen? Scan it with the camera.
+
+
+
+
+          App Store                    Google Play                          RuStore                              AppGallery
+             iPhone                       Android                            Android                                Huawei
+
+
+
+      Check before installing
+
+   The app is called ruID, the developer is the Russian Ministry of Digital Development (Минцифры России),
+   and it is free. Never install it from a link someone sent you or from an APK file.
+
+
+
+      What about the Gosuslugi app?
+
+   You don't need it if you are outside Russia — ruID is enough. Inside Russia you need a confirmed Gosuslugi
+   account.
+
+
+
+Have these ready
+
+       Your passport — the one you will travel to Russia with; every detail is copied from it.
+       An email you actually use and check.
+       A phone with a stable connection.
+       A SNILS number if you have one (most applicants abroad don't — that's fine).
+       Ten unhurried minutes.
+
+
+
+      Golden rule
+
+   Type your name exactly as in your passport, in Latin letters and in the same order, because your account data
+   is carried into the quota application automatically. We show how to split it across the fields shortly.
+
+
+
+
+                                                            6
+Part 1 — Creating your ruID account                               ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+The app before you sign in                                                                                                    We saw it
+
+
+                                1
+
+
+
+
+     2
+
+     3
+
+                                                       6
+                                                                                                          7
+
+
+
+
+ 4
+
+
+
+
+ 5
+
+
+
+
+ 1       Interface language. Pick EN if Russian is hard for         5    Bottom bar: main page, services, documents.
+         you; some words will still be in Russian.
+                                                                    6    Services before signing in: “No services”. This is
+ 2       Sign in: for people who already have a Gosuslugi                normal; they appear after you sign in.
+         account.
+                                                                    7    Documents before signing in: “No documents”.
+ 3       Sign up: create a new account. This is what you                 Also normal.
+         need the first time.
+
+ 4       FAQ: why sign up, why verify the account, and
+         what SNILS is (a Russian insurance number).
+
+
+
+
+                                                              7
+Part 1 — Creating your ruID account                            ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+  2     Create the account                                                                                                 We saw it
+
+
+
+
+  1
+
+
+
+
+  2
+
+
+
+
+                                                                  3
+
+
+
+
+ 1    Yes: you have a SNILS number, so you enter it.
+
+ 2    No: you have none. The text says “It will be created automatically”. Most applicants abroad choose this.
+
+ 3    “Enter your passport details” asks for the passport you will cross the border with. Tap Fill out to begin.
+
+
+
+
+                                                           8
+Part 1 — Creating your ruID account                                    ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+  3       Split your name across the fields                                                                                         Athar tip
+
+
+
+   Copy your name as it appears in your passport, in Latin letters. Check the two MRZ lines at the bottom of the
+   data page: the surname comes first, then after the << separator come the given names.
+   P<EGYHASSAN<<AHMED<MOHAMED<ALI<<<<<
+
+      Last name                                                 HASSAN
+      surname
+
+      First name                                                AHMED MOHAMED ALI
+      first and given names
+
+
+
+
+   The Middle name field (the Russian patronymic, Отчество) is marked “If any” — it is not your father's name
+   inside an Arabic full name. If your passport has no separate patronymic, leave it empty; don't repeat your name
+   or invent a value. (Example is fictional — if your passport differs, follow your passport.)
+
+
+
+Special cases
+
+      My name is long and the bottom line (MRZ) cuts it short
+
+   That line has limited space, so a long name may be shortened. Copy your name from the printed lines above it.
+
+
+
+      My name has a hyphen, such as AL-SAYED
+
+   The MRZ replaces the hyphen with <. Type the name as printed on the data page, not as in the bottom line.
+
+
+
+      There is no separate surname field
+
+   Don't split the name yourself. Ask Gosuslugi support or the Russian House in your country before you confirm.
+
+
+
+      My diploma spells my name differently from my passport
+
+   The passport comes first for the account. Tell your translator about the difference before the diploma is
+   translated.
+
+
+
+      Renewing your passport soon?
+
+   The number will change, so update your account with the new passport before you submit the application.
+
+
+
+
+                                                                   9
+Part 1 — Creating your ruID account                              ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+  4       Enter your details and passport                                                                                    We saw it
+
+
+
+
+                                                                         7
+
+
+
+
+               1                                                         8
+
+
+
+
+               2                                                         9
+
+
+
+
+               3                                                         10
+
+
+
+
+               4
+
+                                                                         11
+
+               5
+
+
+                                                                         12
+               6
+
+
+                                                                         13
+
+
+
+
+                                                                    14
+
+
+
+
+ 1     Last name: surname only.                                     8        Number: passport number, no spaces.
+
+ 2     First name: all given names, in passport order.              9        Issued on: date of issue.
+
+ 3     Middle name: leave empty if it does not apply.               10       Действует до: valid until (expiry date).
+
+ 4     Date of birth: day, month, year.                             11       Country that issued the passport, from the list.
+
+ 5     E-mail: one you check often.                                 12       Citizenship: from the list.
+
+ 6     Gender: Male or Female.                                      13       Place of birth: as in the passport.
+
+ 7     Series: leave empty if there is none.                        14       Continue: stays grey until the fields are complete.
+
+
+      The app itself warns
+
+     Fill in all fields in one language: only English or only Russian.
+
+
+
+
+                                                               10
+Part 1 — Creating your ruID account                                    ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+  5          Review, confirm, then type the code                                                                                   We saw it
+
+
+
+     1
+                                                                                                                              3
+
+
+
+
+                                                   2
+
+
+
+
+                                                                          4
+
+
+
+
+         5
+
+
+
+
+                        6
+
+         7
+
+
+
+
+ 1       The message: check, and if your information is                   5   A picture with a code. Type what you see.
+         correct, confirm.
+                                                                          6   Refresh code: get a new one if it is unclear.
+ 2       change: edit your personal details.
+                                                                          7   Type the code here, then Continue. When sign-up
+ 3       change: edit your passport details.                                  completes you get a foreign citizen’s digital profile.
+
+ 4       Confirm: compare every line with your passport
+         before you tap it.
+
+The grey bars in the images are personal data we erased. We did not capture what comes after the code screen; follow the app’s instructions
+there.
+
+
+
+
+                                                                     11
+Part 1 — Creating your ruID account                           ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+  6      Check your account before you forget it                                                                           Athar tip
+
+
+
+      Before you tap Confirm
+
+         The name matches the passport letter by letter.
+         Only the surname is in the Last name field.
+         Middle name is empty if it doesn't apply to you.
+         Passport number: zero and the letter O are not mixed up.
+         Dates are in the right order: day, month, year.
+         The email is correct and you can open it now.
+
+
+
+      After sign-up is complete
+
+         Sign out and back in to be sure of your password.
+         Keep the email and password somewhere safe.
+         Open the documents section and check your passport data.
+         Turn on app notifications.
+
+
+
+
+                                                             12
+Part 2 — From the account to the quota                ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+The main page after signing in                                                                                    We saw it
+
+
+  1                                          2   3              1     Your name; tap it to open your profile.
+
+                                                                2     The bell: notifications. Check it often once
+                                                                      you apply.
+
+                                                                3     Interface language.
+
+                                                                4     Careful: the purple Fill out button here is the
+                                                                      electronic trip authorisation for travelling to
+                                                                      Russia. It is not the scholarship
+                                                                      application.
+
+      4                                                         5     Education. The Russian text under it says
+                                                                      “Exams and confirmation of documents”.
+
+                                                                6     services: the list of services (next page).
+
+                                                                7     documents: your saved documents.
+
+
+                                                                     The other cards
+
+                                                                    Migration registration, health insurance and
+                                                                    the work patent concern people who are in
+                                                                    Russia or travelling there, not the quota
+                                                                    application.
+
+
+
+
+                                  5
+
+
+
+
+                           6             7
+
+
+
+
+                                                     13
+Part 2 — From the account to the quota    ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+The services list, word by word                                                                       We saw it
+
+
+                                              No.      Word                           Meaning
+
+                                              1        Популярные услуги              Popular services
+ 1
+                                              2        Проживание и въезд             Living in and entering
+                                                       в РФ                           Russia
+ 2
+                                              3        Работа                         Work
+
+ 3                                            4        Здоровье                       Health
+
+                                              5        Справки Выписки                Certificates and
+ 4                                                                                    extracts
+
+                                              6        Образование                    Education
+ 5
+                                              7        Транспорт Права                Transport and licences
+
+                                              8        Пенсии Выплаты                 Pensions and
+ 6                                                                                    payments
+
+                                              9        Налоги Штрафы                  Taxes and fines
+ 7
+                                              10       Прочее                         Other
+
+ 8
+                                                   The section closest to the scholarship
+
+                                              Number 6, Образование. Check it on opening day.
+ 9
+
+
+
+ 10
+
+
+
+
+                                         14
+Part 2 — From the account to the quota                      ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Your profile and documents                                                                                              We saw it
+
+
+
+
+                                                                6
+
+            1
+                                                                7
+
+  2
+
+
+
+
+  3
+
+
+
+  4
+
+
+
+
+                         5
+
+
+
+
+ 1    verified account. The wording may differ depending on your account.
+
+ 2    Register of controlled persons: a Russian register of foreigners without legal grounds to stay in Russia. The
+      image says “You are not in the register”.
+
+ 3    Биометрия: biometrics, related to travelling to Russia.
+
+ 4    Помощь и поддержка: help and support. Start here if something goes wrong.
+
+ 5    Sign out.
+
+ 6    Personal documents: open it and check your passport data.
+
+ 7    Education: your education documents.
+
+
+
+
+                                                          15
+Part 2 — From the account to the quota                        ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+How your account connects to the quota                                                                               Official source
+
+
+ 1     The account itself is your key
+       Signing up in ruID goes through ЕСИА, the state identity system that the quota service runs on. The decree
+       mentions no separate linking step.
+
+ 2     Where do you apply?
+       In the ruID app. If you have completed ЕСИА registration, you can use either the Gosuslugi portal or ruID.
+
+ 3     Your data carries over automatically
+       What ЕСИА holds about you is filled into the application, so a mistake in your name or passport may carry
+       over too. Fix it before applications open.
+
+ 4     Updates arrive in the same place
+       Application progress, any extra entrance tests and their results, the main and reserve lists, your referral to a
+       university, and enrolment.
+
+
+      Creating the account is not applying
+
+     The application button has not appeared yet; we will explain its screens once it does.
+
+
+
+
+                                                            16
+Part 2 — From the account to the quota                         ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Where will the apply button appear?                                                                                    Not open yet
+
+
+
+         The button is not there yet
+
+     No official body has said exactly where it will be. What is official: you apply through Gosuslugi or ruID. The
+     places below are our expectation from how the pages are laid out today, and we will update the guide on
+     opening day.
+
+
+
+
+     1
+
+
+
+                                                                  3
+
+
+
+
+     2
+
+
+
+
+ 1       The Gosuslugi quota page, “When to Submit”, country route. It now says deadlines will be announced
+         after 1 November. Watch this line: when it becomes a date, that is the first sign.
+
+ 2       The same section for olympiad winners. Below it is the step “Submit your application”, another likely place
+         for the button.
+
+ 3       The ruID app: services, then Образование (Education).
+
+
+How to recognise the right button
+
+           Look for Подать заявление or Apply, together with квота (quota).
+
+           Not the purple Fill out button on the main page; that one is for travel.
+
+           Not the links Apply to a university and Apply to a college; those are for paid or general admission,
+           not the quota.
+
+           Enter from the official app or gosuslugi.ru, not from a link someone sent you.
+
+
+
+
+                                                             17
+Part 2 — From the account to the quota                        ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+If sign-up goes wrong                                                                                                Official source
+
+
+Messages some users may see; we did not hit them in our own test.
+
+
+    Error message
+
+   If you see “Failed to send data” or “Service temporarily unavailable”, check your connection, wait a little and try
+   again. The app keeps what you typed.
+
+
+
+    Existing account
+
+   If you have a Gosuslugi account but forgot the password, the app may recognise it by email or SNILS. Recover
+   the password instead of creating a new account.
+
+
+
+    Still stuck?
+
+   Contact Gosuslugi technical support. If the technical fault persists, see applying in person below.
+
+
+
+What if you need to apply in person?
+
+    When?
+
+   If you cannot start or finish ЕСИА registration for a technical reason. It is a fallback for a fault, not a second
+   route you can simply choose.
+
+
+
+    How?
+
+   Go in person to the representative of the Russian Foreign Ministry or the Russian House (Rossotrudnichestvo)
+   in your country, who enters your application into the service.
+
+
+
+    Note
+
+   An application made in person will not appear in your Gosuslugi account. You will get updates by email, so
+   give a correct address and check it.
+
+
+
+
+                                                            18
+Part 3 — The Gosuslugi quota page, explained               ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+What is the quota, and the two routes                                                                             Official source
+
+
+
+
+                   1
+
+
+
+
+                                                               4
+     2
+
+
+
+
+                                                               5
+      3
+
+
+
+
+ 1   Page language: Russian or English.
+
+ 2   Who it is for: foreign nationals and stateless persons, including compatriots abroad, study free in vocational,
+     higher and additional education.
+
+ 3   What the quota means: the number of state-funded places the Russian government allocates to foreigners
+     each year.
+
+ 4   Under the Country Quota: you go through the selection held in your country.
+
+ 5   Through Olympiads: for winners of recognised olympiads.
+
+
+
+
+                                                         19
+Part 3 — The Gosuslugi quota page, explained                ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+The two selection stages                                                                                           Official source
+
+
+
+
+                                                                    5
+
+
+
+
+                                                                    6
+     1
+
+
+
+
+     2
+                                                                    7
+
+
+
+
+                                                                    8
+     3
+
+
+
+
+     4
+
+
+
+
+ 1   Prepare your application, submit it through                5   Your documents go to the institutions you chose.
+     Gosuslugi and take part in the selection.
+                                                                6   They review and decide; some programmes require
+ 2   After review you are notified about stage 2 in your            extra exams.
+     account and in ruID.
+                                                                7   You are assigned to the first institution that
+ 3   If your score is not enough you may be put on the              approves you, following your ranking. So the order
+     reserve list and stay in the running if someone                matters.
+     declines.
+                                                                8   The stage 2 result arrives in your account.
+ 4   Olympiad winners skip the selection and simply
+     apply.
+
+
+
+
+                                                           20
+Part 3 — The Gosuslugi quota page, explained                  ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+When to apply and how to prepare                                                                                     Official source
+
+
+
+
+     1
+
+
+
+
+                                                                    3
+
+
+
+     2
+
+                                                                    4
+
+
+
+
+ 1       Country route: “deadlines will be announced after November 1”. No date has been announced so far.
+
+ 2       Olympiad route: the same line.
+
+ 3       Check the deadline for your country, and choose an institution and programme.
+
+ 4       In Russia: a verified Gosuslugi account. Abroad: ruID. Then complete your profile: identity document, date
+         and place of birth, gender, citizenship.
+
+
+
+
+                                                            21
+Part 3 — The Gosuslugi quota page, explained               ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+What the application will ask                                                                                     Official source
+
+
+                                                                    6
+
+
+                                                                    7
+
+
+
+
+                                                                    8
+
+
+                                                                    9
+
+                                                                    10
+
+
+
+
+        1                                                           11
+
+
+        2                                                           12
+
+        3
+                                                                    13
+
+
+
+
+        4                                                           14
+
+
+
+        5
+
+
+
+
+ 1   Name in Russian and Latin letters; patronymic if          8    An agency you apply through, if any.
+     any.
+                                                               9    Field of study.
+ 2   Date and place of birth.
+                                                               10   Institutions in order of priority.
+ 3   Identity document: number, issue and expiry dates.
+                                                               11   Level of Russian and other languages.
+ 4   Citizenship you apply under, and any other.
+                                                               12   Someone to contact if you are unreachable.
+ 5   Country of permanent residence; compatriot or
+                                                               13   Achievements, portfolio and olympiad results.
+     refugee status if it applies.
+     Your current level and the one you want.                  14   Check your account; you may be asked for missing
+ 6
+                                                                    documents.
+ 7   A partner organisation that recommended you, if
+     any.
+
+
+
+
+                                                          22
+Part 3 — The Gosuslugi quota page, explained                ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+After applying: steps 3 to 5                                                                                       Official source
+
+
+
+
+                                                                    3
+     1
+
+
+
+                                                                4
+
+
+
+
+     2
+
+
+
+
+ 1   Step 3: take part in the selection. Event registration, your score and ranking appear in your account.
+
+ 2   Step 4: if you qualify or are on the reserve list, submit the additional documents.
+
+ 3   Step 5: check your results on Gosuslugi.
+
+ 4   This is not the quota: links for paid study or general admission.
+
+
+
+
+                                                         23
+Part 3 — The Gosuslugi quota page, explained                ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+What you get, and how many universities                                                                            Official source
+
+
+
+
+     1
+
+     2                                                              6
+
+     3
+                                                                    7
+
+
+     4
+
+                                                                    8
+
+
+                                                                    9
+
+
+
+
+     5
+
+
+
+
+ 1   Tuition-free study.                                        6   Six institutions at most.
+
+ 2   A monthly scholarship.                                     7   At most two each in Moscow, St Petersburg and
+                                                                    Sevastopol; a branch counts separately.
+ 3   A dormitory place on the institution’s terms.
+                                                                8   Give every institution a priority.
+ 4   A free preparatory faculty to improve your Russian.
+                                                                9   If none selects you, your application may go to two
+ 5   Only one level of education per application.
+                                                                    others and you keep your quota chance.
+
+
+
+
+                                                           24
+Part 3 — The Gosuslugi quota page, explained              ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Levels of education (1 of 2)                                                                                     Official source
+
+
+     1                                                          5
+
+
+
+
+                                                                6
+
+
+
+
+     2
+
+
+
+
+     3
+
+
+
+
+     4
+
+
+
+
+ 1   Secondary vocational: 2–4 years after school, e.g. nurses, welders, chefs.
+
+ 2   Bachelor’s: at least 4 years after school.
+
+ 3   Specialist degree: at least 5 years, more in-depth. Medical graduates continue to residency.
+
+ 4   Basic higher education: also starts after school and leads to a master’s or specialised higher education.
+
+ 5   Master’s and specialised higher education: up to 3 years.
+
+ 6   Medical residency: at least 2 years, for medicine or pharmacy graduates.
+
+
+
+
+                                                       25
+Part 3 — The Gosuslugi quota page, explained               ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Levels of education (2 of 2)                                                                                      Official source
+
+
+     1                                                           3
+
+
+
+
+     2
+
+
+
+
+ 1   Assistantship-internship (arts): up to 2 years; requires a specialist or master’s degree in the field.
+
+ 2   Postgraduate studies: at least 3 years full-time or 4 part-time, ending with a dissertation and the Candidate
+     of Sciences degree.
+
+ 3   Additional professional education: for college or university graduates, to upgrade skills or change
+     profession.
+
+
+
+
+                                                         26
+Part 3 — The Gosuslugi quota page, explained             ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Documents for both stages                                                                                       Official source
+
+
+                                                                  8
+
+
+
+
+                                                                  9
+
+
+
+     1
+
+     2
+
+
+     3                                                            10
+
+
+
+     4
+
+
+     5
+                                                                  11
+
+
+                                                                  12
+     6
+
+
+
+
+     7                                                            13
+
+
+
+
+ 1   Identity document (passport).                           8    Stage 2: documents with Russian translations
+
+     Proof of compatriot status, if applicable.                   certified by a notary.
+ 2
+                                                             9    Passport, and diploma or transcript.
+ 3   Individual achievements, creative or sporting.
+                                                             10   Medical certificate and HIV certificate, if required.
+ 4   Proof of Russian level, if available.
+                                                             11   Results of preliminary medical examinations, if
+ 5   Diploma, or latest transcript if still studying.
+                                                                  required.
+ 6   Publications or a research abstract, for
+                                                             12   Recognition of foreign education, if available; until
+     postgraduate study and residency.
+                                                                  31 December of the admission year.
+ 7   Portfolio and proof of an olympiad prize.
+                                                             13   Legalisation of the diploma, if applicable.
+
+
+
+
+                                                        27
+Part 3 — The Gosuslugi quota page, explained              ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Appeals, language and entering Russia                                                                            Official source
+
+
+
+
+                                                                4
+
+     1
+
+
+
+
+                                                                5
+
+
+
+
+     2
+
+
+     3
+
+
+
+
+ 1   Disagree with the result? Appeal through the Russian diplomatic mission in your country.
+
+ 2   Most programmes are taught in Russian.
+
+ 3   Not fluent enough? Say in the application that you want the preparatory programme: free, one academic
+     year.
+
+ 4   Once assigned to an institution you receive the visa information; take it to the Russian embassy or consulate.
+
+ 5   Some countries have visa-free entry. Check your country on the Russian MFA consular portal.
+
+
+
+
+                                                        28
+Part 4 — Preparing the application                           ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Choose your level and do the maths                                                                                  Official source
+
+
+ You have now                                          You can consider
+
+ A school certificate, or you are in the final year    Vocational college, bachelor’s, or specialist degree (specialitet)
+
+ A bachelor’s degree                                   Master’s
+
+ A master’s or specialist degree                       PhD (aspirantura)
+
+ A higher degree in medicine or pharmacy               Medical residency (ordinatura)
+
+
+     Not graduated yet?
+
+   At stage 1 you can upload a transcript of your latest results instead of the diploma.
+
+
+
+     No Russian?
+
+   Request the preparatory year in the application itself: one academic year with no tuition fee.
+
+
+
+     One level per application
+
+   You can't combine a bachelor's and a master's, for example. The places available at each level differ by
+   country.
+
+
+What does the quota cover?
+
+ The quota gives you                                              You pay for
+
+ Tuition for the whole programme                                  Flights and the visa
+
+ A preparatory year of Russian if needed                          Health insurance
+
+ A monthly stipend; don’t rely on it alone to live                Food, transport and daily life
+
+ A dormitory place on the university’s terms                      Dormitory fees, if any
+
+ Applying itself is free                                          Notarised translations and medical checks
+
+
+     Ask every university before you rank it
+
+        What does the dormitory cost, and are there places for quota students?
+        What does health insurance cost per year?
+        Does the programme need an extra entrance test?
+        Is teaching in Russian or English?
+
+
+
+
+                                                          29
+Part 4 — Preparing the application                              ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Your university list                                                                                                   Official source
+
+
+
+       The rules
+
+   Up to 6 institutions; at most 2 each from Moscow, St Petersburg and Sevastopol; every branch counts as a
+   separate institution.
+
+
+  ✓        2 in Moscow + 2 in St Petersburg + Kazan + Tomsk                      Six in total, within the city limits.
+
+  ✕        3 in Moscow + Kazan                                                   Over the Moscow limit of two.
+
+  ✕        6 universities + a branch of one of them                              The branch is a seventh institution.
+
+  ✕        A bachelor’s at one and a master’s at another                         One level per application.
+
+
+       How to rank them?
+
+   Put the one you really want first. You are placed at the highest-ranked university among those that accept you.
+
+
+
+       If none accepts you?
+
+   Your file may be sent to 2 other institutions you didn't choose.
+
+
+Fill in your list
+
+          University or branch                                City                    Programme
+
+   1
+
+   2
+
+   3
+
+   4
+
+   5
+
+   6
+
+
+
+       Before you settle on it
+
+          No more than two in Moscow, St Petersburg or Sevastopol.
+          Every programme is at the same level.
+          I checked the programme on the university’s official site.
+          I know the language of teaching.
+          The order reflects what I really want.
+
+
+Write on a screenshot of this page, or print it.
+
+
+
+
+                                                              30
+Part 4 — Preparing the application                         ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Quota olympiads: school leavers and all levels                                                                    Official source
+
+
+Winning a recognised olympiad exempts you from the selection in your country; you then submit the quota
+application like everyone else. These olympiads are on the Russian Ministry of Science list for admission in
+2027/28 and have a page on Athar: 58 olympiads on three pages. Tap a name to open its page.
+
+ Olympiad                                                           University                             Level
+
+ HSE University International Olympiad                              HSE University                         Bachelor’s,
+                                                                                                           master’s
+
+ RUDN Open Olympiad                                                 RUDN University                        Bachelor’s,
+                                                                                                           master’s, PhD
+
+ Open Intellectual Contest                                          RANEPA                                 Bachelor’s,
+                                                                                                           master’s, PhD
+
+ Financial University International Youth Olympiad                  Financial University                   Bachelor’s,
+                                                                                                           master’s
+
+ Pushkin Institute Preparatory-Faculty Olympiad                     Pushkin Institute                      Bachelor’s,
+                                                                                                           master’s
+
+ SPbU International Olympiad: bachelor’s                            SPbU                                   Bachelor’s
+
+ SPbU International Olympiad: master’s                              SPbU                                   Master’s
+
+ SPbU International Olympiad: PhD                                   SPbU                                   PhD
+
+ “I Study in Ulyanovsk” School Olympiad                             Ulyanovsk State                        Bachelor’s
+                                                                    Technical University
+
+ FEMIDA for school students (law)                                   Russian State University               Bachelor’s
+                                                                    of Justice
+
+ The Art of Graphics                                                Moscow Polytechnic                     Bachelor’s
+                                                                    University
+
+ School Chemistry Olympiad                                          Pavlov Medical University              Bachelor’s
+
+ TIIM: mathematics and informatics                                  MTUCI                                  Bachelor’s
+
+ 3D Modelling Olympiad                                              Sibstrin, Novosibirsk                  Bachelor’s
+
+ Intellectual Property School Olympiad                              RGAIS                                  Bachelor’s
+
+ UUST Global Challenge for schools                                  Ufa University of Science              Bachelor’s
+                                                                    and Technology
+
+
+     Before you rely on one
+
+   Being on the list does not guarantee a place, and registration for some has already closed. Check the dates,
+   citizenship and level rules on each page.
+
+
+
+
+                                                         31
+Part 4 — Preparing the application                  ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Master’s olympiads: language, culture, economics, law                                                      Official source
+
+
+ Olympiad                                                    University
+
+ “Lobachevsky/RU”: Russian as a foreign language             Lobachevsky University
+
+ Time to Speak Russian                                       Belgorod State University
+
+ Minin Olymp: Russian as a foreign language                  Minin University
+
+ Russian and English Olympiad                                Nizhny Novgorod Linguistics University
+
+ Russian and Country Studies (online)                        Kalmyk State University
+
+ Creative Science                                            Kazan State Institute of Culture
+
+ Creative Code                                               Moscow State Institute of Culture
+
+ Sibiriada                                                   Kemerovo State Institute of Culture
+
+ FEMIDA (law)                                                Russian State University of Justice
+
+ Art of Travel                                               Russian State Social University
+
+ Economic Rise                                               Russian State Social University
+
+ Economic Vector                                             RSUH
+
+ RANEPA Portfolio Competition                                RANEPA
+
+ Speak Russian, Work Globally                                Russian Foreign Trade Academy
+
+ Hi-Tech Breakthrough                                        State University of Management
+
+ Future of the EAEU                                          State University of Management
+
+ Eurasian Olympiad                                           Eurasian Network University
+
+
+
+
+                                                   32
+Part 4 — Preparing the application                      ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Master’s olympiads: engineering, science, mixed fields                                                         Official source
+
+
+ Olympiad                                                        University
+
+ Southern Federal University Olympiad                            Southern Federal University
+
+ Ya – Magistr                                                    Don State Technical University
+
+ Become a Master!                                                SibUPK
+
+ NArFU Olympiad for international applicants                     Northern (Arctic) Federal University
+
+ INGENIUM                                                        Udmurt State University
+
+ Izumrud.Student                                                 Ural Federal University
+
+ “I Study in Ulyanovsk” Student Olympiad                         Ulyanovsk State Technical University
+
+ Russian-African Network University Olympiad                     Coordinated by Lobachevsky University
+
+ Akmulla Olympiad                                                Bashkir State Pedagogical University
+
+ Samara Polytech                                                 Samara State Technical University
+
+ My Career                                                       STANKIN
+
+ Engineering Breakthrough: Master’s Squared                      Novosibirsk State Technical University
+
+ UUST Tech Masters Olympiad                                      Ufa University of Science and Technology
+
+ Oil and Gas Olympiad                                            Ufa State Petroleum Technological University
+
+ Engineers iPolytech                                             Irkutsk National Research Technical University
+
+ Streletsky Construction Olympiad                                MGSU
+
+ Hope of Power Engineering                                       MPEI
+
+ Bauman Student Olympiad: Engineering Design,                    Bauman Moscow State Technical University
+ Physics, Control in Technical Systems, Life Safety,
+ Information Technologies
+
+ International Mathematics Olympiad                              Amur State University
+
+ Student Ecology Olympiad                                        Saratov State Technical University
+
+ Siberian Nut                                                    Siberian State University of Engineering and
+                                                                 Biotechnology
+
+
+     Not confirmed for this season
+
+   Open Doors and the MADI contest were on the previous list, for admission in 2026/27. We have not
+   confirmed them for 2027/28; see their pages.
+
+
+
+  All olympiads and opportunities on Athar
+
+
+
+
+                                                       33
+Part 4 — Preparing the application                          ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Documents: what to upload, and when                                                                                Official source
+
+
+ Document                                                                     Stage 1                 Stage 2
+                                                                              photo or scan           notarised translation
+
+
+ Passport                                                                     ✓                       ✓
+
+ Diploma, or latest transcript if still studying                              ✓                       ✓
+
+ Proof of Russian level                                                       If any                  —
+
+ Achievements, portfolio, olympiad proof                                      If any                  —
+
+ Publications or research abstract (PhD, residency)                           ✓                       —
+
+ Medical certificate and HIV certificate                                      —                       If requested
+
+ Recognition and legalisation of the diploma                                  —                       If needed
+
+
+     Don't translate everything now
+
+   Notarised translation is for stage 2. But ask now about cost, time and legalising your diploma.
+
+
+
+     Recognition of foreign education
+
+   You have until 31 December of the admission year.
+
+
+A scan accepted first time
+
+     Do this
+
+        The whole document, with all four edges visible.
+        Daylight, with no shadow or glare on the passport page.
+        Small print and stamps readable when you zoom in.
+        Pages of one document in one file, in order.
+
+
+
+     Avoid
+
+   ✕ A photo of a screen, or one sent through a chat app that lowers quality.
+   ✕ Editing the document or hiding part of it.
+   ✕ One file holding all your documents.
+
+
+
+     Clear file names
+
+   HASSAN_AHMED_passport.pdf
+   HASSAN_AHMED_transcript.pdf
+   These are our practical tips. When the application opens, follow the format and size it sets.
+
+
+
+
+                                                           34
+Part 4 — Preparing the application                           ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Application data sheet                                                                                               Not open yet
+
+
+Prepare the answers now and copy them on opening day.
+
+
+ Name in Latin letters
+
+ Name in Russian letters
+
+ Passport number and dates
+
+ Citizenship, and any other you hold
+
+ Country of permanent residence
+
+ Email and phone
+
+ Current level and target level
+
+ Field of study
+
+ Language levels
+
+ A backup contact person
+
+ Achievements, if any
+
+
+     Your name in Russian
+
+   Use one spelling everywhere. If you already have a Russian visa or translation, use its spelling.
+
+
+
+
+                                                           35
+Part 4 — Preparing the application                                           ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+What the fields look like filled in                                                                                                        Athar tip
+
+
+  Фамилия Surname                                                                         HASSAN
+
+  Имя First name                                                                          AHMED MOHAMED ALI
+
+  Отчество (при наличии) Patronymic (if any)                                              leave empty
+
+  Дата рождения Date of birth                                                             05.09.2007
+
+  Пол Sex                                                                                 Мужской
+
+  Гражданство Citizenship                                                                 Египет
+
+  Номер Passport number                                                                   A12345678
+
+  Дата выдачи Date of issue                                                               14.03.2025
+
+  Действует до Valid until                                                                13.03.2032
+
+  Электронная почта Email                                                                 ahmed.hassan@example.com
+
+An illustration by Athar with fictional data, not a screenshot. If you type in Latin letters, use them in every field; sex and citizenship are picked
+from a list.
+
+
+
+
+                                                                          36
+Part 5 — After you submit                                           ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Who reviews it, and what the result means                                                                                  Official source
+
+
+                              Selection events in your country                      Olympiad
+
+ Who runs it?                 The Russian Foreign Ministry or the Russian           Organisers of olympiads recognised for the
+                              House                                                 quota
+
+ Who gets it first?           The Foreign Ministry and the Russian House            The selection operator, directly
+
+ What happens                 Main and reserve lists per country, then the          The selection operator reviews it
+ next?                        operator
+
+
+     Then, on both routes
+
+   The operator passes applications to the universities for review, and the Ministry of Science and Higher
+   Education arranges the referral to study.
+
+
+
+     Who is the “selection operator” (оператор отбора)?
+
+   A body under the Ministry of Science, chosen by the ministry. Its name has not been announced yet.
+
+
+What does your result mean?
+
+     You moved to stage 2
+
+   Start the notarised translation at once and upload the extra documents requested. Some programmes may set
+   an additional test.
+
+
+
+     You're on the reserve list
+
+   You are still in the running if someone declines a place. Prepare your stage 2 documents and watch your
+   account.
+
+
+
+     You disagree with the result
+
+   You can appeal through the Russian mission in your country; the updated result arrives in your account.
+
+
+
+     You were placed at a university
+
+   You will receive the study visa details. Contact the university's international office about the dormitory and
+   arrival date.
+
+
+
+     Not admitted this year
+
+   You still have paid admission, olympiads, university scholarships and next season's quota.
+
+
+
+
+                                                                 37
+Part 6 — Russian word list                                              ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Name and passport fields                                                                                                             Athar tip
+
+
+Name and birth fields
+
+  Word                                        Say it                         Meaning                     What to enter or do
+
+  Фамилия                                     fa-MEE-lee-ya                  Surname                     As in passport: HASSAN
+
+                                                                                                         All given names, in passport
+  Имя                                         EE-mya                         First name
+                                                                                                         order
+
+                                                                                                         Leave empty if not in your
+  Отчество                                    O-chest-va                     Patronymic
+                                                                                                         passport
+
+  Дата рождения                               DA-ta razh-DYE-nee-ya          Date of birth               day.month.year: 05.09.2007
+
+                                              MYES-ta razh-DYE-nee-
+  Место рождения                                                             Place of birth              As in passport: CAIRO
+                                              ya
+
+                                                                                                         Male Мужской, female
+  Пол                                         pol                            Sex
+                                                                                                         Женский
+
+Capital letters show the stressed syllable.
+
+
+
+Passport fields
+
+  Word                                        Say it                         Meaning                     What to enter or do
+
+  Гражданство                                 grazh-DAN-stva                 Citizenship                 Pick your country from the list
+
+  Серия                                       SYE-ree-ya                     Series                      Leave empty if there is none
+
+  Номер                                       NO-myer                        Number                      No spaces: A12345678
+
+  Дата выдачи                                 DA-ta VY-da-chee               Date of issue               day.month.year
+
+  Действует до                                DYEYST-voo-yet da              Valid until                 Passport expiry date
+
+  Страна выдачи                               stra-NA VY-da-chee             Country of issue            The country that issued it
+
+The examples are fictional. Enter your own data as in your passport.
+
+
+
+
+                                                                       38
+Part 6 — Russian word list                                               ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Quota application fields                                                                                                         Not open yet
+
+
+Application: about you
+
+  Word                                      Say it                             Meaning                    What to enter or do
+
+                                            e-lek-TRON-na-ya
+  Электронная почта                                                            Email                      One you open every day
+                                            POCH-ta
+
+  Номер телефона                            NO-myer tye-lye-FO-na              Phone number               With country code: +20…
+
+                                            stra-NA pra-zhi-VA-nee-            Country of
+  Страна проживания                                                                                       Where you actually live now
+                                            ya                                 residence
+
+                                            OO-ro-vyen ab-ra-za-
+  Уровень образования                                                          Level of education         Current, then the one you want
+                                            VA-nee-ya
+
+                                            nap-rav-LYE-nee-ye                                            Same field as on the university
+  Направление подготовки                                                       Field of study
+                                            pad-ga-TOV-kee                                                site
+
+  Образова­тельная                          ab-ra-za-VA-tyel-na-ya             Educational
+                                                                                                          The university or college
+  организация                               ar-ga-nee-ZA-tsee-ya               institution
+
+Labels may differ slightly when the application opens, but these words will help.
+
+
+
+Application: your choices
+
+  Word                                      Say it                             Meaning                    What to enter or do
+
+                                                                                                          Counts as a separate
+  Филиал                                    fee-lee-AL                         Branch
+                                                                                                          institution
+
+  Приоритет                                 pree-a-ree-TYET                    Priority                   1 for the one you want most
+
+                                            vla-DYE-nee-ye ya-zy-
+  Владение языком                                                              Language level             Your real level; say so if none
+                                            KOM
+
+  Подготови­тельный                         pad-ga-ta-VEE-tyel-ny                                         Request it if your Russian is
+                                                                               Preparatory year
+  факультет                                 fa-kool-TYET                                                  weak
+
+                                            kan-TAKT-na-ye lee-                                           A relative who answers; ask
+  Контактное лицо                                                              Contact person
+                                            TSO                                                           them first
+
+
+
+
+                                                                       39
+Part 6 — Russian word list                                         ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Buttons and statuses                                                                                                            Athar tip
+
+
+Buttons: start and move on
+
+  Word                                      Say it                      Meaning                     What to enter or do
+
+  Войти                                     vay-TEE                     Sign in                     You already have an account
+
+                                            za-re-gee-STREE-ra-
+  Зарегистри­роваться                                                   Sign up                     Your first time in the app
+                                            vat-sa
+
+  Далее, Продолжить                         DA-lye-ye, pra-DOL-zhit     Next, continue              After checking the page
+
+  Сохранить                                 sakh-ra-NEET                Save                        Saves; does not submit
+
+                                                                                                    Fix a mistake before
+  Изменить                                  eez-mye-NEET                Change
+                                                                                                    confirming
+
+                                                                                                    Document scan from your
+  Загрузить                                 za-groo-ZEET                Upload
+                                                                                                    phone
+
+Before tapping any big button, read it: does it save or submit?
+
+
+
+Buttons: confirm and track
+
+  Word                                      Say it                      Meaning                     What to enter or do
+
+  Подтвердить                               pad-tver-DEET               Confirm                     Only after a final check
+
+                                            pa-DAT za-yav-LYE-nee-
+  Подать заявление                                                      Submit application          This is the actual application
+                                            ye
+
+                                            a-bya-ZA-tyel-na-ye PO-
+  Обязательное поле                                                     Required field              Cannot be left empty
+                                            lye
+
+                                                                                                    Leave empty if it does not
+  При наличии                               pree na-LEE-chee-ee         If any
+                                                                                                    apply
+
+                                            na ras-smat-RYE-nee-
+  На рассмотрении                                                       Under review                Wait and watch notifications
+                                            ee
+
+  Резервный список                          re-ZYERV-ny SPEE-sak        Reserve list                You are still in the running
+
+
+
+
+                                                                  40
+Part 6 — Russian word list                                             ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Documents and levels                                                                                                                Athar tip
+
+
+Document words
+
+  Word                                    Say it                               Meaning                  What to enter or do
+
+                                                                                                        For college, bachelor’s,
+  Аттестат                                at-tes-TAT                           School certificate
+                                                                                                        specialist
+
+  Диплом                                  deep-LOM                             Degree diploma           For master’s and above
+
+                                          pree-la-ZHE-nee-ye k                 Diploma
+  Приложение к диплому                                                                                  Upload it with the diploma
+                                          deep-LO-moo                          supplement
+
+                                                                               Certificate,
+  Справка                                 SPRAF-ka                                                      Such as enrolment or medical
+                                                                               statement
+
+                                          na-ta-ree-AL-ny pye-                 Notarised
+  Нотариальный перевод                                                                                  For stage 2
+                                          rye-VOT                              translation
+
+  Бакалавриат                             ba-ka-lav-ree-AT                     Bachelor’s               At least 4 years
+
+
+
+Level and study words
+
+  Word                                    Say it                               Meaning                  What to enter or do
+
+  Специалитет                             spye-tsee-a-lee-TYET                 Specialist degree        At least 5 years
+
+  Магистратура                            ma-gee-stra-TOO-ra                   Master’s                 After a higher degree
+
+  Аспирантура                             as-pee-ran-TOO-ra                    PhD                      After master’s or specialist
+
+                                                                                                        For medicine and pharmacy
+  Ординатура                              ar-dee-na-TOO-ra                     Medical residency
+                                                                                                        graduates
+
+  Общежитие                               ab-shche-ZHEE-tee-ye                 Dormitory                Ask the university about fees
+
+  Стипендия                               stee-PYEN-dee-ya                     Stipend                  Not enough to live on alone
+
+Keep screenshots of these pages on your phone for when you fill in the form.
+
+
+
+
+                                                                     41
+Wrap-up                                                      ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+What to do, and when                                                                                                      Athar tip
+
+
+
+    This week
+
+       Create your ruID account and check its data.
+       Scan your passport and your diploma or transcript.
+       Fill in the application data sheet.
+
+
+
+    Before applications open
+
+       Settle your university list and its order.
+       Ask about notarised translation and legalisation in your country.
+       Follow the Russian House or Russian embassy in your country.
+
+
+
+    Opening day
+
+       Check the deadline for your own country, not another one.
+       Apply early; don’t wait for the last day.
+       Check the automatically filled data before you submit.
+       Keep a screenshot of the confirmation.
+
+
+
+    After you submit
+
+       Check your account and email every day.
+       Prepare for selection once its format is announced.
+
+
+
+
+                                                          42
+Wrap-up                                                          ruID and Russian quota guide · 2027/2028 · Preliminary, unofficial edition
+
+
+
+
+Signs of a scam, and the next step                                                                                            Athar tip
+
+
+ If someone says                                    Remember
+
+ “Pay and we’ll reserve you a place”                Applying is free and selection is competitive.
+
+ “Your admission is certain”                        Russian authorities decide. Nobody can promise it.
+
+ “Give me your password or code”                    This is your government account. Never share it.
+
+ “It’s open, register at this link”                 It isn’t open yet. Check Gosuslugi and the Russian House.
+
+ “Install the app from this file”                   Official stores only.
+
+
+    If someone helps you fill it in
+
+  Sit with them, type the password yourself, and check every field before you submit.
+
+
+
+  Don't submit the “entry to Russia” application you will see in the app now. It is for travel, not for the
+  scholarship.
+
+
+This is a preliminary edition: follow us for the rest
+This guide is unofficial, and we will complete it when applications open. The moment the Russian House
+announces the dates, we post the alert — with a step-by-step Gosuslugi application guide.
+
+
+
+
+                                      Athar channel                      Full quota guide
+                                         Telegram                              athar.ac
+
+
+
+
+  I prepared this guide so that you reach opening day with your account ready and every word in front of
+  you clear. Check your name twice, and ask before you guess. Good luck.
+
+  — Abdelrahman Yahya
+
+
+
+
+                                                              43
+

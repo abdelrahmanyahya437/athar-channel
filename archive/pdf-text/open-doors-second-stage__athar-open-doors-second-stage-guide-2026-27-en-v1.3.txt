@@ -1,0 +1,1837 @@
+ATHAR practical guide · 2026–2027
+
+
+
+The Open Doors Second Stage: from
+the shortlist to the last minute of the
+exam
+Congratulations on making it through. This guide walks you step by step through
+registering for the Second Stage and booking your time slot, the test session and
+device check, the exam interface with its question types and oral task, and what
+happens on the real exam day and after it.
+
+
+
+  Shortlisted       Registration and consent        Time slot      Test session          Exam day      File upload
+
+  Results
+
+
+Find your name first:     athar.ac/en/opportunities/open-doors/results
+
+
+Your Open Doors account:        od.globaluni.ru
+
+
+Deadline to register for the Second Stage and book a slot: 16 November 2026, 23:59 Moscow
+time. Interfaces may change; check your account before each step.
+
+
+
+
+  44                             180                            105                             16
+  tasks: 43 written and          minutes in a slot you          points in the official          November: deadline to
+  one oral                       book                           samples                         register and book, 23:59
+                                                                                                Moscow time
+
+
+
+
+Bachelor's, Master's and PhD · proctored online exam                          Version 1.3 · reviewed 14 November 2026
+Before you start                                                                   Open Doors Second Stage guide · 2026–2027
+
+
+
+
+Contents
+The Second Stage on one page                                                                                          p. 3
+
+Final ranking comes from the Second Stage (Rules 52 and 53)                                                           p. 4
+
+Dates and your subject's exam day                                                                                     p. 5
+
+How to study in the days left                                                                                         p. 6
+
+Program and sample-task links for every subject                                                                       p. 7
+
+Practise with your subject's smart tutor                                                                              p. 8
+
+Your computer and room: technical requirements                                                                       p. 10
+
+No passport with you (students in Gaza)                                                                              p. 11
+
+What is allowed and what is not                                                                                      p. 12
+
+Part 1 — Registration and time slot (steps 1–6)                                                                      p. 13
+
+Part 2 — Test session and device check (steps 7–11)                                                                  p. 19
+
+No webcam? Use your phone (4 options)                                                                                p. 21
+
+Part 3 — Inside the exam (steps 12–20)                                                                               p. 27
+
+Part 4 — The real exam day, minute by minute                                                                         p. 36
+
+Tips inside the exam: time, points and the oral task                                                                 p. 37
+
+Uploading solution files after the exam                                                                              p. 38
+
+After the exam: results, appeals and failures                                                                        p. 39
+
+Checklist in five phases                                                                                             p. 40
+
+Help links                                                                                                           p. 41
+
+
+How to read this guide
+Every step carries a badge for its source:
+
+     Seenwe did it ourselves, in a shortlisted participant's account and in two test sessions on 13
+   November 2026.
+                   from the “Rules and Procedures for the Proctored Second Stage” and the “Guidelines”
+     Official source
+   published in your account, or from the official Rules.
+      Not tried    only appears on the real exam day, such as the identity check with the proctor.
+
+Each step has a screenshot with numbered gold boxes, explained below it. Click a picture to enlarge it. The
+interface was captured in English. Names, the camera picture and scores are permanently removed from
+the images themselves.
+
+
+     ⚠ The test session is not the exam
+   No one monitors the test session, its seven questions are generic samples, and its time is shorter. The real
+   exam has 44 tasks, a proctor and an identity check. What we saw in the test teaches you the interface, not the
+   exam content.
+
+
+
+
+                                                          2
+Before you start                                                                           Open Doors Second Stage guide · 2026–2027
+
+
+
+
+The Second Stage on one page
+For the Bachelor's, Master's and PhD tracks the Second Stage is an online exam taken from home under
+electronic proctoring: your camera and screen are recorded throughout, and a proctor checks your identity
+before you start.
+
+ Topic             What the sources say                                                                Badge
+
+ Duration          180 minutes in a time slot you book: 175 minutes for written tasks and 5              Rules 33, 36, 37
+                   minutes for the oral task.
+
+ Number of         44 tasks: 25 basic questions with one correct answer, 15 intermediate                 Guidelines p. 11
+ tasks             questions with several correct answers or a model answer, 3 advanced tasks
+                   with extended written answers (41–43), and 1 oral task.
+
+ Order             You solve the written tasks in any order and can revise answers until time runs       Rules 36–37
+                   out. The oral task comes after them.
+
+ Oral task         3 minutes to pick one of tasks 41–43 and read the oral task, then 2 minutes to        Guidelines p. 11
+                   record your spoken answer.                                                            Seen
+
+ Identity          With the same original passport whose scan you uploaded at registration, in           Procedures 8.1, 8.3
+ check             front of the camera, within 30 minutes of your slot's start. After that, access
+                   closes.
+
+ Device            Desktop or laptop only. The system does not work on phones or tablets.                Procedures 4.1
+
+ Points            In the official sample tasks: 1 point per basic question, 3 per intermediate, 10      Sample tasks
+                   per advanced, and 5 for the oral task; 105 in total.
+
+ Why it            Bachelor's and Master's winners and runners-up are those with the highest             Rules 52
+ matters           scores in each subject's ranked list, based on the results of the Second
+                   (Final) Stage (p. 4).
+
+
+
+  Now Register for the Second Stage and book your slot before 16 November, then try the test session on the
+      computer you will use for the exam.
+
+
+
+
+                                                                 3
+Before you start                                                                  Open Doors Second Stage guide · 2026–2027
+
+
+
+
+Final ranking comes from the Second Stage
+A question that comes up a lot: does the First Stage score count in the final ranking? The official text, from
+the Rules tab “Announcement of the Open Doors Results”:
+
+
+     1
+
+
+     2
+
+
+
+
+     3
+
+
+
+
+   52 Winners and runners-up in the Bachelor's and Master's tracks are the participants with the highest
+         scores on the ranked lists compiled separately for each subject area within each track, based on
+         the results of the Second (Final) Stage.
+         Official text, clause 52.
+
+
+
+   53 Participants in the Doctoral track are designated as winners if, following the Third Stage, at least one
+         prospective research supervisor agrees to supervise their research or at least one Doctoral Track
+         manager recommends them for admission to a doctoral program.
+         Official text, clause 53.
+
+
+
+   55 Bachelor's and Master's Second (Final) Stage participants who are not winners or runners-up are
+         awarded the status of “participant who completed the Open Doors with high achievements” if they
+         obtain at least 50 percent of the top score in their subject area and track.
+         Clause 55, condensed.
+
+
+
+     What this means for you
+
+   In the Bachelor's and Master's tracks the final ranking is built on the Second Stage results, and clause 52 does
+   not mention the First Stage score. Your portfolio got you here; your exam now decides your place. You
+   compete only within your own subject area and track. In the PhD track the Second Stage is your way to the
+   Third Stage interviews.
+
+
+
+
+                                                          4
+Before you start                                                                                     Open Doors Second Stage guide · 2026–2027
+
+
+
+
+Dates and your subject's exam day
+ What                               When (Moscow time)                                                                           Source
+
+ Second Stage shortlists            13 November 2026, on the subject pages and in your account                                      Rules 31
+
+ Deadline to register and           16 November 2026, 23:59. No slot, no participation.                                             Seen
+ book a slot
+
+ Second Stage period                13 November to 21 December 2026                                                                 Rules 30
+
+ Results                            Published in your account; Bachelor's and Master's winners are announced on 21                  Rules 40
+                                    December 2026 per the timeline
+
+
+Exam day for each subject
+
+ Subject                                                                                          Bachelor's                Master's
+
+ Biology and Biotechnology                                                                        25 Nov                    19 Nov
+
+ Computer and Data Science                                                                        30 Nov                    17 Nov
+
+ Applied Mathematics and Artificial Intelligence                                                  27 Nov                    20 Nov
+
+ Business and Management                                                                          1 Dec                     23 Nov
+
+ Politics and International Studies                                                               2 Dec                     18 Nov
+
+ Physical Sciences and Technology                                                                 23 Nov                    21 Nov
+
+ Chemistry and Materials Science                                                                  17 Nov                    28 Nov
+
+ Economics and Econometrics                                                                       18 Nov                    2 Dec
+
+ Engineering and Technology                                                                       25 Nov                    26 Nov
+
+ Clinical Medicine and Public Health                                                              24 Nov                    27 Nov
+
+ Earth and Environmental Sciences for Sustainability                                              24 Nov                    21 Nov
+
+ Education and Psychology                                                                         30 Nov                    26 Nov
+
+ Urbanism and Civil Engineering                                                                   19 Nov                    1 Dec
+
+ Russian Language and Culture                                                                     20 Nov                    28 Nov
+
+Days from the official “Dates” table on the 2026 subject pages, all in 2026. PhD dates are in your account. Your actual day is the one your
+account shows when you book.
+
+
+     Convert the time
+
+   All times are Moscow time (GMT+3). A 09:00 Moscow slot is 08:00 in Cairo, 09:00 in Riyadh and Baghdad, and
+   10:00 in Dubai.
+
+
+
+
+                                                                       5
+Before you start                                                                                  Open Doors Second Stage guide · 2026–2027
+
+
+
+
+How to study in the days left
+Your best study source is what Open Doors itself published on your subject page: the Program, the
+Second-Round Sample Tasks and the preparation materials. Links for every subject are on the next page.
+
+
+                                                                                                          1
+
+
+
+
+     2
+
+
+
+
+     3
+
+
+     4
+
+
+     5
+
+
+
+
+ 1       Program (PDF): what a winner in your subject must know, in effect the exam syllabus.
+
+ 2       Open Doors winner's skill set: the knowledge and skills expected.
+
+ 3       Content: the fields of science the questions come from. Every sample task is labelled with its “Field of
+         science”.
+
+ 4       Recommended reading: suggested books.
+
+ 5       Recommended online courses.
+
+
+                                                                                                          2
+     1
+
+
+
+
+               25 × 1                         15 × 3                              3 × 10                               1×5
+           basic: one answer              intermediate: several           advanced: extended answer            oral, tied to an advanced
+                                      answers or a model answer                                                           task
+
+
+
+         A plan for the days left
+
+     1) Download your subject and track's Program and sample tasks. 2) Do the full sample in 175 minutes, as if it
+     were the exam. 3) Mark it with the model answers and criteria provided, and note your weak fields. 4) Revise
+     only those fields from the recommended books and courses, and practise them with your subject's smart tutor
+     (p. 8). 5) Practise speaking for two minutes aloud on an advanced-task topic, and record yourself.
+
+
+The samples: 46 tasks (including 3 oral tasks, of which you pick one), with model answers and assessment criteria for the advanced and oral
+tasks. We checked samples from four subjects; their point values match.
+
+
+
+                                                                      6
+Before you start                                                                           Open Doors Second Stage guide · 2026–2027
+
+
+
+
+Program and sample-task links for every subject
+Direct official links from the Open Doors website. The subject name opens its page, with the preparation
+materials (books and courses). The “Smart tutor” button is from ATHAR (p. 8).
+
+ Subject                               Bachelor's                                     Master's and PhD
+
+                                        Program       Sample tasks                     Program       Sample tasks
+ Biology and Biotechnology
+                                        Smart tutor                                    Smart tutor
+
+                                        Program       Sample tasks                     Program       Sample tasks
+ Computer and Data Science
+                                        Smart tutor                                    Smart tutor
+
+                                        Program       Sample tasks                     Program       Sample tasks
+ Applied Mathematics and AI
+                                        Smart tutor                                    Smart tutor
+
+                                        Program       Sample tasks                     Program       Sample tasks
+ Business and Management
+                                        Smart tutor                                    Smart tutor
+
+                                        Program       Sample tasks                     Program       Sample tasks
+ Politics and International Studies
+                                        Smart tutor                                    Smart tutor
+
+
+ Physical Sciences and                  Program       Sample tasks                     Program       Sample tasks
+ Technology                             Smart tutor                                    Smart tutor
+
+                                        Program       Sample tasks                     Program       Sample tasks
+ Chemistry and Materials Science
+                                        Smart tutor                                    Smart tutor
+
+                                        Program       Sample tasks                     Program       Sample tasks
+ Economics and Econometrics
+                                        Smart tutor                                    Smart tutor
+
+                                        Program       Sample tasks                     Program       Sample tasks
+ Engineering and Technology
+                                        Smart tutor                                    Smart tutor
+
+
+ Clinical Medicine and Public           Program       Sample tasks                     Program       Sample tasks
+ Health                                 Smart tutor                                    Smart tutor
+
+                                        Program       Sample tasks                     Program       Sample tasks
+ Earth and Environmental Sciences
+                                        Smart tutor                                    Smart tutor
+
+                                        Program       Sample tasks                     Program       Sample tasks
+ Education and Psychology
+                                        Smart tutor                                    Smart tutor
+
+                                        Program       Sample tasks                     Program       Sample tasks
+ Urbanism and Civil Engineering
+                                        Smart tutor                                    Smart tutor
+
+                                        Program       Sample tasks                     Program       Sample tasks
+ Russian Language and Culture
+                                        Smart tutor                                    Smart tutor
+
+
+Links checked on 14 November 2026. Master's and PhD share one page on the Open Doors website.
+
+
+
+
+                                                                7
+Before you start                                                                 Open Doors Second Stage guide · 2026–2027
+
+
+
+
+Practise with your subject's smart tutor
+ATHAR's “Smart Tutors” page has a tutor (a custom GPT on ChatGPT) for every Open Doors subject and
+track, prepared by Abdelrahman Yahya. Open it from athar.ac/en/tutors or from the “Smart tutor” button in
+the table on the previous page.
+
+
+
+
+         1
+
+
+
+
+     2
+
+
+
+
+     3
+
+
+
+
+               4
+
+
+
+
+ 1       The tutor is a practice aid for your subject's questions and concepts, not a substitute for studying and
+         not a promise of admission.
+
+ 2       Pick your track: Bachelor's, or Master's and PhD (one written exam for both).
+
+ 3       Your subject's card, labelled with the track.
+
+ 4       “Open tutor” opens it in ChatGPT in a new tab.
+
+
+
+
+                                                           8
+Before you start                                                                                     Open Doors Second Stage guide · 2026–2027
+
+
+
+
+What the tutor looks like, and how to use it
+
+
+
+
+                                1
+
+
+
+
+       2
+
+
+
+
+ 1     Example: the Clinical Medicine (Bachelor's) tutor: placement, a plan, practice on official tasks, and
+       mock exams up to exam day.
+
+ 2     Ready-made starters in Arabic and English, including a 10-question placement test and a two-week
+       study plan.
+
+
+      How to use it in the days left
+
+     Start with the placement test, ask for a plan up to your exam day, then practise exam-level tasks and ask for
+     marking against the assessment criteria. For the oral task: ask for an advanced task, answer it as if speaking
+     for two minutes, and ask for feedback. Check what the tutor says against the official Program and samples.
+
+
+It opens in ChatGPT and may ask you to sign in. The tutor is not available inside the exam: other sites and programs are prohibited during it.
+
+
+
+
+                                                                       9
+Before you start                                                                           Open Doors Second Stage guide · 2026–2027
+
+
+
+
+Your computer and room: technical requirements
+From section 4 of the “Rules and Procedures for the Proctored Second Stage”. Test all of them in the test
+session days before your exam.
+
+ Item                           Minimum
+
+ Device                         Desktop or laptop. No phone, no tablet. One display, one keyboard and one pointing device.
+
+ Internet                       A stable connection with upload and download of at least 1 Mbps, uninterrupted throughout.
+
+ Operating system               Windows 10/11, macOS 13 or later, or Linux.
+
+ Processor and                  At least two cores and 6 GB of RAM.
+ memory
+
+ Camera and                     A webcam of at least 0.5 MP at 25 fps, and a working microphone (built-in or external). No
+ microphone                     headphones. No camera? (p. 21)
+
+ Browser                        The current version of Google Chrome, Microsoft Edge or Yandex Browser.
+
+ Room                           Enough light, little noise, and no one else in the room.
+
+ Passport                       The original passport whose scan you uploaded when registering for Open Doors. No passport
+                                with you? (p. 11)
+
+
+     Seen in the device check
+
+   The browser check says: “Chrome and Edge on desktop are supported”. The procedures also mention Yandex,
+   but Chrome or Edge is the safer choice.
+
+
+
+  Beforehand Allow cookies in your browser, close every app that uses the camera (Zoom, Teams, WhatsApp
+             Desktop), and keep the laptop charged and plugged in.
+
+
+
+
+                                                                   10
+Before you start                                                                         Open Doors Second Stage guide · 2026–2027
+
+
+
+
+No passport with you (students in Gaza)
+Many students in Gaza uploaded their passport scan at registration, but do not have the original passport
+with them now. This page is for them.
+
+ What the procedures say                                                                                    Clause
+
+ A condition of participation: the foreign passport you will use as proof of identity in Russia, whose        Procedures 3.1
+ scan was uploaded at registration.
+
+ Identity is verified with that same original passport. Anyone who fails verification is not allowed to       Procedures 8.1
+ complete the tasks.
+
+
+What to do
+
+ 1     Most important: write to Open Doors now, days before your slot. Explain that your original passport
+       is not available because of the situation in Gaza, attach the same passport scan you uploaded and a
+       photo of your ID card, and ask clearly what to show the proctor. Keep their reply.
+
+ 2     Print your passport scan on paper, preferably in colour and in high quality: the same copy you
+       uploaded.
+
+ 3     Bring your original national ID card on exam day, next to the printed copy.
+
+ 4     During the check, tell the proctor in the chat that you contacted the organisers and give the date of their
+       reply, then follow their instructions.
+
+
+      No guarantee without prior approval
+
+     The procedures require the original passport, and the decision is the proctor's and the organisers'. A printed
+     copy and your ID improve your chances, but written approval from Open Doors before your day is what
+     protects you.
+
+
+A sample email, sent from your registration address to opendoors@globaluni.ru:
+
+  Subject: Second Stage identity check — original passport not available (Gaza)
+
+  Dear Open Doors team, I am [full name as in my account], admitted to the Second Stage in [subject area, track],
+  booked for [date and time]. I live in Gaza and my original passport is not available to me now; its scan is the one I
+  uploaded at registration. On exam day I can show a colour print of that passport and my original national ID card.
+  Please confirm what I should show the proctor. Thank you.
+
+
+
+
+                                                              11
+Before you start                                                                Open Doors Second Stage guide · 2026–2027
+
+
+
+
+What is allowed and what is not
+From sections 9 and 10 of the procedures. Breaking them can end your participation and annul your result.
+
+Allowed
+
+   A non-programmable calculator (basic or scientific), pen and paper.
+   A blank Excel worksheet with no data or formulas.
+   Paper copies of the periodic table, the solubility table of salts, acids and bases in water, and the
+   electrochemical series of metals, with standard content only.
+
+Not allowed
+   Help from anyone, anyone else in the room or touching your computer, or talking to anyone.
+   Looking away from the screen, leaving the camera's view, muting the microphone or lowering its
+   sensitivity.
+   Books, notes or cheat sheets on paper or screen, your phone, or any extra device or monitor.
+   Other browser tabs, any software other than the blank Excel sheet, or messaging apps.
+   Taking screenshots of the tasks or recording them in any way.
+   Reading written tasks aloud. Only the oral task is read aloud, when you answer it.
+   Headphones or a headset.
+   Ignoring the proctor's remarks or instructions, spoken or in the chat.
+
+
+     Your phone
+
+   Photographing solution sheets or using any electronic device during the exam itself is prohibited. You may
+   use a phone to photograph sheets and upload them after the exam only, in the file-upload window (p. 38).
+
+
+
+
+                                                        12
+Part 1 — Registration and time slot                                                                 Open Doors Second Stage guide · 2026–2027
+
+
+
+
+  1         Confirm you are shortlisted                                                                                              Seen
+
+
+Sign in at od.globaluni.ru, then open First stage → Portfolio.
+
+
+  1
+
+
+
+
+                                                                                                          2
+
+
+      3
+
+
+
+ 1        The message: “Congratulations! You are selected for the Second stage”.
+
+ 2        The status next to your subject and track: “Admitted to the second stage”. Your First Stage score is in
+          the column before it (removed from the image).
+
+ 3        “Go to the second stage page” takes you to the Second Stage page.
+
+You can also search for your name in the official lists on ATHAR: athar.ac/en/opportunities/open-doors/results.
+
+
+
+
+                                                                      13
+Part 1 — Registration and time slot                                                  Open Doors Second Stage guide · 2026–2027
+
+
+
+
+  2         The Second Stage registration form                                                                        Seen
+
+
+
+
+     1
+
+
+
+     2
+
+
+
+
+     3
+
+
+
+ 1       Taking part in the Second Stage needs additional registration, due by 16 November 2026 at 23:59
+         Moscow time.
+
+ 2       Citizenship, family name, name, date of birth, passport number and expiry date come from your
+         registration data. Check them letter by letter against your passport.
+
+ 3       “Save” stays grey until you tick the acknowledgement (next step).
+
+
+         The same passport on exam day
+
+     Your identity will be checked on exam day with this original passport in front of the camera. If your passport
+     has changed or expired, write to the organisers now at opendoors@globaluni.ru.
+
+
+
+
+                                                            14
+Part 1 — Registration and time slot                                                 Open Doors Second Stage guide · 2026–2027
+
+
+
+
+  3        Passport scan and the rules acknowledgement, then Save                                                    Seen
+
+
+
+
+     1
+
+
+
+
+                          2
+
+
+
+
+     3
+
+
+
+ 1       “Scanned copy of the passport (PDF)”: the scan you uploaded at registration. Open it and make sure it
+         is clear.
+
+ 2       The acknowledgement box: “I have familiarized myself with the Rules and Procedures…”. The link
+         opens the 4-page procedures. Read them before ticking.
+
+ 3       After ticking, click “Save”. The Second Stage page then shows “You have confirmed that you have
+         familiarized yourself with the Rules…” at the top.
+
+
+     Important Saving alone is not enough. You must also book a time slot (step 5), or you will not take part.
+
+
+
+
+                                                           15
+Part 1 — Registration and time slot                                            Open Doors Second Stage guide · 2026–2027
+
+
+
+
+  4        The Second Stage page after registering                                                              Seen
+
+
+
+
+     1
+
+
+
+     2
+
+
+
+
+     3
+
+
+
+
+     4
+
+
+                               5
+
+
+
+
+ 1       The test session is available from “Test session of the Second Stage”, and you can repeat it as many
+         times as you wish.
+
+ 2       Technical support during the exam: email opendoors@globaluni.ru from your registration address,
+         subject “Error during the Second Stage”, describe the problem and attach screenshots.
+
+ 3       Before you start: allow all cookies in your browser and close every program that may use the camera.
+
+ 4       The test session button (Part 2 of this guide).
+
+ 5       Next to your subject and track: “Select a time slot”.
+
+
+
+
+                                                           16
+Part 1 — Registration and time slot                                                Open Doors Second Stage guide · 2026–2027
+
+
+
+
+  5      Pick your slot and click OK                                                                                Seen
+
+
+
+
+                                      1
+
+
+
+
+                                      2
+
+
+
+
+                                             3
+
+
+
+
+ 1     “Primary day”: your subject and track's exam day. In the example: 24 November 2026 (Clinical
+       Medicine, Bachelor's).
+
+ 2     Three slots in Moscow time: 09:00–12:30, 12:30–16:00 and 16:00–19:30, each with the number of
+       places left.
+
+ 3     Choose a slot, then click “OK”.
+
+
+      How to choose
+
+     Pick the time when you focus best, your home internet is quietest, and nobody needs the room. A slot is three
+     and a half hours: 180 minutes for the exam plus the device check and identity check before it.
+
+
+
+
+                                                           17
+Part 1 — Registration and time slot                                                             Open Doors Second Stage guide · 2026–2027
+
+
+
+
+  6        Booking confirmed                                                                                                     Seen
+
+
+
+     1
+
+
+                                2
+                                                                        3       4
+
+
+
+
+ 1       The test session button stays available after booking.
+
+ 2       The confirmation: “You are registered on 24 Nov 2026 09:00 (GMT+3)”, the 3-hour duration, and your
+         language of participation (English here, as chosen when registering for Open Doors).
+
+ 3       “Change”: to switch slots.
+
+ 4       The ×: cancels the booking. Only click it if you mean it.
+
+We only tried booking; we did not try “Change” or cancelling, and we do not know whether they work after 16 November.
+
+
+
+     Write down now Your day and time in Moscow time and in your own time zone, and set a reminder one hour
+                    before.
+
+
+
+
+                                                                   18
+Part 2 — Test session and device check                                              Open Doors Second Stage guide · 2026–2027
+
+
+
+
+  7           Open the test session and run the device check                                                         Seen
+
+
+“Test session of the Second Stage” opens the proctoring system (exams5.mipt.ru) in the same tab. On the
+real exam day you reach the same screen from “Start the Second Stage”.
+
+
+
+
+      1
+
+
+          2                                                                     5
+
+
+
+
+          3
+
+
+
+
+          4
+
+
+
+ 1        The session time. A test session opens immediately for 20 minutes.
+
+ 2        Three steps: Device check, then Recording self-check, then Waiting room.
+
+ 3        Six checks: Browser, Camera, Microphone, Screen, Performance and Environment (are you inside a
+          virtual machine?).
+
+ 4        Click “Run device check”, allow the camera and microphone, then share your entire screen: “Entire
+          screen”, then “Share”.
+
+ 5        Before you start: close extra tabs, plug in the charger, keep the room quiet and lit, and point the camera
+          at your face.
+
+
+
+
+                                                           19
+Part 2 — Test session and device check                                              Open Doors Second Stage guide · 2026–2027
+
+
+
+
+  8         Device check passed                                                                                      Seen
+
+
+
+
+       1
+
+
+
+
+                                                                 2
+
+        3
+
+
+
+
+ 1     Step one is now “Done”.
+
+ 2     “Device check passed”: go on to the next step.
+
+ 3     All six checks “Successful”. Performance shows your upload and download speed and latency.
+
+
+      If you see Error
+
+     The status becomes “Device check failed” and “Error” appears next to the failing check, with instructions. Fix it
+     and run the check again. If you have no camera at all, see p. 21. In our second session the check passed at
+     once, because the browser remembered the permissions from the first.
+
+
+
+
+                                                            20
+Part 2 — Test session and device check                                                            Open Doors Second Stage guide · 2026–2027
+
+
+
+
+ 8a       No webcam? Use your phone as a webcam                                                               Not tried with Open Doors
+
+
+If your computer has no camera or it is broken, your phone can be your webcam. These options are ordered
+best first; the first three are free and come from the platform makers themselves, with no third-party
+software.
+
+ Option                     Works with                      How
+
+ 1. Windows 11              Windows 11 + Android 9          Install “Link to Windows” on the phone. On the PC: Settings → Bluetooth &
+ “connected                 or later                        devices → Mobile devices, allow the phone as a connected camera, then pair
+ camera”                                                    by scanning a QR code. You may need to update Windows first.
+ Microsoft support
+
+ 2. Android's USB           Android 14 or later, if the     Connect the phone with a cable and choose Webcam in the USB notification.
+ Webcam mode                maker enabled it (e.g.          The computer sees a normal USB camera, with no software, on Windows,
+ Android docs               recent Pixel phones)            Mac and Linux.
+
+ 3. iPhone Continuity       iPhone XR or later on iOS       Same Apple Account on both, Wi-Fi and Bluetooth on, or a cable. The iPhone
+ Camera                     16, and a Mac on macOS          appears in the camera list.
+ Apple support              Ventura 13 or later
+
+ 4. DroidCam                Any Android phone +             An app on the phone and a program on the PC (next two pages). The free
+ (Abdelrahman's             Windows, even older             version gives 640×480 (0.31 MP), below the Open Doors minimum; higher
+ video)                     devices                         resolutions are in the program's settings and may carry a watermark that the
+ droidcam.app                                               paid version removes.
+
+
+
+      Our advice
+
+   Start with the built-in option that fits your devices (1, 2 or 3), and keep DroidCam as the last resort. Whatever
+   you use, put the phone on a steady stand facing you, plugged into a charger.
+
+
+Before you rely on any option
+
+    The official minimum: 0.5 MP and 25 fps (Procedures 4.5).
+    The test session decides: Camera and Environment both Successful, and a clear recording self-check
+    (steps 7 and 9).
+    The phone is only a camera: no other apps, Do Not Disturb on, and do not touch it during the exam
+    (Procedures 10.3).
+    Write to Open Doors before your day about the option you will use, and keep their reply.
+
+Requirements from the Microsoft, Android and Apple support pages and the DroidCam FAQ, checked on 14 November 2026. No option is
+guaranteed to be accepted by the proctoring platform; try it in the test session.
+
+
+
+
+                                                                        21
+Part 2 — Test session and device check                                           Open Doors Second Stage guide · 2026–2027
+
+
+
+
+Option 4: DroidCam step by step (from the video)
+Abdelrahman Yahya explains it in a short video (4:42) on his Telegram channel: t.me/abdelrahman_yahya_11.
+
+
+
+                      1
+
+
+
+
+ 1   The phone on a steady stand in front of the screen, plugged in, with the camera facing you.
+
+
+
+
+                                                                     1
+
+     1
+                                                                 2
+     2
+
+                                                                         3
+
+                                                                             4
+
+
+
+
+ 1   On the phone (left picture): install DroidCam from Google Play or droidcam.app, open it and allow the
+     camera. It shows the WiFi IP and DroidCam Port (4747). (2) You do not need the IP Cam Access
+     address.
+
+ 1   On the computer (right picture): install DroidCam Client from the official site and choose WiFi (both on
+     the same network) or USB. (2) For WiFi, type the 22
+                                                      IP and port as the phone shows them. (3) Tick Video
+     and use the computer's microphone. (4) Start.
+Part 2 — Test session and device check                                                            Open Doors Second Stage guide · 2026–2027
+
+
+
+
+Test DroidCam, then raise the resolution
+
+
+                                                        3
+     1
+
+
+
+
+     2
+
+
+
+
+ 1       The browser sees the camera as “DroidCam Source 3”.
+
+ 2       The video's result: 21 fps and 0.31 MP (640×480), below the Open Doors minimum (0.5 MP and 25
+         fps).
+
+ 3       The public test's success message; not enough on its own.
+
+
+         Raise the resolution
+
+     According to the DroidCam FAQ, 1280×720 or 1920×1080 is chosen in the PC program's video settings, and
+     the paid version removes the watermark from HD video. After changing it, run the Open Doors test session
+     again.
+
+
+In the video both programs were downloaded from third-party sites (APKMirror and Uptodown); the official site and Google Play are safer. The
+video's own note: DroidCam does not guarantee the camera works on every platform, so make sure the platform recognises the virtual camera
+and allows it under its rules.
+
+
+
+
+                                                                     23
+Part 2 — Test session and device check                                                               Open Doors Second Stage guide · 2026–2027
+
+
+
+
+  9      Recording self-check: can the system see and hear you?                                                                       Seen
+
+
+
+
+        1
+
+
+
+
+        2
+
+        3
+
+
+
+
+        4
+
+
+
+
+                                          5
+
+
+
+
+ 1    “Check video connection and record a sample” records a short clip. Look at the camera and say
+      something.
+
+ 2    The result: “Video connection works. Delay: 14 ms, loss: 15.5%”. A high loss means an unstable
+      connection.
+
+ 3    Play the clip and check your picture is clear and your voice is audible.
+
+ 4    “I can see and hear the recording” if all is well, or “There is a problem”, then check devices and volume
+      and record again.
+
+ 5    “Proceed to waiting room”.
+
+This short clip is not part of the exam recordings; it only checks how clearly you can be seen and heard (Guidelines p. 5).
+
+
+
+
+                                                                       24
+Part 2 — Test session and device check                                                Open Doors Second Stage guide · 2026–2027
+
+
+
+
+ 10         Waiting room: Proceed to tasks                                                                             Seen
+
+
+
+
+                               1
+
+
+
+
+        2
+
+
+
+                                                                                                 3
+
+            4
+
+
+
+
+ 1     The status: “Waiting room”.
+
+ 2     Tasks open in a new window, and camera, microphone and screen recording start automatically.
+
+ 3     “Proceed to tasks” starts the tasks.
+
+ 4     “Back to recording self-check” goes back one step.
+
+
+      The real exam differs here
+
+     On the real exam day you wait in this room until the proctor invites you to verify your identity, then until the
+     tasks are scheduled to begin. Each wait can last up to 30 minutes. Do not close the tab. Details in Part 4 (p.
+     36).
+
+
+
+
+                                                             25
+Part 2 — Test session and device check                                               Open Doors Second Stage guide · 2026–2027
+
+
+
+
+ 11       Allow camera, microphone and screen again                                                                   Seen
+
+
+
+
+                                                                                                     1
+
+
+                                                                                                     2
+
+          3
+
+
+
+
+ 1     “Requesting access”: the system is waiting for your approval in the browser dialog.
+
+ 2     The button turns into “Starting…”.
+
+ 3     The notice: allow camera, microphone and screen in the system dialog. Choose “Entire screen” again.
+
+
+      Never stop screen sharing
+
+     Throughout the exam, do not click “Stop sharing”. If the sharing notification covers part of the screen, click
+     “Hide” to conceal it (Guidelines p. 11).
+
+
+
+
+                                                             26
+Part 3 — Inside the exam                                                       Open Doors Second Stage guide · 2026–2027
+
+
+
+
+ 12        The exam interface                                                                                   Seen
+
+
+
+       1                                                                                   5
+
+                     2
+
+                         3
+
+
+
+
+                         4
+                                                                                       6
+
+
+
+
+ 1    The timer: time remaining.
+
+ 2    Task numbers. Click any number to jump to it freely. The microphone at the end is the oral task, grey
+      until you finish the written part.
+
+ 3    The task text and options.
+
+ 4    “Save answer” saves this task's answer.
+
+ 5    “Finalize completion of written tasks”: ends the written part and moves to the oral task (step 17).
+
+ 6    The proctoring window: your camera (removed here), “Screen is being recorded” and “Minimize”. You
+      can move it. On the real exam it also holds the proctor chat.
+
+
+
+
+                                                       27
+Part 3 — Inside the exam                                                                       Open Doors Second Stage guide · 2026–2027
+
+
+
+
+ 13        Answer formats: multiple choice and short answer                                                                      Seen
+
+
+
+
+     1
+                                                                         1
+
+
+
+
+ 1       Left: squares instead of circles, so tick every correct answer. Circles (as in the previous step) mean one
+         answer.
+
+ 1       Right (second picture): a short-answer field, a word or a number.
+
+On the real exam: questions 1–25 have one correct answer, and questions 26–40 have several correct answers or a model answer you type
+(Guidelines p. 11).
+
+
+
+
+                                                                   28
+Part 3 — Inside the exam                                                                           Open Doors Second Stage guide · 2026–2027
+
+
+
+
+ 14       Longer text answers                                                                                                       Seen
+
+
+
+
+      1
+
+
+
+
+                                                                                                                       2
+
+
+
+
+ 1    A larger text field.
+
+ 2    The character counter: 150 characters in the test session (“Max 150 symbols”).
+
+We did not see the character limit for advanced tasks 41–43 on the real exam. Watch the counter below the field.
+
+
+
+
+                                                                     29
+Part 3 — Inside the exam                                                               Open Doors Second Stage guide · 2026–2027
+
+
+
+
+ 15        A task that allows a solution file                                                                           Seen
+
+
+
+
+      1
+
+
+      2
+
+
+
+
+      3
+
+
+       4
+
+
+
+
+ 1     The task asks for a file (in the test: “Attach any file and write its name”).
+
+ 2     The answer field: type at least one character.
+
+ 3     The note that marks these tasks: file upload opens after you complete the tasks, provided you typed at
+       least one character and saved. Permitted types: png, jpg, jpeg, pdf, xlsx, xls.
+
+ 4     Click “Save answer”. Without saving, the upload window will not appear for you.
+
+
+      If you solve on paper
+
+     30 seconds or less before clicking “Save answer”, hold each solution sheet up to the camera for two
+     seconds. Sheets not shown, or shown more than 30 seconds before saving, are not assessed (Procedures
+     14.1).
+
+
+
+
+                                                           30
+Part 3 — Inside the exam                                                             Open Doors Second Stage guide · 2026–2027
+
+
+
+
+ 16              After saving, the number turns blue                                                                  Seen
+
+
+
+     1       2
+
+
+
+
+         3
+
+
+
+ 1       A task whose answer you saved turns blue.
+
+ 2       After saving, the interface moves automatically to the next task (the pink number).
+
+ 3       “Save answer” stays grey until you choose or type something.
+
+
+     Good habit Save each answer as soon as you write it. Anything not saved before time runs out is not
+                     assessed (Rules 38). You can return to any number, edit its answer and save again.
+
+
+
+
+                                                             31
+Part 3 — Inside the exam                                                          Open Doors Second Stage guide · 2026–2027
+
+
+
+
+ 17       Finishing the written tasks                                                                              Seen
+
+
+
+
+      1
+
+
+      2
+
+
+
+
+      3               4
+
+
+
+
+ 1     The question: “Finalize completion of written-response tasks?”
+
+ 2     How many you answered: “Answered: 6 of 7”. In the test we left one task blank on purpose.
+
+ 3     “Continue” takes you back to the tasks.
+
+ 4     “Finalize and proceed to the oral-response task” closes the written part for good and opens the oral
+       task.
+
+
+      Before you click 4
+
+     Check that the count covers every task, and that you wrote an answer to at least one of tasks 41–43, because
+     the oral task builds on one of them (next step).
+
+
+
+
+                                                          32
+Part 3 — Inside the exam                                                     Open Doors Second Stage guide · 2026–2027
+
+
+
+
+ 18        The oral task: choose the task you will speak about                                                Seen
+
+
+
+       1                                                                                              5
+
+
+
+
+                      2
+
+
+
+
+                           3
+
+
+                           4
+
+
+
+
+ 1    The timer starts at 3 minutes: time to choose and read.
+
+ 2    The rule: the oral task relates to one of written tasks 41–43. Choose one. You may choose a task you
+      did not answer in writing, but then your oral score will not count.
+
+ 3    Your written answer appears under each task to remind you.
+
+ 4    “Select” chooses the task.
+
+ 5    “Complete” at the top ends the attempt. Do not click it before recording your oral answer.
+
+
+
+
+                                                      33
+Part 3 — Inside the exam                                                      Open Doors Second Stage guide · 2026–2027
+
+
+
+
+ 19     A task you left blank shows “Skipped”                                                                  Seen
+
+
+
+
+           1
+
+
+
+
+           2
+
+           3
+
+
+
+
+ 1    A task with a written answer: your answer under “Your answer”.
+
+ 2    A task with no answer: “Skipped”.
+
+ 3    Selecting it is possible, but the oral answer then does not count. Pick a task with your answer under it.
+
+
+
+
+                                                       34
+Part 3 — Inside the exam                                                         Open Doors Second Stage guide · 2026–2027
+
+
+
+
+ 20       Record your oral answer                                                                                 Seen
+
+
+
+
+      1
+
+
+
+
+      2
+
+
+
+      3                     4
+
+
+
+
+ 1     After “Start oral response” you have two minutes, and you should begin by reading the task text
+       aloud. If you do not finish before the two minutes end, the recording stops automatically.
+
+ 2     The oral task text (in the test: “Recite an excerpt from any poem by Mikhail Lermontov”).
+
+ 3     “Start oral response” starts recording.
+
+ 4     “Finish recording” stops it.
+
+
+      What happened in our test
+
+     After the oral recording the test attempt closed and we were back on the Second Stage page of the account.
+     No file-upload window appeared, even though we had saved an answer in the file task. The upload window is
+     described from the official sources on p. 38.
+
+
+
+
+                                                          35
+Part 4 — The real exam day                                                               Open Doors Second Stage guide · 2026–2027
+
+
+
+
+The real exam day, minute by minute
+From the Guidelines and the procedures. These steps do not appear in the test session, so we have not tried
+them.
+
+ 1     Half an hour before: laptop on the charger, stable internet, original passport beside you, a clear desk
+       with only allowed items, and no one in the room.              Procedures 3
+
+ 2     At the start of your slot: “Start the Second Stage” becomes active next to your subject on the Second
+       Stage page when the countdown reaches zero. Click it. Guidelines p. 1
+
+ 3     Device check, recording self-check and waiting room, as in Part 2.             Seen in the test
+
+
+ 4     Identity check: wait in the waiting room until the proctor invites you; participants are invited in turn, and
+       the wait can be up to 30 minutes. A notification appears; click “Connect”. Guidelines pp. 7–8
+
+ 5     Hold your passport beside your face so both are clearly visible in the window, then show your desk
+       surface with the camera. Follow the proctor's instructions in the chat next to your camera (messages
+       cannot be edited or deleted), and do not close the page until they decide. Procedures 8.3
+
+ 6     Once verified, a confirmation appears. Wait until the tasks are scheduled to begin, up to 30 minutes. Do
+       not close the tab.     Guidelines p. 9
+
+ 7     The status becomes “Active” and “Proceed to tasks” becomes available. Click it, share your entire
+       screen, and wait for the tasks to load.        Guidelines pp. 9–10
+
+ 8     175 minutes for written tasks, then 5 minutes for the oral task (3 to choose, 2 to record). When time
+       runs out the system closes the tasks automatically.             Rules 36–38
+
+ 9     If one of tasks 41–43 allows files: 10 minutes to upload them after you finish the tasks and the
+       proctoring session (p. 38).      Guidelines p. 11
+
+
+
+      The 30-minute window
+
+     The identity steps (passport beside your face and showing your desk) must be done within 30 minutes of your
+     slot's start. After that, access to the tasks is no longer available (Procedures 8.3). Join at the start of your slot,
+     not near its end.
+
+
+
+
+                                                                36
+Part 4 — The real exam day                                                                Open Doors Second Stage guide · 2026–2027
+
+
+
+
+Tips inside the exam: time, points and the oral task
+Spread the 175 minutes by points
+
+  Part                                                                          Points    Suggested time
+
+  Basic questions 1–25                                                          25        about 30 minutes
+
+  Intermediate questions 26–40                                                  45        about 65 minutes
+
+  Advanced tasks 41–43                                                          30        about 65 minutes
+
+  Review: are all numbers blue?                                                 —         last 15 minutes
+
+This split is our suggestion based on the official sample points, not an official rule.
+
+
+    Start with what you know and come back to the hard ones. The numbers let you move freely.
+    Save each answer at once and check its number turns blue. Anything not saved before time runs out is
+    not assessed.
+    Read intermediate questions carefully: some have more than one correct answer.
+    Advanced tasks are marked on criteria such as accuracy, completeness and logical flow (from the
+    samples): write ordered, numbered points with the right terminology.
+    Answer at least one of tasks 41–43 and choose it for the oral task; otherwise the oral points do not
+    count.
+    Oral task: use the three minutes to plan three ideas. Start the recording by reading the task text aloud,
+    then answer with proper terms in two minutes.
+    Do not read written tasks aloud or look away from the screen. Writing on your paper is allowed.
+    If your connection drops: screenshot the error, continue if you can, and report it within 24 hours.
+
+
+     Before you click Finalize
+
+   Check the “Answered” count. If it is lower than the number of tasks, click Continue and finish; there is no way
+   back to the written part afterwards.
+
+
+
+
+                                                                          37
+Part 4 — The real exam day                                                             Open Doors Second Stage guide · 2026–2027
+
+
+
+
+Uploading solution files after the exam
+From the procedures (section 14) and the Guidelines (p. 11).           Not tried    the upload window did not appear
+for us in the test session.
+
+ Topic                 Rule
+
+ Does my subject       Uploads depend on the subject area and track. You can tell from the note above the “Save
+ use files?            answer” button in the task (step 15).
+
+ When?                 After completing all tasks, including the oral task, and ending the proctoring session.
+
+ How long?             10 minutes to prepare and upload your files.
+
+ Size and types        Up to 5 MB per file. Types: PNG, JPG, JPEG, PDF, XLSX, XLS, which may vary by subject.
+
+ Condition             You typed at least one character in the task's answer field and saved it.
+
+ Photos of             Allowed. Each sheet must have been shown to the camera for two seconds, 30 seconds or less
+ solution sheets       before you saved the answer. Otherwise it is not assessed.
+
+ Your phone            You may photograph sheets with your phone and upload them to your account after the exam.
+                       Photographing them or using any device during the exam is prohibited and may annul your result.
+
+
+
+  Prepare ahead Write on clean paper in clear handwriting and number the pages. Before the day, practise
+                photographing a page with your phone and turning it into a PDF under 5 MB, because ten
+                     minutes go fast.
+
+
+
+
+                                                               38
+Wrapping up                                                                                      Open Doors Second Stage guide · 2026–2027
+
+
+
+
+After the exam: results, appeals and failures
+  Topic                 What we know                                                                    Source
+
+  A technical           Report it to the Project Office within 24 hours:                                  Rules 39, Procedures 11–12
+  failure during        opendoors@globaluni.ru from your registration email, subject “Error
+  the exam              during the Second Stage”, with details and screenshots. If a violation
+                        happened through no fault of yours, tell support as soon as you finish.
+
+  Results               Published in your account. Per the timeline, Second Stage results and             Rules 40
+                        the Bachelor's and Master's winners are announced on 21 December
+                        2026.
+
+  Appeals               Only on the score of advanced written tasks, within two days of the               Rules 41
+                        score being published, reviewed within 5 days. Name the question or
+                        section and justify it from your own answer. The score may go up,
+                        stay, or go down. No appeal on the oral task or on the content or
+                        criteria of the tasks.
+
+  Winning               Bachelor's and Master's winners and runners-up have the highest                   Rules 52–53
+                        scores in each subject and track based on the Second Stage. The
+                        PhD track then has a Third Stage (interviews).
+
+  After winning         Documents go into the Ministry of Science and Higher Education                    Rules 59
+                        system; details reach your account and email within 10 days of the
+                        lists being published.
+
+Integrity: results of anyone who cheats or uses unauthorised help are annulled (Procedures 13). Camera and screen recording runs throughout
+the stage (Rules 32).
+
+
+
+   After winning, on ATHAR
+
+
+
+
+                                                                    39
+Wrapping up                                                                              Open Doors Second Stage guide · 2026–2027
+
+
+
+
+Checklist in five phases
+Print this page and tick every box.
+
+
+   1     Now, until 16 November                                    2     Before exam day
+       Filled in the Second Stage form, ticked the                     Downloaded my subject and track's Program and
+       acknowledgement and clicked Save.                               sample tasks.
+       Booked a slot before 16 November, 23:59 Moscow                  Did the full sample in 175 minutes and marked it.
+       time.                                                           Practised speaking aloud for two minutes.
+       Wrote down my day and time in Moscow time and                   Practised my weakest fields with my subject's
+       my own time zone.                                               smart tutor.
+       No original passport? Wrote to Open Doors and                   Ran the test session on the same computer, internet
+       kept the reply.                                                 and room; all six checks passed.
+                                                                       If using my phone as a camera (DroidCam): the
+                                                                       Open Doors check passed, and I told the
+                                                                       organisers.
+                                                                       Practised turning a photo of a page into a PDF
+                                                                       under 5 MB.
+
+
+
+   3     Exam morning                                              4     During the exam
+       Original passport (or the colour print and ID, if               Joined at the start of my slot; the identity check is
+       agreed with the organisers).                                    within 30 minutes.
+       Laptop on the charger, stable internet.                         Shared my “Entire screen” and never stopped
+       Paper, pen, a non-programmable calculator, and                  sharing.
+       only the allowed paper tables.                                  Saved every answer; all numbers blue before
+       No headphones, no phone on the desk, no one in                  Finalize.
+       the room.                                                       Answered one of tasks 41–43 and chose it for the
+       Chrome or Edge with one tab, cookies allowed,                   oral task.
+       camera apps closed.                                             Read the oral task text aloud at the start of the
+                                                                       recording.
+
+
+
+   5     After the exam
+       Uploaded my files within 10 minutes, if my subject allows them.
+       Reported any failure within 24 hours: opendoors@globaluni.ru, subject “Error during the Second Stage”.
+       Watching my results in my account (21 December per the timeline); appeals are within two days, on advanced
+       tasks only.
+
+
+
+
+                                                             40
+Wrapping up                                                                                            Open Doors Second Stage guide · 2026–2027
+
+
+
+
+Help links
+    Official proctored-stage procedures: Second_Stage_Rules_ENG_2026.pdf
+    Official illustrated guidelines: Guidelines…Second_Stage_ENG_2026.pdf
+    Official Rules: od.globaluni.ru/rules
+    Subject pages (Program, samples, preparation materials): p. 7.
+    Technical support and Project Office: opendoors@globaluni.ru. Write yourself, from your registration
+    email.
+    Search your name in the shortlists on ATHAR: athar.ac/en/opportunities/open-doors/results
+    The Open Doors section on ATHAR: athar.ac/en/opportunities/open-doors
+
+
+   You made it to the Second Stage, and that alone is an achievement. Run the test session more than
+   once until the interface feels familiar, do your subject's sample as if it were the exam, and join on your
+   day early and calmly. I wish you the best of luck, and I hope to see you among the winners.
+
+   — Abdelrahman Yahya
+
+Version history: 1.3 (14 November 2026): added using your phone as a webcam: three built-in options from Microsoft, Android and Apple, and
+DroidCam from Abdelrahman Yahya's video, with the rules' limits. 1.2 (14 November 2026): added the smart tutor for every subject and track,
+with two screenshots and its link in the links table. 1.1 (14 November 2026): added the final ranking (clauses 52, 53 and 55) with translation,
+studying from the official materials with links for every subject, a page for students in Gaza, tips inside the exam, and a five-phase checklist.
+1.0 (13 November 2026): registration, booking and two test sessions in a shortlisted participant's account; the identity check, file upload and
+the real exam described from the official procedures and guidelines, not tried.
+
+
+
+
+                                                                        41
+
