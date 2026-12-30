@@ -1,11 +1,12 @@
 # What the photo sheet looks at (Wikimedia Commons). Only free licenses are kept.
-# Dec 30: RSUH (РГГУ, Moscow) for the RSUH school olympiad carousel.
-per_category: 30
-per_search: 12
-max: 60
+# Dec 30: Saint Petersburg State University for the SPbU olympiad carousel.
+per_category: 25
+per_search: 10
+max: 70
 categories:
-  - "Category:Russian State University for the Humanities"
-  - "Category:Miusskaya Square"
+  - "Category:Twelve Collegia"
 searches:
-  - "RGGU Moscow building"
-  - "Российский государственный гуманитарный университет"
+  - "Saint Petersburg State University Twelve Collegia"
+  - "Saint Petersburg State University main building Universitetskaya embankment"
+  - "Vasilievsky Island Saint Petersburg Neva"
+  - "Saint Petersburg winter Neva"
