@@ -1958,11 +1958,11 @@ posts:
     kind: announcement
     text_only: true
     buttons_stacked: true
-    approved: true  # his «انشره دلوقت» 30 Dec 17:35 on the preview
+    approved: true  # his «انشره دلوقت» 30 Dec 17:35 on the preview; Facebook button + word added 17:49 on his «دي ع الفيس كمان ... ف حطلها زر»
     text: |
       📲 *متابع الريلز المهمة بتاعتنا؟*
 
-      المنح والمواعيد والشرح في فيديوهات قصيرة على انستجرام وتيك توك ويوتيوب
+      المنح والمواعيد والشرح في فيديوهات قصيرة على انستجرام وتيك توك ويوتيوب وفيسبوك
 
       *تابع واحد بس* منهم، اللي بتفتحه أكتر، وكفاية كده 👌
 
@@ -1974,3 +1974,5 @@ posts:
         url: https://www.tiktok.com/@abdelrahman_yahya_11
       - text: ▶ يوتيوب
         url: https://youtube.com/@abdelrahman_yahya_11
+      - text: 📘 فيسبوك
+        url: https://www.facebook.com/profile.php?id=61597809905443
