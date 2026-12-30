@@ -289,9 +289,12 @@ def build_message(post, file_ids, n=None, pullquote=True):
             {"type": "photo", "photo": {"type": "photo", "media": fid}} for fid in file_ids]})
     blocks += text_to_blocks(fill_days(post["text"], "ar", n), pullquote)
     if post.get("buttons"):
-        blocks.append({"type": "buttons", "align": "center", "buttons": [
-            {"text": b["text"], "copy_text": {"text": b["copy"]}} if b.get("copy")
-            else {"text": b["text"], "url": b["url"]} for b in post["buttons"]]})
+        btns = [{"text": b["text"], "copy_text": {"text": b["copy"]}} if b.get("copy")
+                else {"text": b["text"], "url": b["url"]} for b in post["buttons"]]
+        # buttons_stacked: one button per row (his ask for the follow-us post, 30 Dec)
+        rows = [[b] for b in btns] if post.get("buttons_stacked") else [btns]
+        for row in rows:
+            blocks.append({"type": "buttons", "align": "center", "buttons": row})
     return {"is_rtl": True, "blocks": blocks}
 
 

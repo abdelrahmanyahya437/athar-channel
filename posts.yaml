@@ -1951,3 +1951,26 @@ posts:
           heading: ["التفاصيل الكاملة", "{وخطوات التسجيل}"]
           sub: "على موقع أثر athar.ac · الرابط في البايو"
           chips: ["احفظ المنشور لترجع له", "شاركه مع صديق يحتاجه", "اكتب مادتك في التعليقات"]
+
+  # إعلان متابعة الريلز: وافق ٣٠ ديسمبر («انشره دلوقت»)، تليجرام بس، ٣ زراير تحت بعض.
+  - id: follow-reels-2026-12-30
+    time: "2026-12-30 17:40"
+    kind: announcement
+    text_only: true
+    buttons_stacked: true
+    approved: true  # his «انشره دلوقت» 30 Dec 17:35 on the preview
+    text: |
+      📲 *متابع الريلز المهمة بتاعتنا؟*
+
+      المنح والمواعيد والشرح في فيديوهات قصيرة على انستجرام وتيك توك ويوتيوب
+
+      *تابع واحد بس* منهم، اللي بتفتحه أكتر، وكفاية كده 👌
+
+      ربنا يكتب لكم الخير والتوفيق والسداد ♥️🤝
+    buttons:
+      - text: 📸 انستجرام أثر
+        url: https://www.instagram.com/_athar.ac_/
+      - text: 🎵 تيك توك
+        url: https://www.tiktok.com/@abdelrahman_yahya_11
+      - text: ▶ يوتيوب
+        url: https://youtube.com/@abdelrahman_yahya_11
