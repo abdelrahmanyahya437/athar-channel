@@ -1,11 +1,11 @@
 # What the photo sheet looks at (Wikimedia Commons). Only free licenses are kept.
 # Dec 30: RSUH (РГГУ, Moscow) for the RSUH school olympiad carousel.
-per_category: 12
+per_category: 30
 per_search: 12
 max: 60
+categories:
+  - "Category:Russian State University for the Humanities"
+  - "Category:Miusskaya Square"
 searches:
-  - "Russian State University for the Humanities"
-  - "РГГУ здание Миусская площадь"
-  - "Miusskaya Square Moscow"
-  - "Chayanova street Moscow"
-  - "Moscow Tverskaya street winter"
+  - "RGGU Moscow building"
+  - "Российский государственный гуманитарный университет"
