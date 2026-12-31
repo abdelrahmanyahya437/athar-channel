@@ -1,0 +1,961 @@
+{
+ "is_rtl": true,
+ "blocks": [
+  {
+   "type": "heading",
+   "size": 2,
+   "text": "📢 البيوت الروسية على تليجرام"
+  },
+  {
+   "type": "paragraph",
+   "text": [
+    "تابع بيت بلدك عشان مواعيد المنحة أول بأول.\n",
+    {
+     "type": "bold",
+     "text": "👇 دوس على المنطقة."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": {
+    "type": "bold",
+    "text": {
+     "type": "url",
+     "text": "⭐ القناة الأم «Русский дом»",
+     "url": "https://t.me/rossotrudnichestvo"
+    }
+   }
+  },
+  {
+   "type": "details",
+   "summary": {
+    "type": "bold",
+    "text": "      الدول العربية"
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": [
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇪🇬 القاهرة، مصر",
+        "url": "https://t.me/russianhouseincairo"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇪🇬 الإسكندرية، مصر",
+        "url": "https://t.me/russian_house_alex"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇯🇴 عمّان، الأردن",
+        "url": "https://t.me/rushousejo"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇱🇧 بيروت، لبنان",
+        "url": "https://t.me/RCNK_Beirut"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇵🇸 بيت لحم، فلسطين",
+        "url": "https://t.me/russianhousepalestine"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇸🇾 دمشق، سوريا",
+        "url": "https://t.me/russian_house_syria"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇮🇶 العراق (بيت شريك)",
+        "url": "https://t.me/rusdomirq2024"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇴🇲 مسقط، عُمان (بيت شريك)",
+        "url": "https://t.me/russianhouseoman"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇾🇪 اليمن (السفارة الروسية)",
+        "url": "https://t.me/RussianEmbYemen"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇱🇾 بنغازي، ليبيا (بيت شريك)",
+        "url": "https://t.me/russkijdomliviya"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇲🇦 الرباط، المغرب",
+        "url": "https://t.me/maisonrussearabat"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇹🇳 تونس",
+        "url": "https://t.me/Maison_Russe_en_Tunisie"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "details",
+   "summary": {
+    "type": "bold",
+    "text": "        أفريقيا"
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": [
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇪🇹 أديس أبابا، إثيوبيا",
+        "url": "https://t.me/RCSCEthiopia"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇹🇿 دار السلام، تنزانيا",
+        "url": "https://t.me/rtcctanzania"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇿🇲 لوساكا، زامبيا",
+        "url": "https://t.me/russianhouseinzambia"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇨🇬 برازافيل، الكونغو",
+        "url": "https://t.me/mrcongo"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇧🇫 بوركينا فاسو (بيت شريك)",
+        "url": "https://t.me/gdrusbf"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇲🇿 موزمبيق (بيت شريك)",
+        "url": "https://t.me/russkiydommozambique"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇰🇪 كينيا (بيت شريك)",
+        "url": "https://t.me/russianhouseinkenya"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇲🇬 مدغشقر (بيت شريك)",
+        "url": "https://t.me/maisonrumg"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇬🇳 غينيا (بيت شريك)",
+        "url": "https://t.me/gdrusgn"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇬🇭 غانا (بيت شريك)",
+        "url": "https://t.me/gdrusgh"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇸🇳 السنغال (بيت شريك)",
+        "url": "https://t.me/russkiydomsenegal"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇲🇱 مالي (بيت شريك)",
+        "url": "https://t.me/russkiydommali"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇲🇱 مالي، باماكو (بيت شريك تاني)",
+        "url": "https://t.me/MaisonRusseML"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇳🇪 النيجر (بيت شريك)",
+        "url": "https://t.me/ruskidomniger"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇳🇪 النيجر (بيت شريك تاني)",
+        "url": "https://t.me/MaisonRusseNiger"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇸🇱 سيراليون (بيت شريك)",
+        "url": "https://t.me/russianhouseSL"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇨🇫 بانجي، أفريقيا الوسطى (جهة خاصة)",
+        "url": "https://t.me/maisonrussebangui"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "details",
+   "summary": {
+    "type": "bold",
+    "text": "        أمريكا"
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": [
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇺🇸 واشنطن، أمريكا",
+        "url": "https://t.me/ruscultureusa"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇨🇺 هافانا، كوبا",
+        "url": "https://t.me/CasaRusaCuba"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇳🇮 ماناجوا، نيكاراجوا",
+        "url": "https://t.me/casarusa"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇵🇪 ليما، بيرو",
+        "url": "https://t.me/CasaRusaLima"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇨🇱 سانتياجو، تشيلي",
+        "url": "https://t.me/CasaDeRusiaEnChile"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇦🇷 بوينس آيرس، الأرجنتين",
+        "url": "https://t.me/CasaRusaEnBuenosAires"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇧🇷 برازيليا، البرازيل",
+        "url": "https://t.me/casarussabrasilia"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇻🇪 كاراكاس، فنزويلا",
+        "url": "https://t.me/casarusaencaracas"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇲🇽 مكسيكو سيتي، المكسيك (موقع)",
+        "url": "https://mexico.rs.gov.ru"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "details",
+   "summary": {
+    "type": "bold",
+    "text": "         آسيا"
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": [
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "📍 سوخوم، أبخازيا",
+        "url": "https://t.me/RossotrudnichestvoAbkhazia"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "📍 تسخينفال، أوسيتيا الجنوبية",
+        "url": "https://t.me/ossrsgov"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇦🇫 كابول، أفغانستان",
+        "url": "https://t.me/rs_dom_kabul"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇮🇳 نيودلهي، الهند",
+        "url": "https://t.me/russianhousenewdelhi"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇮🇳 مومباي، الهند",
+        "url": "https://t.me/rushousemumbai"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇮🇳 كلكتا، الهند",
+        "url": "https://t.me/russianhousekolkata"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇮🇳 تشيناي، الهند",
+        "url": "https://t.me/russianhouse_chennai"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇳🇵 كاتماندو، نيبال",
+        "url": "https://t.me/nepalforeva"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇧🇩 دكا، بنجلاديش",
+        "url": "https://t.me/RussianHouseDHK"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇱🇰 كولومبو، سريلانكا",
+        "url": "https://t.me/russianhousecolombo1"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇨🇳 بكين، الصين",
+        "url": "https://t.me/RDBeijing"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇯🇵 طوكيو، اليابان",
+        "url": "https://t.me/tokyo_rusdom"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇲🇳 أولان باتور، منغوليا",
+        "url": "https://t.me/RussianhouseMongolia"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇻🇳 هانوي، فيتنام",
+        "url": "https://t.me/russianhouseinhanoi"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇰🇭 بنوم بنه، كمبوديا",
+        "url": "https://t.me/RussianhouseinCambodia"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇹🇭 تايلاند",
+        "url": "https://t.me/Russian_House_Thailand"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇲🇾 كوالالمبور، ماليزيا",
+        "url": "https://t.me/RussianHouseMalaysia"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇵🇰 كراتشي، باكستان (موقع)",
+        "url": "https://pakistan.rs.gov.ru"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇸🇬 سنغافورة",
+        "url": "https://t.me/rossot_singapore"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇮🇩 جاكرتا، إندونيسيا",
+        "url": "https://t.me/rumahrusia"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "details",
+   "summary": {
+    "type": "bold",
+    "text": "        أوروبا"
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": [
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇷🇸 بلجراد، صربيا",
+        "url": "https://t.me/russkydomserbia"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇧🇬 صوفيا، بلغاريا",
+        "url": "https://t.me/RKIC_Sofia"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇭🇺 بودابست، المجر",
+        "url": "https://t.me/oroszhaz"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇦🇹 فيينا، النمسا",
+        "url": "https://t.me/russischeshausinwien"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇬🇷 أثينا، اليونان",
+        "url": "https://t.me/RussianHouseAthens"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇨🇾 نيقوسيا، قبرص",
+        "url": "https://t.me/roscentrecy"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇲🇹 فاليتا، مالطا",
+        "url": "https://t.me/rcscmalta2022"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇮🇹 روما، إيطاليا",
+        "url": "https://t.me/russkijdomrim"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇪🇸 مدريد، إسبانيا",
+        "url": "https://t.me/casarusa_madridru"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇫🇷 باريس، فرنسا",
+        "url": "https://t.me/maisonrusseaparis"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇧🇪 بروكسل، بلجيكا",
+        "url": "https://t.me/rushousebrussels"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇫🇮 هلسنكي، فنلندا",
+        "url": "https://t.me/RCNKHelsinki"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇨🇿 براغ، التشيك",
+        "url": "https://t.me/rsvk_ru"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇧🇦 سراييفو، البوسنة",
+        "url": "https://t.me/ruskidombih"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇱🇺 لوكسمبورج (موقع)",
+        "url": "https://luxembourg.rs.gov.ru"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇵🇹 لشبونة، البرتغال (موقع)",
+        "url": "https://portugal.rs.gov.ru"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "details",
+   "summary": {
+    "type": "bold",
+    "text": "      الشرق الأوسط"
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": [
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇹🇷 أنقرة، تركيا",
+        "url": "https://t.me/ankara_rusdom"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇮🇷 طهران، إيران",
+        "url": "https://t.me/Rossotrudnichestvo_in_Iran"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "details",
+   "summary": {
+    "type": "bold",
+    "text": "    رابطة الدول المستقلة"
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": [
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇰🇿 أستانا، كازاخستان",
+        "url": "https://t.me/rsgov_qazaqstan"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇰🇿 ألماتي، كازاخستان",
+        "url": "https://t.me/rsalmaty"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇰🇿 أورالسك، كازاخستان",
+        "url": "https://t.me/russkiydomuralsk"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇰🇿 أوست كامينوجورسك، كازاخستان",
+        "url": "https://t.me/rs_ukg"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇺🇿 طشقند، أوزبكستان",
+        "url": "https://t.me/uzbekistan_rs_gov"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇰🇬 بيشكيك، قيرغيزستان",
+        "url": "https://t.me/rushouse_bishkek"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇰🇬 أوش، قيرغيزستان",
+        "url": "https://t.me/RusHouseOsh"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇹🇯 دوشنبه، طاجيكستان",
+        "url": "https://t.me/rsgov_tj"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇹🇯 خوجند، طاجيكستان",
+        "url": "https://t.me/rsgov_hodzhent"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇹🇲 عشق آباد، تركمانستان",
+        "url": "https://t.me/asgabatrus"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇦🇲 يريفان، أرمينيا",
+        "url": "https://t.me/RSGOVArmenia"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇦🇲 جيومري، أرمينيا",
+        "url": "https://t.me/russkiydomgyumri"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇧🇾 مينسك، بيلاروسيا",
+        "url": "https://t.me/naukaiculturaRossiivBelarusi"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇧🇾 بريست، بيلاروسيا",
+        "url": "https://t.me/rcnkbrest"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇧🇾 جوميل، بيلاروسيا",
+        "url": "https://t.me/russiangomel"
+       }
+      },
+      "\n",
+      {
+       "type": "bold",
+       "text": {
+        "type": "url",
+        "text": "🇧🇾 جرودنو، بيلاروسيا",
+        "url": "https://t.me/russkiydomvgrodno"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "📌 احفظ البوست، وابعته لصاحبك اللي مستني المنحة."
+  },
+  {
+   "type": "paragraph",
+   "text": {
+    "type": "bold",
+    "text": "ربنا يكتب لكم الخير والتوفيق والسداد ♥️🤝"
+   }
+  }
+ ]
+}
