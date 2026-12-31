@@ -214,6 +214,26 @@
        "text": [
         {
          "type": "bold",
+         "text": "🇾🇪 اليمن (السفارة الروسية)"
+        },
+        "\n",
+        {
+         "type": "url",
+         "text": "t.me/RussianEmbYemen",
+         "url": "https://t.me/RussianEmbYemen"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "blockquote",
+     "blocks": [
+      {
+       "type": "paragraph",
+       "text": [
+        {
+         "type": "bold",
          "text": "🇱🇾 بنغازي، ليبيا (بيت شريك)"
         },
         "\n",
