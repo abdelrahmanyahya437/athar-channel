@@ -1,0 +1,38 @@
+name: List private preview
+
+# Runs when the claude/russian-houses-dm branch is pushed. Sends the list only
+# to the channel owner's private chat with the bot. Never posts to the channel.
+on:
+  push:
+    branches: [claude/russian-houses-dm]
+
+permissions:
+  contents: write
+
+jobs:
+  dm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pyyaml==6.0.2
+      - name: Send to the owner only
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python lists/send_list.py
+      - name: Save the result
+        if: always()
+        run: |
+          [ -f lists-out/result.json ] || exit 0
+          cp lists-out/result.json /tmp/result.json
+          git config user.name "athar-telegram-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan list-preview-result
+          git rm -rfq .
+          cp /tmp/result.json .
+          git add result.json
+          git commit -qm "List preview result"
+          git push -qf origin list-preview-result
