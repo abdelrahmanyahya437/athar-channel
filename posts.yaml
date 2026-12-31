@@ -1977,11 +1977,12 @@ posts:
       - text: 📘 فيسبوك
         url: https://www.facebook.com/profile.php?id=61597809905443
 
-  # منحة ٣١ ديسمبر (بدل كيمياء بافلوف، بكلمته «لا عايزين حاجة كلها اونلاين»): معاينة تليجرام + انستا، مستنية موافقته.
+  # منحة ٣١ ديسمبر (بدل كيمياء بافلوف، بكلمته «لا عايزين حاجة كلها اونلاين»): وافق «أيوه جدولهم»، تليجرام + انستا ١٩:٠٠.
   - id: uust-global-challenge
     date: "2026-12-31"
     closes: "2027-01-25"
-    approved: false  # preview only; set true on his yes
+    approved: true  # his «أيوه جدولهم» 31 Dec 16:26 on the preview page (3 cards, 8 slides, text, caption)
+    instagram: approved  # same «أيوه جدولهم»; goes out with the Telegram post
     text: |
       🎓 أولمبياد «UUST Global Challenge» لطلاب المدارس · ⏳ [[days]]
       > 🏅 *دراسة البكالوريوس ضمن كوتة الحكومة الروسية* في جامعة أوفا للفائزين، حسب المنظّم
