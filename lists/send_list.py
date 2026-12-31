@@ -43,9 +43,11 @@ def main():
     owner = publish.channel_owner_id(token, config["chat_id"])
     msg = publish.api(token, "sendRichMessage", {"chat_id": owner, "rich_message": rich})
     result = {"sent": True, "want": counts(rich), "got": counts(msg.get("rich_message"))}
+    result["titles"] = [b.get("summary") for b in (msg.get("rich_message") or {}).get("blocks", [])
+                        if b.get("type") == "details"]
     out = Path("lists-out")
     out.mkdir(exist_ok=True)
-    (out / "result.json").write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8")
+    (out / "result.json").write_text(json.dumps(result, indent=1, ensure_ascii=True) + "\n", encoding="utf-8")
     print(result)
 
 
