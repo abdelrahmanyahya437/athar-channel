@@ -1,14 +1,14 @@
-name: List edit 2 (once)
+name: List edit 3 (once)
 
 on:
   push:
-    branches: [claude/russian-houses-edit2]
+    branches: [claude/russian-houses-edit3]
 
 permissions:
   contents: write
 
 concurrency:
-  group: list-edit2
+  group: list-edit3
   cancel-in-progress: false
 
 jobs:
@@ -20,7 +20,7 @@ jobs:
       - name: Stop if it already ran
         id: done
         run: |
-          if [ -n "$(git ls-remote origin refs/heads/list-edit2-result)" ]; then
+          if [ -n "$(git ls-remote origin refs/heads/list-edit3-result)" ]; then
             echo "skip=1" >> "$GITHUB_OUTPUT"; echo "Already ran once"
           fi
       - uses: actions/setup-python@v5
@@ -41,9 +41,9 @@ jobs:
           cp lists-out/result.json /tmp/result.json
           git config user.name "athar-telegram-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -q --orphan list-edit2-result
+          git checkout -q --orphan list-edit3-result
           git rm -rfq .
           cp /tmp/result.json .
           git add result.json
           git commit -qm "List edit result"
-          git push -q origin list-edit2-result
+          git push -q origin list-edit3-result
