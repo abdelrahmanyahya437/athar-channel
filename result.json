@@ -1,0 +1,33 @@
+{
+ "sent": true,
+ "a": {
+  "want": {
+   "links": 93,
+   "regions": 7,
+   "boxes": 0
+  },
+  "got": {
+   "links": 93,
+   "regions": 7,
+   "boxes": 0
+  },
+  "other_fields": [
+   "is_rtl"
+  ]
+ },
+ "b": {
+  "want": {
+   "links": 93,
+   "regions": 7,
+   "boxes": 0
+  },
+  "got": {
+   "links": 93,
+   "regions": 7,
+   "boxes": 0
+  },
+  "other_fields": [
+   "is_rtl"
+  ]
+ }
+}
