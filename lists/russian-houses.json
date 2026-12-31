@@ -43,7 +43,7 @@
    "type": "details",
    "summary": {
     "type": "bold",
-    "text": "🌍 الدول العربية"
+    "text": "الدول العربية"
    },
    "blocks": [
     {
@@ -275,7 +275,7 @@
    "type": "details",
    "summary": {
     "type": "bold",
-    "text": "🏔️ آسيا الوسطى والقوقاز"
+    "text": "آسيا الوسطى والقوقاز"
    },
    "blocks": [
     {
@@ -567,7 +567,7 @@
    "type": "details",
    "summary": {
     "type": "bold",
-    "text": "🏰 أوروبا"
+    "text": "أوروبا"
    },
    "blocks": [
     {
@@ -979,7 +979,7 @@
    "type": "details",
    "summary": {
     "type": "bold",
-    "text": "🌏 باقي آسيا"
+    "text": "باقي آسيا"
    },
    "blocks": [
     {
@@ -1391,7 +1391,7 @@
    "type": "details",
    "summary": {
     "type": "bold",
-    "text": "🦁 أفريقيا"
+    "text": "أفريقيا"
    },
    "blocks": [
     {
@@ -1523,7 +1523,7 @@
    "type": "details",
    "summary": {
     "type": "bold",
-    "text": "🌎 الأمريكتين"
+    "text": "الأمريكتين"
    },
    "blocks": [
     {
