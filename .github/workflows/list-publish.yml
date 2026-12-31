@@ -1,0 +1,49 @@
+name: List publish (once)
+
+on:
+  push:
+    branches: [claude/russian-houses-publish]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: list-publish
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stop if it already ran
+        id: done
+        run: |
+          if [ -n "$(git ls-remote origin refs/heads/list-publish-result)" ]; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"; echo "Already ran once"
+          fi
+      - uses: actions/setup-python@v5
+        if: steps.done.outputs.skip != '1'
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pyyaml==6.0.2
+        if: steps.done.outputs.skip != '1'
+      - name: Post to the channel
+        if: steps.done.outputs.skip != '1' && github.run_attempt == 1
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python lists/publish_list.py
+      - name: Save the result
+        if: always() && steps.done.outputs.skip != '1'
+        run: |
+          [ -f lists-out/result.json ] || exit 0
+          cp lists-out/result.json /tmp/result.json
+          git config user.name "athar-telegram-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan list-publish-result
+          git rm -rfq .
+          cp /tmp/result.json .
+          git add result.json
+          git commit -qm "List publish result"
+          git push -q origin list-publish-result
