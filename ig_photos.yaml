@@ -1,13 +1,12 @@
 # What the photo sheet looks at (Wikimedia Commons). Only free licenses are kept.
-# Dec 30: Saint Petersburg State University for the SPbU olympiad carousel.
-per_category: 25
+# Dec 31: Ufa University of Science and Technology (UUST, ex-Bashkir State University) for the UUST Global Challenge carousel.
+per_category: 20
 per_search: 10
 max: 70
 categories:
-  - "Category:Building of Twelve Collegia"
-  - "Category:Saint Petersburg State University"
+  - "Category:Bashkir State University"
 searches:
-  - "Twelve Collegia building Saint Petersburg"
-  - "Здание Двенадцати коллегий"
-  - "Palace of Peter II Neva Saint Petersburg"
-  - "Spb Evening view on Little Neva and Exchange Bridge"
+  - "Bashkir State University main building Ufa"
+  - "Ufa University of Science and Technology"
+  - "Ufa Salavat Yulaev monument Belaya river"
+  - "Ufa city winter"
