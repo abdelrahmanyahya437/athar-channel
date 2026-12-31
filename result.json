@@ -1,0 +1,14 @@
+{
+ "sent": true,
+ "message_id": 1125,
+ "want": {
+  "links": 81,
+  "regions": 6,
+  "boxes": 81
+ },
+ "got": {
+  "links": 81,
+  "regions": 6,
+  "boxes": 81
+ }
+}
