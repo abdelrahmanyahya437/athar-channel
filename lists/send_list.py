@@ -3,21 +3,34 @@
 There is no channel send here: the only chat used is the channel creator's.
 Writes lists-out/result.json (no token, no chat id).
 """
-import html
 import json
 import os
-import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import publish  # noqa: E402  (api, channel_owner_id, load_config)
 
-text = (Path(__file__).resolve().parent / "russian-houses.html").read_text(encoding="utf-8").strip()
+rich = json.loads((Path(__file__).resolve().parent / "russian-houses.json").read_text(encoding="utf-8"))
 
 
-def expected_links(t):
-    return len(re.findall(r"(?:t\.me/\w+|[a-z-]+\.rs\.gov\.ru)", t))
+def counts(node, out=None):
+    """How many links, folding blocks and quote boxes a message tree holds."""
+    out = {"links": 0, "regions": 0, "boxes": 0} if out is None else out
+    if isinstance(node, dict):
+        kind = node.get("type")
+        if kind in ("url", "text_link"):
+            out["links"] += 1
+        elif kind == "details":
+            out["regions"] += 1
+        elif kind == "blockquote":
+            out["boxes"] += 1
+        for value in node.values():
+            counts(value, out)
+    elif isinstance(node, list):
+        for value in node:
+            counts(value, out)
+    return out
 
 
 def main():
@@ -28,28 +41,8 @@ def main():
     if publish.api(token, "getMe").get("username") != config["bot_username"]:
         sys.exit("Wrong bot")
     owner = publish.channel_owner_id(token, config["chat_id"])
-
-    def send(body):
-        return publish.api(token, "sendMessage", {"chat_id": owner, "text": body, "parse_mode": "HTML",
-                                                  "link_preview_options": {"is_disabled": True}})
-
-    def summary(msg):
-        kinds = [e["type"] for e in msg.get("entities", [])]
-        return {"links": sum(k in ("url", "text_link") for k in kinds),
-                "regions": kinds.count("expandable_blockquote"), "bold": kinds.count("bold")}
-
-    want = {"links": expected_links(text), "regions": text.count("<blockquote expandable>"),
-            "bold": text.count("<b>")}
-    msg = send(text)
-    got, variant = summary(msg), "full"
-    if got["links"] < want["links"] or got["regions"] < want["regions"]:
-        # Telegram applies a limited number of formatting marks: drop bold on the names.
-        publish.api(token, "deleteMessage", {"chat_id": owner, "message_id": msg["message_id"]})
-        body = re.sub(r"(?m)^((?!<blockquote)\S+) <b>(.*?)</b>$", r"\1 \2", text)
-        want["bold"] = body.count("<b>")
-        msg = send(body)
-        got, variant = summary(msg), "names not bold"
-    result = {"sent": True, "variant": variant, "want": want, "got": got}
+    msg = publish.api(token, "sendRichMessage", {"chat_id": owner, "rich_message": rich})
+    result = {"sent": True, "want": counts(rich), "got": counts(msg.get("rich_message"))}
     out = Path("lists-out")
     out.mkdir(exist_ok=True)
     (out / "result.json").write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8")
