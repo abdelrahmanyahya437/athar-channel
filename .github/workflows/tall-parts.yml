@@ -1,8 +1,8 @@
-name: Tall image publish (once)
+name: Tall image parts (once)
 
 on:
   push:
-    branches: [claude/tall-image-publish]
+    branches: [claude/tall-parts]
 
 permissions:
   contents: write
@@ -16,7 +16,7 @@ jobs:
       - name: Stop if it already ran
         id: done
         run: |
-          if [ -n "$(git ls-remote origin refs/heads/tall-publish-result)" ]; then
+          if [ -n "$(git ls-remote origin refs/heads/tall-parts-result)" ]; then
             echo "skip=1" >> "$GITHUB_OUTPUT"; echo "Already ran once"
           fi
       - uses: actions/setup-python@v5
@@ -25,11 +25,11 @@ jobs:
           python-version: "3.12"
       - run: pip install --quiet pyyaml==6.0.2
         if: steps.done.outputs.skip != '1'
-      - name: Post to the channel
+      - name: Post three parts, then remove the old one
         if: steps.done.outputs.skip != '1' && github.run_attempt == 1
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        run: python tall/send.py channel
+        run: python tall/parts.py
       - name: Save the result
         if: always() && steps.done.outputs.skip != '1'
         run: |
@@ -37,10 +37,10 @@ jobs:
           rm -rf /tmp/tall-out && cp -r tall-out /tmp/tall-out
           git config user.name "athar-telegram-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -q --orphan tall-publish-result
+          git checkout -q --orphan tall-parts-result
           git rm -rfq .
           cp /tmp/tall-out/* .
           git add result.json
           [ -f kept.jpg ] && git add kept.jpg
-          git commit -qm "Tall image publish result"
-          git push -q origin tall-publish-result
+          git commit -qm "Tall image parts result"
+          git push -q origin tall-parts-result
