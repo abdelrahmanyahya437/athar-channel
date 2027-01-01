@@ -1,4 +1,4 @@
-"""Edit channel message 1125 once: compact list, owner picked preview 1 with two removals.
+"""Edit channel message 1125 once: add the Russian embassy in Saudi Arabia (owner asked).
 
 First checks that the live post still reads the same as what was published
 (by forwarding it silently to the owner and deleting that copy). Sends no new
