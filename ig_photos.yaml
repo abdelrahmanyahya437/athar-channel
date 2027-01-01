@@ -1,12 +1,11 @@
 # What the photo sheet looks at (Wikimedia Commons). Only free licenses are kept.
-# Dec 31: Ufa University of Science and Technology (UUST, ex-Bashkir State University) for the UUST Global Challenge carousel.
+# Jan 1: Northern (Arctic) Federal University, Arkhangelsk, for the NArFU master's olympiad carousel.
 per_category: 20
 per_search: 10
 max: 70
 categories:
-  - "Category:Bashkir State University"
+  - "Category:Northern (Arctic) Federal University"
 searches:
-  - "Bashkir State University main building Ufa"
-  - "Ufa University of Science and Technology"
-  - "Ufa Salavat Yulaev monument Belaya river"
-  - "Ufa city winter"
+  - "Northern Arctic Federal University Arkhangelsk"
+  - "Arkhangelsk Northern Dvina embankment"
+  - "Arkhangelsk winter"
