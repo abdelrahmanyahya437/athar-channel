@@ -1,11 +1,11 @@
 # What the photo sheet looks at (Wikimedia Commons). Only free licenses are kept.
-# Jan 1: Northern (Arctic) Federal University, Arkhangelsk, for the NArFU master's olympiad carousel.
+# Jan 2: HSE University (Moscow) for the HSE «Высшая лига» master's olympiad carousel.
 per_category: 20
 per_search: 10
 max: 70
 categories:
-  - "Category:Northern (Arctic) Federal University"
+  - "Category:Higher School of Economics"
 searches:
-  - "Northern Arctic Federal University Arkhangelsk"
-  - "Arkhangelsk Northern Dvina embankment"
-  - "Arkhangelsk winter"
+  - "Higher School of Economics Pokrovsky boulevard campus"
+  - "HSE University Moscow building Myasnitskaya"
+  - "Pokrovsky Boulevard Moscow winter"
