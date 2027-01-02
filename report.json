@@ -1,0 +1,79 @@
+{
+ "day": "2027-01-02",
+ "entries": 51,
+ "results": {
+  "names": {
+   "length": 3640,
+   "counts": {
+    "bachelor": 26,
+    "master": 24,
+    "phd": 1
+   },
+   "steps": [],
+   "buttons": 1
+  }
+ },
+ "removed_closed": [],
+ "problems": [],
+ "notes": [
+  "أولمبياد ORMO (جامعة تومسك): no longer on the athar.ac listing"
+ ],
+ "candidates": [],
+ "changes": {
+  "added": [],
+  "removed": [],
+  "dates": []
+ },
+ "links": {
+  "https://athar.ac/opportunities/": 200,
+  "https://athar.ac/opportunities/amur-mathematics/": 200,
+  "https://athar.ac/opportunities/amur-russian-olympiad/": 200,
+  "https://athar.ac/opportunities/art-of-graphics/": 200,
+  "https://athar.ac/opportunities/become-a-master/": 200,
+  "https://athar.ac/opportunities/chelsu-regional-contest/": 200,
+  "https://athar.ac/opportunities/culture-and-art-olympiad/": 200,
+  "https://athar.ac/opportunities/finuniv-olympiad/": 200,
+  "https://athar.ac/opportunities/future-of-siberia/": 200,
+  "https://athar.ac/opportunities/gazprom-school-olympiad/": 200,
+  "https://athar.ac/opportunities/hse-international-olympiad/": 200,
+  "https://athar.ac/opportunities/hse-master/": 200,
+  "https://athar.ac/opportunities/i/open-regional-interuniversity-school-olympiad-ormo-61/": 200,
+  "https://athar.ac/opportunities/ipolytech-engineers/": 200,
+  "https://athar.ac/opportunities/itmo-mega-olympiad/": 200,
+  "https://athar.ac/opportunities/izumrud-school/": 200,
+  "https://athar.ac/opportunities/izumrud-student/": 200,
+  "https://athar.ac/opportunities/kfu-international-olympiads/": 200,
+  "https://athar.ac/opportunities/kutafin-law-olympiad/": 200,
+  "https://athar.ac/opportunities/legal-heights-olympiad/": 200,
+  "https://athar.ac/opportunities/lunn-language-olympiad/": 200,
+  "https://athar.ac/opportunities/mgik-creative-code/": 200,
+  "https://athar.ac/opportunities/mgimo-school-olympiad/": 200,
+  "https://athar.ac/opportunities/narfu-master-olympiad/": 200,
+  "https://athar.ac/opportunities/north-eastern-school-olympiad/": 200,
+  "https://athar.ac/opportunities/nsuada-architecture-design/": 200,
+  "https://athar.ac/opportunities/pavlov-chemistry-olympiad/": 200,
+  "https://athar.ac/opportunities/plekhanov-school-olympiad/": 200,
+  "https://athar.ac/opportunities/pnu-first-startup/": 200,
+  "https://athar.ac/opportunities/pushkin-prep-olympiad/": 200,
+  "https://athar.ac/opportunities/rafu-olympiad/": 200,
+  "https://athar.ac/opportunities/ranepa-contest/": 200,
+  "https://athar.ac/opportunities/rgiis-ip-olympiad/": 200,
+  "https://athar.ac/opportunities/rgiis-ip-school-olympiad/": 200,
+  "https://athar.ac/opportunities/rsuh-economic-vector/": 200,
+  "https://athar.ac/opportunities/rsuh-olympiad/": 200,
+  "https://athar.ac/opportunities/saratov-ecology/": 200,
+  "https://athar.ac/opportunities/sfedu-master-olympiad/": 200,
+  "https://athar.ac/opportunities/siberian-nut-olympiad/": 200,
+  "https://athar.ac/opportunities/spbu-int-master/": 200,
+  "https://athar.ac/opportunities/spbu-int-phd/": 200,
+  "https://athar.ac/opportunities/spbu-olympiad/": 200,
+  "https://athar.ac/opportunities/speak-russian-work-globally/": 200,
+  "https://athar.ac/opportunities/study-in-ulyanovsk-school/": 200,
+  "https://athar.ac/opportunities/tiu-architecture-art-olympiad/": 200,
+  "https://athar.ac/opportunities/trajectory-of-the-future/": 200,
+  "https://athar.ac/opportunities/udsu-ingenium/": 200,
+  "https://athar.ac/opportunities/umov-olympiad/": 200,
+  "https://athar.ac/opportunities/uust-global-challenge/": 200
+ },
+ "listing_cards": 284
+}
