@@ -1,0 +1,7 @@
+Run: 2027-01-02 21:16 Moscow
+Secrets: INSTAGRAM_ACCESS_TOKEN=set IG_HELPER_TOKEN=not set, using this repo's own token
+## check
+Account: @_athar.ac_ | type: professional, linked to Page 'Athar - أثـر' | posts: 34
+Publishing limit: [{"quota_usage": 1, "config": {"quota_total": 100, "quota_duration": 86400}}]
+Media repo: abdelrahmanyahya437/athar-channel (public, default branch main)
+exit 0
