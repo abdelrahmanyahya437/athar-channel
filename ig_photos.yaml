@@ -1,11 +1,13 @@
 # What the photo sheet looks at (Wikimedia Commons). Only free licenses are kept.
 # Jan 2: HSE University (Moscow) for the HSE «Высшая лига» master's olympiad carousel.
-per_category: 20
-per_search: 10
+per_category: 25
+per_search: 12
 max: 70
 categories:
-  - "Category:Higher School of Economics"
+  - "Category:HSE University"
+  - "Category:National Research University – Higher School of Economics"
 searches:
-  - "Higher School of Economics Pokrovsky boulevard campus"
-  - "HSE University Moscow building Myasnitskaya"
-  - "Pokrovsky Boulevard Moscow winter"
+  - "Высшая школа экономики здание Москва"
+  - "Higher School of Economics Moscow"
+  - "Pokrovsky Boulevard 11 Moscow"
+  - "Myasnitskaya street 20 Moscow"
