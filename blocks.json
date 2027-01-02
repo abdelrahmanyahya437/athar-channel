@@ -1,0 +1,215 @@
+{
+  "is_rtl": true,
+  "blocks": [
+    {
+      "type": "slideshow",
+      "blocks": [
+        {
+          "type": "photo",
+          "photo": {
+            "type": "photo",
+            "media": "<card-ar>"
+          }
+        },
+        {
+          "type": "photo",
+          "photo": {
+            "type": "photo",
+            "media": "<card-en>"
+          }
+        },
+        {
+          "type": "photo",
+          "photo": {
+            "type": "photo",
+            "media": "<card-ru>"
+          }
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "bold",
+          "text": "🎓 أولمبياد HSE للماجستير «Высшая лига» · ⏳ تبقّى ١٩ يومًا"
+        }
+      ]
+    },
+    {
+      "type": "pullquote",
+      "text": [
+        "🏅 ",
+        {
+          "type": "bold",
+          "text": "الالتحاق بمقاعد الماجستير المموّلة في HSE دون امتحانات دخول"
+        },
+        " للفائزين والحاصلين على جوائز، حسب المنظّم"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "━━━━━━━━━━"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "bold",
+          "text": "📌 الفرصة في سطور"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": [
+                {
+                  "type": "bold",
+                  "text": "الجهة:"
+                },
+                " الجامعة الوطنية للبحوث «المدرسة العليا للاقتصاد» (HSE) في موسكو"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": [
+                {
+                  "type": "bold",
+                  "text": "لمن:"
+                },
+                " طلاب وخرّيجو أي جامعة، من أي جنسية وأي سنة دراسية"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": [
+                {
+                  "type": "bold",
+                  "text": "المسارات:"
+                },
+                " عشرات المسارات المطابقة لبرامج ماجستير HSE، منها الاقتصاد والإدارة والقانون واللغويات وتقنية المعلومات والرياضيات"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": [
+                {
+                  "type": "bold",
+                  "text": "الكوتة:"
+                },
+                " يحقّ للفائزين والحاصلين على جوائز التقدّم لكوتة الحكومة الروسية للماجستير، وفق شروطها"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": [
+                {
+                  "type": "bold",
+                  "text": "الصيغة:"
+                },
+                " مرحلتان عن بُعد، والنهائي بمراقبة إلكترونية"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": [
+                {
+                  "type": "bold",
+                  "text": "آخر موعد للتسجيل:"
+                },
+                " ",
+                {
+                  "type": "bold",
+                  "text": "٢١ يناير ٢٠٢٧"
+                },
+                "، الساعة ١٣:٠٠ بتوقيت موسكو"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": [
+                {
+                  "type": "bold",
+                  "text": "المشاركة:"
+                },
+                " مجانية"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "━━━━━━━━━━"
+    },
+    {
+      "type": "paragraph",
+      "text": "📖 التفاصيل الكاملة وخطوات التسجيل على صفحة أثر عبر الأزرار أدناه."
+    },
+    {
+      "type": "paragraph",
+      "text": "💬 أيّ مسار يناسب تخصصك؟ اكتبه تحت المنشور."
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "bold",
+          "text": "ربنا يكتب لكم الخير والتوفيق والسداد ♥️🤝"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "#منحة_اليوم"
+    },
+    {
+      "type": "buttons",
+      "align": "center",
+      "buttons": [
+        {
+          "text": "العربية",
+          "url": "https://athar.ac/opportunities/hse-master/"
+        },
+        {
+          "text": "English",
+          "url": "https://athar.ac/en/opportunities/hse-master/"
+        },
+        {
+          "text": "Русский",
+          "url": "https://athar.ac/ru/opportunities/hse-master/"
+        }
+      ]
+    }
+  ]
+}
